@@ -1,0 +1,1696 @@
+<JVE-TOR-Q9>display lldp neighbor       
+XGigabitEthernet0/0/2 has 1 neighbor(s):
+
+Neighbor index :1
+Chassis type   :MAC address 
+Chassis ID     :8416-0c16-2311 
+Port ID type   :MAC address 
+Port ID        :8416-0c16-2311
+Port description    :NIC 1/10Gb 
+System name         :Broadcom M225p NetXtreme-E Dual-port 10Gb/25Gb Ethernet PCIe AdaBroadcom fw_version:AFW_214.4.42.1
+System description  :216.0.333.11 fw_version:AFW_214.4.42.1
+System capabilities supported   :stationOnly
+System capabilities enabled     :stationOnly
+Management address type  :all802
+Management address value :8416-0c16-2311
+OID  :  
+Expired time   :116s
+
+
+XGigabitEthernet0/0/5 has 1 neighbor(s):
+
+Neighbor index :1
+Chassis type   :MAC address 
+Chassis ID     :8c84-747e-b3b7 
+Port ID type   :MAC address               
+Port ID        :8c84-747e-b3b7
+Port description    :NIC 1/10Gb 
+System name         :10Gb 2-port SFP+ BCM57412 OCP3 Adapter fw_version:AFW_235.1.164.2
+System description  :235.1.164.2 fw_version:AFW_235.1.164.2
+System capabilities supported   :stationOnly
+System capabilities enabled     :stationOnly
+Management address type  :all802
+Management address value :8c84-747e-b3b7
+OID  :  
+Expired time   :115s
+
+
+XGigabitEthernet0/0/6 has 1 neighbor(s):
+
+Neighbor index :1
+Chassis type   :MAC address 
+Chassis ID     :8c84-747e-c353 
+Port ID type   :MAC address 
+Port ID        :8c84-747e-c353
+Port description    :NIC 1/10Gb 
+System name         :10Gb 2-port SFP+ BCM57412 OCP3 Adapter fw_version:AFW_235.1.164.2
+System description  :235.1.164.2 fw_version:AFW_235.1.164.2
+System capabilities supported   :stationOnly
+System capabilities enabled     :stationOnly
+Management address type  :all802
+Management address value :8c84-747e-c353
+OID  :  
+Expired time   :115s
+
+
+XGigabitEthernet0/0/7 has 1 neighbor(s):
+
+Neighbor index :1
+Chassis type   :MAC address 
+Chassis ID     :8c84-747e-c647 
+Port ID type   :MAC address 
+Port ID        :8c84-747e-c647
+Port description    :NIC 1/10Gb 
+System name         :10Gb 2-port SFP+ BCM57412 OCP3 Adapter fw_version:AFW_235.1.164.2
+System description  :235.1.164.2 fw_version:AFW_235.1.164.2
+System capabilities supported   :stationOnly
+System capabilities enabled     :stationOnly
+Management address type  :all802
+Management address value :8c84-747e-c647
+OID  :  
+Expired time   :92s
+
+                                          
+XGigabitEthernet0/0/10 has 1 neighbor(s):
+
+Neighbor index :1
+Chassis type   :MAC address 
+Chassis ID     :e0cc-7a33-4d20 
+Port ID type   :Interface name 
+Port ID        :XGigabitEthernet1/0/30
+Port description    :SW02-TI-XG0/0/10
+System name         :JVE-DC-HUAWEI-PE01
+System description  :Huawei Switch S6720-54C-EI-48S-DC
+Huawei Versatile Routing Platform Software
+VRP (R) software, Version 5.170 (S6720 V200R021C00SPC100)
+Copyright (C) 2000-2021 HUAWEI TECH Co., Ltd.
+System capabilities supported   :bridge router 
+System capabilities enabled     :bridge router 
+Management address type  :ipv4
+Management address value :168.227.238.1
+OID  :0.6.15.43.6.1.4.1.2011.5.25.41.1.2.1.1.1.  
+Expired time   :91s
+
+Device 0 infomation:
+  Device serial number :2102350NHVDMK4000040
+  Device model name    :S6720-54C-EI-48S-DC
+Device 1 infomation:                      
+  Device serial number :2102350NHVDMK5000007
+  Device model name    :S6720-54C-EI-48S-DC
+
+Port VLAN ID(PVID)  :1
+VLAN name of VLAN  1:VLAN 0001
+
+Auto-negotiation supported    :No 
+Auto-negotiation enabled      :No
+OperMau   :speed(10000)/duplex(Full)
+
+Power port class            :PD 
+PSE power supported         :No 
+PSE power enabled           :No 
+PSE pairs control ability   :No 
+Power pairs                 :Unknown 
+Port power classification   :Unknown
+
+Link aggregation supported:Yes 
+Link aggregation enabled :Yes 
+Aggregation port ID      :60
+
+Maximum frame Size       :12288
+
+XGigabitEthernet0/0/11 has 1 neighbor(s): 
+
+Neighbor index :1
+Chassis type   :MAC address 
+Chassis ID     :e0cc-7a33-4d20 
+Port ID type   :Interface name 
+Port ID        :XGigabitEthernet1/0/31
+Port description    :SW02-TI-XG0/0/11
+System name         :JVE-DC-HUAWEI-PE01
+System description  :Huawei Switch S6720-54C-EI-48S-DC
+Huawei Versatile Routing Platform Software
+VRP (R) software, Version 5.170 (S6720 V200R021C00SPC100)
+Copyright (C) 2000-2021 HUAWEI TECH Co., Ltd.
+System capabilities supported   :bridge router 
+System capabilities enabled     :bridge router 
+Management address type  :ipv4
+Management address value :168.227.238.1
+OID  :0.6.15.43.6.1.4.1.2011.5.25.41.1.2.1.1.1.  
+Expired time   :91s
+
+Device 0 infomation:
+  Device serial number :2102350NHVDMK4000040
+  Device model name    :S6720-54C-EI-48S-DC
+Device 1 infomation:
+  Device serial number :2102350NHVDMK5000007
+  Device model name    :S6720-54C-EI-48S-DC
+
+Port VLAN ID(PVID)  :1
+VLAN name of VLAN  1:VLAN 0001
+
+Auto-negotiation supported    :No 
+Auto-negotiation enabled      :No
+OperMau   :speed(10000)/duplex(Full)
+
+Power port class            :PD 
+PSE power supported         :No 
+PSE power enabled           :No 
+PSE pairs control ability   :No 
+Power pairs                 :Unknown 
+Port power classification   :Unknown
+
+Link aggregation supported:Yes 
+Link aggregation enabled :Yes 
+Aggregation port ID      :60
+
+Maximum frame Size       :12288
+
+XGigabitEthernet0/0/13 has 1 neighbor(s):
+                                          
+Neighbor index :1
+Chassis type   :MAC address 
+Chassis ID     :8416-0c16-2dc0 
+Port ID type   :MAC address 
+Port ID        :8416-0c16-2dc0
+Port description    :NIC 1/10Gb 
+System name         :Broadcom M225p NetXtreme-E Dual-port 10Gb/25Gb Ethernet PCIe AdaBroadcom fw_version:AFW_214.4.42.1
+System description  :216.0.333.11 fw_version:AFW_214.4.42.1
+System capabilities supported   :stationOnly
+System capabilities enabled     :stationOnly
+Management address type  :all802
+Management address value :8416-0c16-2dc0
+OID  :  
+Expired time   :117s
+
+
+XGigabitEthernet0/0/17 has 1 neighbor(s):
+
+Neighbor index :1
+Chassis type   :MAC address 
+Chassis ID     :1423-f205-3919 
+Port ID type   :MAC address 
+Port ID        :1423-f205-3919
+Port description    :NIC 1/10Gb           
+System name         :Broadcom M225p NetXtreme-E Dual-port 10Gb/25Gb Ethernet PCIe AdaBroadcom fw_version:AFW_214.4.42.1
+System description  :216.0.333.11 fw_version:AFW_214.4.42.1
+System capabilities supported   :stationOnly
+System capabilities enabled     :stationOnly
+Management address type  :all802
+Management address value :1423-f205-3919
+OID  :  
+Expired time   :104s
+
+
+XGigabitEthernet0/0/20 has 1 neighbor(s):
+
+Neighbor index :1
+Chassis type   :MAC address 
+Chassis ID     :5c6f-69a1-2d48 
+Port ID type   :MAC address 
+Port ID        :5c6f-69a1-2d48
+Port description    :NIC 1/10Gb 
+System name         :Broadcom M225p NetXtreme-E Dual-port 10Gb/25Gb Ethernet PCIe Adapter fw_version:AFW_225.0.132.0
+System description  :225.1.95.0 fw_version:AFW_225.0.132.0
+System capabilities supported   :stationOnly
+System capabilities enabled     :stationOnly
+Management address type  :all802
+Management address value :5c6f-69a1-2d48  
+OID  :  
+Expired time   :105s
+
+
+XGigabitEthernet0/0/21 has 1 neighbor(s):
+
+Neighbor index :1
+Chassis type   :MAC address 
+Chassis ID     :5c6f-69a1-2d7e 
+Port ID type   :MAC address 
+Port ID        :5c6f-69a1-2d7e
+Port description    :NIC 1/10Gb 
+System name         :Broadcom M225p NetXtreme-E Dual-port 10Gb/25Gb Ethernet PCIe Adapter fw_version:AFW_225.0.132.0
+System description  :225.1.95.0 fw_version:AFW_225.0.132.0
+System capabilities supported   :stationOnly
+System capabilities enabled     :stationOnly
+Management address type  :all802
+Management address value :5c6f-69a1-2d7e
+OID  :  
+Expired time   :99s
+
+
+XGigabitEthernet0/0/22 has 1 neighbor(s):
+                                          
+Neighbor index :1
+Chassis type   :MAC address 
+Chassis ID     :5c6f-69a1-3990 
+Port ID type   :MAC address 
+Port ID        :5c6f-69a1-3990
+Port description    :NIC 25Gb Unknown
+System name         :Broadcom M225p NetXtreme-E Dual-port 10Gb/25Gb Ethernet PCIe Adapter fw_version:AFW_239.1.168.0
+System description  :239.1.170.0 fw_version:AFW_239.1.168.0
+System capabilities supported   :stationOnly
+System capabilities enabled     :stationOnly
+Management address type  :all802
+Management address value :5c6f-69a1-3990
+OID  :  
+Expired time   :93s
+
+
+XGigabitEthernet0/0/23 has 1 neighbor(s):
+
+Neighbor index :1
+Chassis type   :MAC address 
+Chassis ID     :1423-f3f4-6ba0 
+Port ID type   :MAC address 
+Port ID        :1423-f3f4-6ba0
+Port description    :NIC 1/10/25Gb        
+System name         :Broadcom P225p NetXtreme-E Dual-port 10Gb/25Gb Ethernet PCIe Adapter fw_version:AFW_224.0.158.0
+System description  :224.1.102.0 fw_version:AFW_224.0.158.0
+System capabilities supported   :stationOnly
+System capabilities enabled     :stationOnly
+Management address type  :all802
+Management address value :1423-f3f4-6ba0
+OID  :  
+Expired time   :118s
+
+
+XGigabitEthernet0/0/26 has 1 neighbor(s):
+
+Neighbor index :1
+Chassis type   :MAC address 
+Chassis ID     :8c84-741d-6370 
+Port ID type   :MAC address 
+Port ID        :8c84-741d-6370
+Port description    :NIC 1/10Gb 
+System name         :10Gb 2-port SFP+ BCM57412 Adapter fw_version:AFW_235.1.164.2
+System description  :235.1.164.2 fw_version:AFW_235.1.164.2
+System capabilities supported   :stationOnly
+System capabilities enabled     :stationOnly
+Management address type  :all802
+Management address value :8c84-741d-6370
+OID  :  
+Expired time   :109s
+
+
+XGigabitEthernet0/0/27 has 1 neighbor(s):
+
+Neighbor index :1
+Chassis type   :MAC address 
+Chassis ID     :8c84-741d-d680 
+Port ID type   :MAC address 
+Port ID        :8c84-741d-d680
+Port description    :NIC 1/10Gb 
+System name         :10Gb 2-port SFP+ BCM57412 Adapter fw_version:AFW_235.1.164.2
+System description  :235.1.164.2 fw_version:AFW_235.1.164.2
+System capabilities supported   :stationOnly
+System capabilities enabled     :stationOnly
+Management address type  :all802
+Management address value :8c84-741d-d680
+OID  :  
+Expired time   :92s
+
+
+XGigabitEthernet0/0/28 has 1 neighbor(s):
+                                          
+Neighbor index :1
+Chassis type   :MAC address 
+Chassis ID     :8c84-741c-b0e0 
+Port ID type   :MAC address 
+Port ID        :8c84-741c-b0e0
+Port description    :NIC 1/10Gb 
+System name         :10Gb 2-port SFP+ BCM57412 Adapter fw_version:AFW_235.1.164.2
+System description  :235.1.164.2 fw_version:AFW_235.1.164.2
+System capabilities supported   :stationOnly
+System capabilities enabled     :stationOnly
+Management address type  :all802
+Management address value :8c84-741c-b0e0
+OID  :  
+Expired time   :93s
+
+
+XGigabitEthernet0/0/30 has 1 neighbor(s):
+
+Neighbor index :1
+Chassis type   :MAC address 
+Chassis ID     :8416-0c15-805c 
+Port ID type   :MAC address 
+Port ID        :8416-0c15-805c
+Port description    :NIC 1/10Gb           
+System name         :Broadcom M225p NetXtreme-E Dual-port 10Gb/25Gb Ethernet PCIe Adapter fw_version:AFW_233.0.151.0
+System description  :233.1.135.7 fw_version:AFW_233.0.151.0
+System capabilities supported   :stationOnly
+System capabilities enabled     :stationOnly
+Management address type  :all802
+Management address value :8416-0c15-805c
+OID  :  
+Expired time   :101s
+
+
+XGigabitEthernet0/0/33 has 1 neighbor(s):
+
+Neighbor index :1
+Chassis type   :MAC address 
+Chassis ID     :8416-0c16-2b4a 
+Port ID type   :MAC address 
+Port ID        :8416-0c16-2b4a
+Port description    :NIC 1/10Gb 
+System name         :Broadcom M225p NetXtreme-E Dual-port 10Gb/25Gb Ethernet PCIe AdaBroadcom fw_version:AFW_214.4.42.1
+System description  :216.0.333.11 fw_version:AFW_214.4.42.1
+System capabilities supported   :stationOnly
+System capabilities enabled     :stationOnly
+Management address type  :all802
+Management address value :8416-0c16-2b4a  
+OID  :  
+Expired time   :97s
+
+
+XGigabitEthernet0/0/40 has 1 neighbor(s):
+
+Neighbor index :1
+Chassis type   :MAC address 
+Chassis ID     :8416-0c16-03eb 
+Port ID type   :MAC address 
+Port ID        :8416-0c16-03eb
+Port description    :NIC 1/10Gb 
+System name         :Broadcom M225p NetXtreme-E Dual-port 10Gb/25Gb Ethernet PCIe Adapter fw_version:AFW_233.0.151.0
+System description  :233.1.135.7 fw_version:AFW_233.0.151.0
+System capabilities supported   :stationOnly
+System capabilities enabled     :stationOnly
+Management address type  :all802
+Management address value :8416-0c16-03eb
+OID  :  
+Expired time   :117s
+
+
+XGigabitEthernet0/0/45 has 1 neighbor(s):
+                                          
+Neighbor index :1
+Chassis type   :MAC address 
+Chassis ID     :405b-7f6e-b900 
+Port ID type   :MAC address 
+Port ID        :405b-7f6e-b900
+Port description    :NIC 1/10Gb 
+System name         :10Gb 2-port SFP+ BCM57412 Adapter fw_version:AFW_238.1.168.0
+System description  :238.1.168.0 fw_version:AFW_238.1.168.0
+System capabilities supported   :stationOnly
+System capabilities enabled     :stationOnly
+Management address type  :all802
+Management address value :405b-7f6e-b900
+OID  :  
+Expired time   :93s
+
+
+XGigabitEthernet0/0/46 has 1 neighbor(s):
+
+Neighbor index :1
+Chassis type   :MAC address 
+Chassis ID     :405b-7f6e-b901 
+Port ID type   :MAC address 
+Port ID        :405b-7f6e-b901
+Port description    :NIC 1/10Gb           
+System name         :10Gb 2-port SFP+ BCM57412 Adapter fw_version:AFW_238.1.168.0
+System description  :238.1.168.0 fw_version:AFW_238.1.168.0
+System capabilities supported   :stationOnly
+System capabilities enabled     :stationOnly
+Management address type  :all802
+Management address value :405b-7f6e-b901
+OID  :  
+Expired time   :98s
+
+
+XGigabitEthernet0/0/47 has 1 neighbor(s):
+
+Neighbor index :1
+Chassis type   :MAC address 
+Chassis ID     :8c84-74a0-a627 
+Port ID type   :MAC address 
+Port ID        :8c84-74a0-a627
+Port description    :NIC 1/10Gb 
+System name         :10Gb 2-port SFP+ BCM57412 OCP3 Adapter fw_version:AFW_238.1.168.0
+System description  :238.1.168.0 fw_version:AFW_238.1.168.0
+System capabilities supported   :stationOnly
+System capabilities enabled     :stationOnly
+Management address type  :all802
+Management address value :8c84-74a0-a627  
+OID  :  
+Expired time   :108s
+
+
+XGigabitEthernet1/0/2 has 1 neighbor(s):
+
+Neighbor index :1
+Chassis type   :MAC address 
+Chassis ID     :8416-0c16-2310 
+Port ID type   :MAC address 
+Port ID        :8416-0c16-2310
+Port description    :NIC 1/10Gb 
+System name         :Broadcom M225p NetXtreme-E Dual-port 10Gb/25Gb Ethernet PCIe AdaBroadcom fw_version:AFW_214.4.42.1
+System description  :216.0.333.11 fw_version:AFW_214.4.42.1
+System capabilities supported   :stationOnly
+System capabilities enabled     :stationOnly
+Management address type  :all802
+Management address value :8416-0c16-2310
+OID  :  
+Expired time   :112s
+
+
+XGigabitEthernet1/0/3 has 1 neighbor(s):
+                                          
+Neighbor index :1
+Chassis type   :MAC address 
+Chassis ID     :38c0-eae9-b8dc 
+Port ID type   :Interface alias 
+Port ID        :CPANEL-MAIL-02
+System name         :FortiGate-100F-cPanel
+System description  :FortiGate-100F v7.4.7,build2731,250120 (GA.M)
+System capabilities supported   :bridge router 
+System capabilities enabled     :router 
+Management address type  :ipv4
+Management address value :168.227.239.18
+OID  :  
+Expired time   :91s
+
+
+Link aggregation supported:No 
+Link aggregation enabled :No
+Aggregation port ID      :20
+
+XGigabitEthernet1/0/5 has 1 neighbor(s):
+
+Neighbor index :1
+Chassis type   :MAC address 
+Chassis ID     :8c84-747e-b3b6            
+Port ID type   :MAC address 
+Port ID        :8c84-747e-b3b6
+Port description    :NIC 1/10Gb 
+System name         :10Gb 2-port SFP+ BCM57412 OCP3 Adapter fw_version:AFW_235.1.164.2
+System description  :235.1.164.2 fw_version:AFW_235.1.164.2
+System capabilities supported   :stationOnly
+System capabilities enabled     :stationOnly
+Management address type  :all802
+Management address value :8c84-747e-b3b6
+OID  :  
+Expired time   :111s
+
+
+XGigabitEthernet1/0/6 has 1 neighbor(s):
+
+Neighbor index :1
+Chassis type   :MAC address 
+Chassis ID     :8c84-747e-c352 
+Port ID type   :MAC address 
+Port ID        :8c84-747e-c352
+Port description    :NIC 1/10Gb 
+System name         :10Gb 2-port SFP+ BCM57412 OCP3 Adapter fw_version:AFW_235.1.164.2
+System description  :235.1.164.2 fw_version:AFW_235.1.164.2
+System capabilities supported   :stationOnly
+System capabilities enabled     :stationOnly
+Management address type  :all802
+Management address value :8c84-747e-c352
+OID  :  
+Expired time   :111s
+
+
+XGigabitEthernet1/0/7 has 1 neighbor(s):
+
+Neighbor index :1
+Chassis type   :MAC address 
+Chassis ID     :8c84-747e-c646 
+Port ID type   :MAC address 
+Port ID        :8c84-747e-c646
+Port description    :NIC 1/10Gb 
+System name         :10Gb 2-port SFP+ BCM57412 OCP3 Adapter fw_version:AFW_235.1.164.2
+System description  :235.1.164.2 fw_version:AFW_235.1.164.2
+System capabilities supported   :stationOnly
+System capabilities enabled     :stationOnly
+Management address type  :all802
+Management address value :8c84-747e-c646
+OID  :  
+Expired time   :119s
+                                          
+
+XGigabitEthernet1/0/10 has 1 neighbor(s):
+
+Neighbor index :1
+Chassis type   :MAC address 
+Chassis ID     :e0cc-7a33-4d20 
+Port ID type   :Interface name 
+Port ID        :XGigabitEthernet0/0/30
+Port description    :SW01-TI-XG0/0/10
+System name         :JVE-DC-HUAWEI-PE01
+System description  :Huawei Switch S6720-54C-EI-48S-DC
+Huawei Versatile Routing Platform Software
+VRP (R) software, Version 5.170 (S6720 V200R021C00SPC100)
+Copyright (C) 2000-2021 HUAWEI TECH Co., Ltd.
+System capabilities supported   :bridge router 
+System capabilities enabled     :bridge router 
+Management address type  :ipv4
+Management address value :168.227.238.1
+OID  :0.6.15.43.6.1.4.1.2011.5.25.41.1.2.1.1.1.  
+Expired time   :117s
+
+Device 0 infomation:
+  Device serial number :2102350NHVDMK4000040
+  Device model name    :S6720-54C-EI-48S-DC
+Device 1 infomation:
+  Device serial number :2102350NHVDMK5000007
+  Device model name    :S6720-54C-EI-48S-DC
+
+Port VLAN ID(PVID)  :1
+VLAN name of VLAN  1:VLAN 0001
+
+Auto-negotiation supported    :No 
+Auto-negotiation enabled      :No
+OperMau   :speed(10000)/duplex(Full)
+
+Power port class            :PD 
+PSE power supported         :No 
+PSE power enabled           :No 
+PSE pairs control ability   :No 
+Power pairs                 :Unknown 
+Port power classification   :Unknown
+
+Link aggregation supported:Yes 
+Link aggregation enabled :Yes 
+Aggregation port ID      :60
+
+Maximum frame Size       :12288
+                                          
+XGigabitEthernet1/0/11 has 1 neighbor(s):
+
+Neighbor index :1
+Chassis type   :MAC address 
+Chassis ID     :e0cc-7a33-4d20 
+Port ID type   :Interface name 
+Port ID        :XGigabitEthernet0/0/31
+Port description    :SW01-TI-XG0/0/11
+System name         :JVE-DC-HUAWEI-PE01
+System description  :Huawei Switch S6720-54C-EI-48S-DC
+Huawei Versatile Routing Platform Software
+VRP (R) software, Version 5.170 (S6720 V200R021C00SPC100)
+Copyright (C) 2000-2021 HUAWEI TECH Co., Ltd.
+System capabilities supported   :bridge router 
+System capabilities enabled     :bridge router 
+Management address type  :ipv4
+Management address value :168.227.238.1
+OID  :0.6.15.43.6.1.4.1.2011.5.25.41.1.2.1.1.1.  
+Expired time   :117s
+
+Device 0 infomation:
+  Device serial number :2102350NHVDMK4000040
+  Device model name    :S6720-54C-EI-48S-DC
+Device 1 infomation:                      
+  Device serial number :2102350NHVDMK5000007
+  Device model name    :S6720-54C-EI-48S-DC
+
+Port VLAN ID(PVID)  :1
+VLAN name of VLAN  1:VLAN 0001
+
+Auto-negotiation supported    :No 
+Auto-negotiation enabled      :No
+OperMau   :speed(10000)/duplex(Full)
+
+Power port class            :PD 
+PSE power supported         :No 
+PSE power enabled           :No 
+PSE pairs control ability   :No 
+Power pairs                 :Unknown 
+Port power classification   :Unknown
+
+Link aggregation supported:Yes 
+Link aggregation enabled :Yes 
+Aggregation port ID      :60
+
+Maximum frame Size       :12288
+
+XGigabitEthernet1/0/12 has 1 neighbor(s): 
+
+Neighbor index :1
+Chassis type   :MAC address 
+Chassis ID     :943f-c207-12ed 
+Port ID type   :Interface name 
+Port ID        :Ten-GigabitEthernet1/0/34
+Port description    :UPLINK-TO-JVE-TOR_Q10_XGE1/0/12
+System name         :JVE-DC-M13-TOR-STK-01
+System description  :HPE Comware Platform Software, Software Version 7.1.045, Release 2432P05
+HPE FF 5700-32XGT-8XG-2QSFP+ Switch
+Copyright (c) 2010-2017 Hewlett Packard Enterprise Development LP
+System capabilities supported   :bridge router 
+System capabilities enabled     :bridge router 
+Management address type  :all802
+Management address value :943f-c207-1337
+OID  :  
+Expired time   :103s
+
+Port VLAN ID(PVID)  :1
+
+Auto-negotiation supported    :Yes 
+Auto-negotiation enabled      :Yes
+OperMau   :speed(10000)/duplex(Full)
+                                          
+Power port class            :PSE 
+PSE power supported         :No 
+PSE power enabled           :No 
+PSE pairs control ability   :No 
+Power pairs                 :Signal 
+Port power classification   :Class0
+
+Maximum frame Size       :10000
+
+XGigabitEthernet1/0/13 has 1 neighbor(s):
+
+Neighbor index :1
+Chassis type   :MAC address 
+Chassis ID     :8416-0c16-2dc1 
+Port ID type   :MAC address 
+Port ID        :8416-0c16-2dc1
+Port description    :NIC 1/10Gb 
+System name         :Broadcom M225p NetXtreme-E Dual-port 10Gb/25Gb Ethernet PCIe AdaBroadcom fw_version:AFW_214.4.42.1
+System description  :216.0.333.11 fw_version:AFW_214.4.42.1
+System capabilities supported   :stationOnly
+System capabilities enabled     :stationOnly
+Management address type  :all802
+Management address value :8416-0c16-2dc1
+OID  :                                    
+Expired time   :105s
+
+
+XGigabitEthernet1/0/17 has 1 neighbor(s):
+
+Neighbor index :1
+Chassis type   :MAC address 
+Chassis ID     :1423-f205-3918 
+Port ID type   :MAC address 
+Port ID        :1423-f205-3918
+Port description    :NIC 1/10Gb 
+System name         :Broadcom M225p NetXtreme-E Dual-port 10Gb/25Gb Ethernet PCIe AdaBroadcom fw_version:AFW_214.4.42.1
+System description  :216.0.333.11 fw_version:AFW_214.4.42.1
+System capabilities supported   :stationOnly
+System capabilities enabled     :stationOnly
+Management address type  :all802
+Management address value :1423-f205-3918
+OID  :  
+Expired time   :100s
+
+
+XGigabitEthernet1/0/20 has 1 neighbor(s):
+
+Neighbor index :1                         
+Chassis type   :MAC address 
+Chassis ID     :5c6f-69a1-2d49 
+Port ID type   :MAC address 
+Port ID        :5c6f-69a1-2d49
+Port description    :NIC 1/10Gb 
+System name         :Broadcom M225p NetXtreme-E Dual-port 10Gb/25Gb Ethernet PCIe Adapter fw_version:AFW_225.0.132.0
+System description  :225.1.95.0 fw_version:AFW_225.0.132.0
+System capabilities supported   :stationOnly
+System capabilities enabled     :stationOnly
+Management address type  :all802
+Management address value :5c6f-69a1-2d49
+OID  :  
+Expired time   :101s
+
+
+XGigabitEthernet1/0/21 has 1 neighbor(s):
+
+Neighbor index :1
+Chassis type   :MAC address 
+Chassis ID     :5c6f-69a1-2d7f 
+Port ID type   :MAC address 
+Port ID        :5c6f-69a1-2d7f
+Port description    :NIC 1/10Gb 
+System name         :Broadcom M225p NetXtreme-E Dual-port 10Gb/25Gb Ethernet PCIe Adapter fw_version:AFW_225.0.132.0
+System description  :225.1.95.0 fw_version:AFW_225.0.132.0
+System capabilities supported   :stationOnly
+System capabilities enabled   :stationOnly
+Management address type  :all802
+Management address value :5c6f-69a1-2d7f
+OID  :  
+Expired time   :95s
+
+
+XGigabitEthernet1/0/22 has 1 neighbor(s):
+
+Neighbor index :1
+Chassis type   :MAC address 
+Chassis ID     :5c6f-69a1-3991 
+Port ID type   :MAC address 
+Port ID        :5c6f-69a1-3991
+Port description    :NIC 25Gb Unknown
+System name         :Broadcom M225p NetXtreme-E Dual-port 10Gb/25Gb Ethernet PCIe Adapter fw_version:AFW_239.1.168.0
+System description  :239.1.170.0 fw_version:AFW_239.1.168.0
+System capabilities supported   :stationOnly
+System capabilities enabled     :stationOnly
+Management address type  :all802
+Management address value :5c6f-69a1-3991
+OID  :                                    
+Expired time   :119s
+
+
+XGigabitEthernet1/0/23 has 1 neighbor(s):
+
+Neighbor index :1
+Chassis type   :MAC address 
+Chassis ID     :8416-0c16-00ae 
+Port ID type   :MAC address 
+Port ID        :8416-0c16-00ae
+Port description    :NIC 1/10/25Gb 
+System name         :Broadcom M225p NetXtreme-E Dual-port 10Gb/25Gb Ethernet PCIe AdaBroadcom fw_version:AFW_214.4.42.1
+System description  :216.0.333.11 fw_version:AFW_214.4.42.1
+System capabilities supported   :stationOnly
+System capabilities enabled     :stationOnly
+Management address type  :all802
+Management address value :8416-0c16-00ae
+OID  :  
+Expired time   :113s
+
+
+XGigabitEthernet1/0/24 has 1 neighbor(s):
+
+Neighbor index :1                         
+Chassis type   :MAC address 
+Chassis ID     :8416-0c16-2b5d 
+Port ID type   :MAC address 
+Port ID        :8416-0c16-2b5d
+Port description    :NIC 1/10Gb 
+System name         :Broadcom M225p NetXtreme-E Dual-port 10Gb/25Gb Ethernet PCIe AdaBroadcom fw_version:AFW_214.4.42.1
+System description  :216.0.333.11 fw_version:AFW_214.4.42.1
+System capabilities supported   :stationOnly
+System capabilities enabled     :stationOnly
+Management address type  :all802
+Management address value :8416-0c16-2b5d
+OID  :  
+Expired time   :116s
+
+
+XGigabitEthernet1/0/25 has 1 neighbor(s):
+
+Neighbor index :1
+Chassis type   :MAC address 
+Chassis ID     :8416-0c16-2b5c 
+Port ID type   :MAC address 
+Port ID        :8416-0c16-2b5c
+Port description    :NIC 1/10Gb 
+System name         :Broadcom M225p NetXtreme-E Dual-port 10Gb/25Gb Ethernet PCIe AdaBroadcom fw_version:AFW_214.4.42.1
+System description  :216.0.333.11 fw_version:AFW_214.4.42.1
+System capabilities supported   :stationOnly
+System capabilities enabled     :stationOnly
+Management address type  :all802
+Management address value :8416-0c16-2b5c
+OID  :  
+Expired time   :116s
+
+
+XGigabitEthernet1/0/26 has 1 neighbor(s):
+
+Neighbor index :1
+Chassis type   :MAC address 
+Chassis ID     :8c84-741d-6371 
+Port ID type   :MAC address 
+Port ID        :8c84-741d-6371
+Port description    :NIC 1/10Gb 
+System name         :10Gb 2-port SFP+ BCM57412 Adapter fw_version:AFW_235.1.164.2
+System description  :235.1.164.2 fw_version:AFW_235.1.164.2
+System capabilities supported   :stationOnly
+System capabilities enabled     :stationOnly
+Management address type  :all802
+Management address value :8c84-741d-6371
+OID  :                                    
+Expired time   :106s
+
+
+XGigabitEthernet1/0/27 has 1 neighbor(s):
+
+Neighbor index :1
+Chassis type   :MAC address 
+Chassis ID     :8c84-741d-d681 
+Port ID type   :MAC address 
+Port ID        :8c84-741d-d681
+Port description    :NIC 1/10Gb 
+System name         :10Gb 2-port SFP+ BCM57412 Adapter fw_version:AFW_235.1.164.2
+System description  :235.1.164.2 fw_version:AFW_235.1.164.2
+System capabilities supported   :stationOnly
+System capabilities enabled     :stationOnly
+Management address type  :all802
+Management address value :8c84-741d-d681
+OID  :  
+Expired time   :119s
+
+
+XGigabitEthernet1/0/28 has 1 neighbor(s):
+
+Neighbor index :1                         
+Chassis type   :MAC address 
+Chassis ID     :8c84-741c-b0e1 
+Port ID type   :MAC address 
+Port ID        :8c84-741c-b0e1
+Port description    :NIC 1/10Gb 
+System name         :10Gb 2-port SFP+ BCM57412 Adapter fw_version:AFW_235.1.164.2
+System description  :235.1.164.2 fw_version:AFW_235.1.164.2
+System capabilities supported   :stationOnly
+System capabilities enabled     :stationOnly
+Management address type  :all802
+Management address value :8c84-741c-b0e1
+OID  :  
+Expired time   :91s
+
+
+XGigabitEthernet1/0/30 has 1 neighbor(s):
+
+Neighbor index :1
+Chassis type   :MAC address 
+Chassis ID     :8416-0c15-805d 
+Port ID type   :MAC address 
+Port ID        :8416-0c15-805d
+Port description    :NIC 1/10Gb 
+System name         :Broadcom M225p NetXtreme-E Dual-port 10Gb/25Gb Ethernet PCIe Adapter fw_version:AFW_233.0.151.0
+System description  :233.1.135.7 fw_version:AFW_233.0.151.0
+System capabilities supported   :stationOnly
+System capabilities enabled     :stationOnly
+Management address type  :all802
+Management address value :8416-0c15-805d
+OID  :  
+Expired time   :107s
+
+
+XGigabitEthernet1/0/33 has 1 neighbor(s):
+
+Neighbor index :1
+Chassis type   :MAC address 
+Chassis ID     :8416-0c16-2b4b 
+Port ID type   :MAC address 
+Port ID        :8416-0c16-2b4b
+Port description    :NIC 1/10Gb 
+System name         :Broadcom M225p NetXtreme-E Dual-port 10Gb/25Gb Ethernet PCIe AdaBroadcom fw_version:AFW_214.4.42.1
+System description  :216.0.333.11 fw_version:AFW_214.4.42.1
+System capabilities supported   :stationOnly
+System capabilities enabled     :stationOnly
+Management address type  :all802
+Management address value :8416-0c16-2b4b
+OID  :                                    
+Expired time   :94s
+
+
+XGigabitEthernet1/0/40 has 1 neighbor(s):
+
+Neighbor index :1
+Chassis type   :MAC address 
+Chassis ID     :8416-0c16-03ea 
+Port ID type   :MAC address 
+Port ID        :8416-0c16-03ea
+Port description    :NIC 1/10Gb 
+System name         :Broadcom M225p NetXtreme-E Dual-port 10Gb/25Gb Ethernet PCIe Adapter fw_version:AFW_233.0.151.0
+System description  :233.1.135.7 fw_version:AFW_233.0.151.0
+System capabilities supported   :stationOnly
+System capabilities enabled     :stationOnly
+Management address type  :all802
+Management address value :8416-0c16-03ea
+OID  :  
+Expired time   :114s
+
+
+XGigabitEthernet1/0/45 has 1 neighbor(s):
+
+Neighbor index :1                         
+Chassis type   :MAC address 
+Chassis ID     :405b-7f6f-47a0 
+Port ID type   :MAC address 
+Port ID        :405b-7f6f-47a0
+Port description    :NIC 1/10Gb 
+System name         :10Gb 2-port SFP+ BCM57412 Adapter fw_version:AFW_238.1.168.0
+System description  :238.1.168.0 fw_version:AFW_238.1.168.0
+System capabilities supported   :stationOnly
+System capabilities enabled     :stationOnly
+Management address type  :all802
+Management address value :405b-7f6f-47a0
+OID  :  
+Expired time   :107s
+
+
+XGigabitEthernet1/0/46 has 1 neighbor(s):
+
+Neighbor index :1
+Chassis type   :MAC address 
+Chassis ID     :405b-7f6f-47a1 
+Port ID type   :MAC address 
+Port ID        :405b-7f6f-47a1
+Port description    :NIC 1/10Gb 
+System name         :10Gb 2-port SFP+ BCM57412 Adapter fw_version:AFW_238.1.168.0
+System description  :238.1.168.0 fw_version:AFW_238.1.168.0
+System capabilities supported   :stationOnly
+System capabilities enabled   :stationOnly
+Management address type  :all802
+Management address value :405b-7f6f-47a1
+OID  :  
+Expired time   :110s
+
+
+XGigabitEthernet1/0/47 has 1 neighbor(s):
+
+Neighbor index :1
+Chassis type   :MAC address 
+Chassis ID     :8c84-74a0-a626 
+Port ID type   :MAC address 
+Port ID        :8c84-74a0-a626
+Port description    :NIC 1/10Gb 
+System name         :10Gb 2-port SFP+ BCM57412 OCP3 Adapter fw_version:AFW_238.1.168.0
+System description  :238.1.168.0 fw_version:AFW_238.1.168.0
+System capabilities supported   :stationOnly
+System capabilities enabled     :stationOnly
+Management address type  :all802
+Management address value :8c84-74a0-a626
+OID  :                                    
+Expired time   :105s
+
+
+<JVE-DC-M13-TOR-STK-01>display lldp neighbor-information verbose 
+LLDP neighbor-information of port 29[Ten-GigabitEthernet1/0/29]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 267 days, 17 hours, 17 minutes, 57 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 303f-bb36-8420
+ Port ID type        : Interface name
+ Port ID             : GigabitEthernet2/0/24
+ Time to live        : 121
+ Port description    : UPLINK-LAN
+ System name         : SW-HPE5520HI-IRF
+ System description  : HPE Comware Platform Software, Software Version 7.1.070, 
+                       Release 6628P47
+                       HPE 5520 24G 4SFP+ HI Swch R8M25A
+                       Copyright (c) 2010-2023 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+ Management address type           : IPv4
+ Management address                : 10.17.0.120
+ Management address interface type : IfIndex
+ Management address interface ID   : 636
+ Management address OID            : 0
+ Port VLAN ID(PVID)  : 1
+ Link aggregation supported : Yes
+ Link aggregation enabled   : Yes
+ Aggregation port ID        : 637
+ Auto-negotiation supported : Yes
+ Auto-negotiation enabled   : Yes
+ OperMau                    : Speed(1000)/Duplex(Full)
+ Power port class           : PSE
+ PSE power supported        : No
+ PSE power enabled          : No
+ PSE pairs control ability  : No
+ Power pairs                : Signal
+ Port power classification  : Class 0
+ Power type                 : Type 2 PSE
+ Power source               : Primary
+ Power priority             : Unknown
+ PD requested power value   : 0.0(w)
+ PSE allocated power value  : 0.0(w)
+ Maximum frame size         : 10000
+
+LLDP neighbor-information of port 33[Ten-GigabitEthernet1/0/33]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 482 days, 12 hours, 33 minutes, 43 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 4cae-a3b3-3cfb
+ Port ID type        : Interface name
+ Port ID             : Ten-GigabitEthernet2/0/33
+ Time to live        : 121
+ Port description    : UPLINK_SW_TOR_M13-01
+ System name         : JVE-DC-Q13-TOR-STK-01
+ System description  : HPE Comware Platform Software, Software Version 7.1.045, 
+                       Release 2432P06
+                       HPE FF 5700-32XGT-8XG-2QSFP+ Switch
+                       Copyright (c) 2010-2018 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+ Management address type           : IPv4
+ Management address                : 172.17.0.204
+ Management address interface type : IfIndex
+ Management address interface ID   : 26806
+ Management address OID            : 0
+ Port VLAN ID(PVID)  : 1
+ Link aggregation supported : Yes
+ Link aggregation enabled   : Yes
+ Aggregation port ID        : 26767
+ Auto-negotiation supported : Yes
+ Auto-negotiation enabled   : Yes
+ OperMau                    : Speed(10000)/Duplex(Full)
+ Power port class           : PSE
+ PSE power supported        : No
+ PSE power enabled          : No
+ PSE pairs control ability  : No
+ Power pairs                : Signal
+ Port power classification  : Class 0
+ Maximum frame size         : 10000
+
+LLDP neighbor-information of port 34[Ten-GigabitEthernet1/0/34]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 36 days, 13 hours, 22 minutes, 51 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 5cc0-a0da-db50
+ Port ID type        : Interface name
+ Port ID             : XGigabitEthernet1/0/12
+ Time to live        : 120
+ Port description    : UPLINK-TO-SWT_TOR_M13-01-XGE1/0/34
+ System name         : JVE-TOR-Q9
+ System description  : Huawei Switch S6730-H48X6C
+                       Huawei Versatile Routing Platform Software
+                       VRP (R) software, Version 5.170 (S6730 V200R021C00SPC100)
+                       Copyright (C) 2000-2021 HUAWEI TECH Co., Ltd.
+ System capabilities supported : Bridge, Router
+ System capabilities enabled   : Bridge, Router
+ Management address type           : IPv4
+ Management address                : 192.168.1.253
+ Management address interface type : IfIndex
+ Management address interface ID   : 4
+ Management address OID            : 0
+ Port VLAN ID(PVID)  : 1
+ Port and protocol VLAN ID(PPVID)  : 0
+ Port and protocol VLAN supported  : No
+ Port and protocol VLAN enabled    : No
+ VLAN name of VLAN 1        : VLAN 0001
+ Link aggregation supported : Yes
+ Link aggregation enabled   : No
+ Aggregation port ID        : 0
+ Auto-negotiation supported : No
+ Auto-negotiation enabled   : No
+ OperMau                    : Speed(10000)/Duplex(Full)
+ Power port class           : PD
+ PSE power supported        : No
+ PSE power enabled          : No
+ PSE pairs control ability  : No
+ Power pairs                : Signal
+ Port power classification  : Unknown
+ Maximum frame size         : 9216
+ Unknown organizationally-defined TLV:
+  TLV OUI            : 00-18-82
+  TLV subtype        : 40
+  Index              : 1
+  TLV information    : 0x00000001 
+ Unknown organizationally-defined TLV:
+  TLV OUI            : 00-18-82
+  TLV subtype        : 41
+  Index              : 1
+  TLV information    : 0x03010001 0c313032 32363630 36343538 34020c53 36373330 2
+                       d483438 58364303 0101010c 31303232 36363036 34363832 020c
+                       5336 3733302d 48343858 3643
+
+LLDP neighbor-information of port 35[Ten-GigabitEthernet1/0/35]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 145 days, 0 hours, 0 minutes, 8 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 70cd-912c-7317
+ Port ID type        : Interface name
+ Port ID             : ten-gigabit-ethernet-1/1/2
+ Time to live        : 121
+ Port description    : ten-gigabit-ethernet-1/1/2
+ System name         : JVE-DC-T28-DM4270-A1
+ System description  : DATACOM, DM4270, 48XS+6CX, 8.6.0-001-1-gece5e46c49
+ System capabilities supported : Bridge, Router
+ System capabilities enabled   : Bridge, Router
+
+LLDP neighbor-information of port 36[Ten-GigabitEthernet1/0/36]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 141 days, 22 hours, 50 minutes, 49 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 70cd-912c-8e61
+ Port ID type        : Interface name
+ Port ID             : ten-gigabit-ethernet-1/1/2
+ Time to live        : 121
+ Port description    : ten-gigabit-ethernet-1/1/2
+ System name         : JVE-DC-T25-DM4270-B1
+ System description  : DATACOM, DM4270, 48XS+6CX, 8.6.0-001-1-gece5e46c49
+ System capabilities supported : Bridge, Router
+ System capabilities enabled   : Bridge, Router
+
+LLDP neighbor-information of port 37[Ten-GigabitEthernet1/0/37]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 142 days, 5 hours, 43 minutes, 20 seconds
+ Chassis type        : MAC address
+ Chassis ID          : ec9b-8bf7-27c3
+ Port ID type        : Interface name
+ Port ID             : Ten-GigabitEthernet1/0/37
+ Time to live        : 121
+ Port description    : UPLINK_TOR_M13-01
+ System name         : JVE-DC-F13-TOR-STK-01
+ System description  : HPE Comware Platform Software, Software Version 7.1.045, 
+                       Release 2432P06-US
+                       HPE FF 5700-32XGT-8XG-2QSFP+ Switch
+                       Copyright (c) 2010-2018 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+ Management address type           : IPv4
+ Management address                : 10.17.0.249
+ Management address interface type : IfIndex
+ Management address interface ID   : 26766
+ Management address OID            : 0
+ Port VLAN ID(PVID)  : 1
+ Link aggregation supported : Yes
+ Link aggregation enabled   : Yes
+ Aggregation port ID        : 26775
+ Auto-negotiation supported : Yes
+ Auto-negotiation enabled   : Yes
+ OperMau                    : Speed(10000)/Duplex(Full)
+ Power port class           : PSE
+ PSE power supported        : No
+ PSE power enabled          : No
+ PSE pairs control ability  : No
+ Power pairs                : Signal
+ Port power classification  : Class 0
+ Maximum frame size         : 10000
+
+LLDP neighbor-information of port 38[Ten-GigabitEthernet1/0/38]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 142 days, 5 hours, 43 minutes, 20 seconds
+ Chassis type        : MAC address
+ Chassis ID          : ec9b-8bf7-27c3
+ Port ID type        : Interface name
+ Port ID             : Ten-GigabitEthernet1/0/38
+ Time to live        : 121
+ Port description    : UPLINK_TOR_M13-01
+ System name         : JVE-DC-F13-TOR-STK-01
+ System description  : HPE Comware Platform Software, Software Version 7.1.045, 
+                       Release 2432P06-US
+                       HPE FF 5700-32XGT-8XG-2QSFP+ Switch
+                       Copyright (c) 2010-2018 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+ Management address type           : IPv4
+ Management address                : 10.17.0.249
+ Management address interface type : IfIndex
+ Management address interface ID   : 26775
+ Management address OID            : 0
+ Port VLAN ID(PVID)  : 1
+ Link aggregation supported : Yes
+ Link aggregation enabled   : Yes
+ Aggregation port ID        : 26775
+ Auto-negotiation supported : Yes
+ Auto-negotiation enabled   : Yes
+ OperMau                    : Speed(10000)/Duplex(Full)
+ Power port class           : PSE
+ PSE power supported        : No
+ PSE power enabled          : No
+ PSE pairs control ability  : No
+ Power pairs                : Signal
+ Port power classification  : Class 0
+ Maximum frame size         : 10000
+
+LLDP neighbor-information of port 41[FortyGigE1/0/41]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 142 days, 5 hours, 11 minutes, 10 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 943f-c207-12ed
+ Port ID type        : Interface name
+ Port ID             : FortyGigE2/0/41
+ Time to live        : 121
+ Port description    : FortyGigE2/0/41 Interface
+ System name         : JVE-DC-M13-TOR-STK-01
+ System description  : HPE Comware Platform Software, Software Version 7.1.045, 
+                       Release 2432P05
+                       HPE FF 5700-32XGT-8XG-2QSFP+ Switch
+                       Copyright (c) 2010-2017 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+
+LLDP neighbor-information of port 42[FortyGigE1/0/42]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 142 days, 5 hours, 11 minutes, 10 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 943f-c207-12ed
+ Port ID type        : Interface name
+ Port ID             : FortyGigE2/0/42
+ Time to live        : 121
+ Port description    : IRP_PORT
+ System name         : JVE-DC-M13-TOR-STK-01
+ System description  : HPE Comware Platform Software, Software Version 7.1.045, 
+                       Release 2432P05
+                       HPE FF 5700-32XGT-8XG-2QSFP+ Switch
+                       Copyright (c) 2010-2017 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+
+LLDP neighbor-information of port 236[Ten-GigabitEthernet2/0/31]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 380 days, 9 hours, 32 minutes, 37 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 303f-bb36-8420
+ Port ID type        : Interface name
+ Port ID             : GigabitEthernet1/0/24
+ Time to live        : 121
+ Port description    : UPLINK-LAN
+ System name         : SW-HPE5520HI-IRF
+ System description  : HPE Comware Platform Software, Software Version 7.1.070, 
+                       Release 6628P47
+                       HPE 5520 24G 4SFP+ HI Swch R8M25A
+                       Copyright (c) 2010-2023 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+ Management address type           : IPv4
+ Management address                : 10.17.0.120
+ Management address interface type : IfIndex
+ Management address interface ID   : 636
+ Management address OID            : 0
+ Port VLAN ID(PVID)  : 1
+ Link aggregation supported : Yes
+ Link aggregation enabled   : Yes
+ Aggregation port ID        : 637
+ Auto-negotiation supported : Yes
+ Auto-negotiation enabled   : Yes
+ OperMau                    : Speed(1000)/Duplex(Full)
+ Power port class           : PSE
+ PSE power supported        : No
+ PSE power enabled          : No
+ PSE pairs control ability  : No
+ Power pairs                : Signal
+ Port power classification  : Class 0
+ Power type                 : Type 2 PSE
+ Power source               : Primary
+ Power priority             : Unknown
+ PD requested power value   : 0.0(w)
+ PSE allocated power value  : 0.0(w)
+ Maximum frame size         : 10000
+
+LLDP neighbor-information of port 238[Ten-GigabitEthernet2/0/33]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 142 days, 5 hours, 10 minutes, 43 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 4cae-a3b3-3cfb
+ Port ID type        : Interface name
+ Port ID             : Ten-GigabitEthernet1/0/33
+ Time to live        : 121
+ Port description    : UPLINK_SW_TOR_M13-01
+ System name         : JVE-DC-Q13-TOR-STK-01
+ System description  : HPE Comware Platform Software, Software Version 7.1.045, 
+                       Release 2432P06
+                       HPE FF 5700-32XGT-8XG-2QSFP+ Switch
+                       Copyright (c) 2010-2018 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+ Management address type           : IPv4
+ Management address                : 10.17.0.251
+ Management address interface type : IfIndex
+ Management address interface ID   : 26766
+ Management address OID            : 0
+ Port VLAN ID(PVID)  : 1
+ Link aggregation supported : Yes
+ Link aggregation enabled   : Yes
+ Aggregation port ID        : 26767
+ Auto-negotiation supported : Yes
+ Auto-negotiation enabled   : Yes
+ OperMau                    : Speed(10000)/Duplex(Full)
+ Power port class           : PSE
+ PSE power supported        : No
+ PSE power enabled          : No
+ PSE pairs control ability  : No
+ Power pairs                : Signal
+ Port power classification  : Class 0
+ Maximum frame size         : 10000
+
+LLDP neighbor-information of port 239[Ten-GigabitEthernet2/0/34]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 482 days, 12 hours, 33 minutes, 58 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 4cae-a3b3-3cfb
+ Port ID type        : Interface name
+ Port ID             : Ten-GigabitEthernet2/0/34
+ Time to live        : 121
+ Port description    : UPLINK_SW_TOR_M13-01
+ System name         : JVE-DC-Q13-TOR-STK-01
+ System description  : HPE Comware Platform Software, Software Version 7.1.045, 
+                       Release 2432P06
+                       HPE FF 5700-32XGT-8XG-2QSFP+ Switch
+                       Copyright (c) 2010-2018 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+ Management address type           : IPv4
+ Management address                : 172.17.0.204
+ Management address interface type : IfIndex
+ Management address interface ID   : 26806
+ Management address OID            : 0
+ Port VLAN ID(PVID)  : 1
+ Link aggregation supported : Yes
+ Link aggregation enabled   : Yes
+ Aggregation port ID        : 26767
+ Auto-negotiation supported : Yes
+ Auto-negotiation enabled   : Yes
+ OperMau                    : Speed(10000)/Duplex(Full)
+ Power port class           : PSE
+ PSE power supported        : No
+ PSE power enabled          : No
+ PSE pairs control ability  : No
+ Power pairs                : Signal
+ Port power classification  : Class 0
+ Maximum frame size         : 10000
+
+LLDP neighbor-information of port 240[Ten-GigabitEthernet2/0/35]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 145 days, 0 hours, 0 minutes, 2 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 70cd-912c-7317
+ Port ID type        : Interface name
+ Port ID             : ten-gigabit-ethernet-1/1/4
+ Time to live        : 121
+ Port description    : ten-gigabit-ethernet-1/1/4
+ System name         : JVE-DC-T28-DM4270-A1
+ System description  : DATACOM, DM4270, 48XS+6CX, 8.6.0-001-1-gece5e46c49
+ System capabilities supported : Bridge, Router
+ System capabilities enabled   : Bridge, Router
+
+LLDP neighbor-information of port 241[Ten-GigabitEthernet2/0/36]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 141 days, 22 hours, 50 minutes, 56 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 70cd-912c-8e61
+ Port ID type        : Interface name
+ Port ID             : ten-gigabit-ethernet-1/1/4
+ Time to live        : 121
+ Port description    : ten-gigabit-ethernet-1/1/4
+ System name         : JVE-DC-T25-DM4270-B1
+ System description  : DATACOM, DM4270, 48XS+6CX, 8.6.0-001-1-gece5e46c49
+ System capabilities supported : Bridge, Router
+ System capabilities enabled   : Bridge, Router
+
+LLDP neighbor-information of port 242[Ten-GigabitEthernet2/0/37]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 142 days, 5 hours, 43 minutes, 20 seconds
+ Chassis type        : MAC address
+ Chassis ID          : ec9b-8bf7-27c3
+ Port ID type        : Interface name
+ Port ID             : Ten-GigabitEthernet2/0/37
+ Time to live        : 121
+ Port description    : UPLINK_TOR_M13-01
+ System name         : JVE-DC-F13-TOR-STK-01
+ System description  : HPE Comware Platform Software, Software Version 7.1.045, 
+                       Release 2432P06-US
+                       HPE FF 5700-32XGT-8XG-2QSFP+ Switch
+                       Copyright (c) 2010-2018 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+ Management address type           : IPv4
+ Management address                : 10.17.0.249
+ Management address interface type : IfIndex
+ Management address interface ID   : 26766
+ Management address OID            : 0
+ Port VLAN ID(PVID)  : 1
+ Link aggregation supported : Yes
+ Link aggregation enabled   : Yes
+ Aggregation port ID        : 26775
+ Auto-negotiation supported : Yes
+ Auto-negotiation enabled   : Yes
+ OperMau                    : Speed(10000)/Duplex(Full)
+ Power port class           : PSE
+ PSE power supported        : No
+ PSE power enabled          : No
+ PSE pairs control ability  : No
+ Power pairs                : Signal
+ Port power classification  : Class 0
+ Maximum frame size         : 10000
+
+LLDP neighbor-information of port 243[Ten-GigabitEthernet2/0/38]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 142 days, 5 hours, 43 minutes, 20 seconds
+ Chassis type        : MAC address
+ Chassis ID          : ec9b-8bf7-27c3
+ Port ID type        : Interface name
+ Port ID             : Ten-GigabitEthernet2/0/38
+ Time to live        : 121
+ Port description    : UPLINK_TOR_M13-01
+ System name         : JVE-DC-F13-TOR-STK-01
+ System description  : HPE Comware Platform Software, Software Version 7.1.045, 
+                       Release 2432P06-US
+                       HPE FF 5700-32XGT-8XG-2QSFP+ Switch
+                       Copyright (c) 2010-2018 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+ Management address type           : IPv4
+ Management address                : 10.17.0.249
+ Management address interface type : IfIndex
+ Management address interface ID   : 26766
+ Management address OID            : 0
+ Port VLAN ID(PVID)  : 1
+ Link aggregation supported : Yes
+ Link aggregation enabled   : Yes
+ Aggregation port ID        : 26775
+ Auto-negotiation supported : Yes
+ Auto-negotiation enabled   : Yes
+ OperMau                    : Speed(10000)/Duplex(Full)
+ Power port class           : PSE
+ PSE power supported        : No
+ PSE power enabled          : No
+ PSE pairs control ability  : No
+ Power pairs                : Signal
+ Port power classification  : Class 0
+ Maximum frame size         : 10000
+
+LLDP neighbor-information of port 246[FortyGigE2/0/41]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 142 days, 5 hours, 11 minutes, 10 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 943f-c207-12ed
+ Port ID type        : Interface name
+ Port ID             : FortyGigE1/0/41
+ Time to live        : 121
+ Port description    : FortyGigE1/0/41 Interface
+ System name         : JVE-DC-M13-TOR-STK-01
+ System description  : HPE Comware Platform Software, Software Version 7.1.045, 
+                       Release 2432P05
+                       HPE FF 5700-32XGT-8XG-2QSFP+ Switch
+                       Copyright (c) 2010-2017 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+
+LLDP neighbor-information of port 247[FortyGigE2/0/42]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 142 days, 5 hours, 11 minutes, 10 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 943f-c207-12ed
+ Port ID type        : Interface name
+ Port ID             : FortyGigE1/0/42
+ Time to live        : 121
+ Port description    : IRP_PORT
+ System name         : JVE-DC-M13-TOR-STK-01
+ System description  : HPE Comware Platform Software, Software Version 7.1.045, 
+                       Release 2432P05
+                       HPE FF 5700-32XGT-8XG-2QSFP+ Switch
+                       Copyright (c) 2010-2017 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+
+<JVE-DC-Q13-TOR-STK-01>display lldp neighbor-information verbose 
+LLDP neighbor-information of port 33[Ten-GigabitEthernet1/0/33]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 251 days, 2 hours, 46 minutes, 30 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 943f-c207-12ed
+ Port ID type        : Interface name
+ Port ID             : Ten-GigabitEthernet2/0/33
+ Time to live        : 121
+ Port description    : UPLINK_TOR_Q13-01
+ System name         : JVE-DC-M13-TOR-STK-01
+ System description  : HPE Comware Platform Software, Software Version 7.1.045, 
+                       Release 2432P05
+                       HPE FF 5700-32XGT-8XG-2QSFP+ Switch
+                       Copyright (c) 2010-2017 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+ Management address type           : IPv4
+ Management address                : 172.17.0.205
+ Management address interface type : IfIndex
+ Management address interface ID   : 26811
+ Management address OID            : 0
+ Port VLAN ID(PVID)  : 1
+ Link aggregation supported : Yes
+ Link aggregation enabled   : Yes
+ Aggregation port ID        : 26770
+ Auto-negotiation supported : Yes
+ Auto-negotiation enabled   : Yes
+ OperMau                    : Speed(10000)/Duplex(Full)
+ Power port class           : PSE
+ PSE power supported        : No
+ PSE power enabled          : No
+ PSE pairs control ability  : No
+ Power pairs                : Signal
+ Port power classification  : Class 0
+ Maximum frame size         : 10000
+
+LLDP neighbor-information of port 41[FortyGigE1/0/41]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 407 days, 21 hours, 51 minutes, 40 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 4cae-a3b3-3cfb
+ Port ID type        : Interface name
+ Port ID             : FortyGigE2/0/42
+ Time to live        : 121
+ Port description    : IRF-PORT
+ System name         : JVE-DC-Q13-TOR-STK-01
+ System description  : HPE Comware Platform Software, Software Version 7.1.045, 
+                       Release 2432P06
+                       HPE FF 5700-32XGT-8XG-2QSFP+ Switch
+                       Copyright (c) 2010-2018 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+
+LLDP neighbor-information of port 42[FortyGigE1/0/42]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 407 days, 21 hours, 51 minutes, 40 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 4cae-a3b3-3cfb
+ Port ID type        : Interface name
+ Port ID             : FortyGigE2/0/41
+ Time to live        : 121
+ Port description    : IRF-PORT
+ System name         : JVE-DC-Q13-TOR-STK-01
+ System description  : HPE Comware Platform Software, Software Version 7.1.045, 
+                       Release 2432P06
+                       HPE FF 5700-32XGT-8XG-2QSFP+ Switch
+                       Copyright (c) 2010-2018 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+
+LLDP neighbor-information of port 238[Ten-GigabitEthernet2/0/33]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 407 days, 21 hours, 52 minutes, 6 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 943f-c207-12ed
+ Port ID type        : Interface name
+ Port ID             : Ten-GigabitEthernet1/0/33
+ Time to live        : 121
+ Port description    : UPLINK_TOR_Q13-01
+ System name         : JVE-DC-M13-TOR-STK-01
+ System description  : HPE Comware Platform Software, Software Version 7.1.045, 
+                       Release 2432P05
+                       HPE FF 5700-32XGT-8XG-2QSFP+ Switch
+                       Copyright (c) 2010-2017 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+ Management address type           : IPv4
+ Management address                : 10.17.0.250
+ Management address interface type : IfIndex
+ Management address interface ID   : 26767
+ Management address OID            : 0
+ Port VLAN ID(PVID)  : 1
+ Link aggregation supported : Yes
+ Link aggregation enabled   : Yes
+ Aggregation port ID        : 26770
+ Auto-negotiation supported : Yes
+ Auto-negotiation enabled   : Yes
+ OperMau                    : Speed(10000)/Duplex(Full)
+ Power port class           : PSE
+ PSE power supported        : No
+ PSE power enabled          : No
+ PSE pairs control ability  : No
+ Power pairs                : Signal
+ Port power classification  : Class 0
+ Maximum frame size         : 10000
+
+LLDP neighbor-information of port 239[Ten-GigabitEthernet2/0/34]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 251 days, 2 hours, 46 minutes, 30 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 943f-c207-12ed
+ Port ID type        : Interface name
+ Port ID             : Ten-GigabitEthernet2/0/34
+ Time to live        : 121
+ Port description    : UPLINK_TOR_Q13-01
+ System name         : JVE-DC-M13-TOR-STK-01
+ System description  : HPE Comware Platform Software, Software Version 7.1.045, 
+                       Release 2432P05
+                       HPE FF 5700-32XGT-8XG-2QSFP+ Switch
+                       Copyright (c) 2010-2017 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+ Management address type           : IPv4
+ Management address                : 172.17.0.205
+ Management address interface type : IfIndex
+ Management address interface ID   : 26811
+ Management address OID            : 0
+ Port VLAN ID(PVID)  : 1
+ Link aggregation supported : Yes
+ Link aggregation enabled   : Yes
+ Aggregation port ID        : 26770
+ Auto-negotiation supported : Yes
+ Auto-negotiation enabled   : Yes
+ OperMau                    : Speed(10000)/Duplex(Full)
+ Power port class           : PSE
+ PSE power supported        : No
+ PSE power enabled          : No
+ PSE pairs control ability  : No
+ Power pairs                : Signal
+ Port power classification  : Class 0
+ Maximum frame size         : 10000
+
+LLDP neighbor-information of port 246[FortyGigE2/0/41]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 407 days, 21 hours, 51 minutes, 39 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 4cae-a3b3-3cfb
+ Port ID type        : Interface name
+ Port ID             : FortyGigE1/0/42
+ Time to live        : 121
+ Port description    : IRF-PORT
+ System name         : JVE-DC-Q13-TOR-STK-01
+ System description  : HPE Comware Platform Software, Software Version 7.1.045, 
+                       Release 2432P06
+                       HPE FF 5700-32XGT-8XG-2QSFP+ Switch
+                       Copyright (c) 2010-2018 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+
+LLDP neighbor-information of port 247[FortyGigE2/0/42]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 407 days, 21 hours, 51 minutes, 39 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 4cae-a3b3-3cfb
+ Port ID type        : Interface name
+ Port ID             : FortyGigE1/0/41
+ Time to live        : 121
+ Port description    : IRF-PORT
+ System name         : JVE-DC-Q13-TOR-STK-01
+ System description  : HPE Comware Platform Software, Software Version 7.1.045, 
+                       Release 2432P06
+                       HPE FF 5700-32XGT-8XG-2QSFP+ Switch
+                       Copyright (c) 2010-2018 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge

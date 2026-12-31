@@ -1,0 +1,3577 @@
+<JVE-DC-Q02-TOR-STK-02>display lldp neighbor-information verbose 
+LLDP neighbor-information of port 25[Ten-GigabitEthernet1/0/25]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 253 days, 19 hours, 7 minutes, 19 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 480f-cfd3-c8a1
+ Port ID type        : Interface name
+ Port ID             : Ten-GigabitEthernet1/0/25
+ Time to live        : 121
+ Port description    : UPLINK_SW-FWAAS02
+ System name         : JVE-DC-Q02-TOR-STK-01
+ System description  : HPE Comware Platform Software, Software Version 7.1.045, 
+                       Release 3111P02
+                       HPE 5130-24G-4SFP+ EI Brazil Switch
+                       Copyright (c) 2010-2015 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+ Management address type           : IPv4
+ Management address                : 10.180.57.13
+ Management address interface type : IfIndex
+ Management address interface ID   : 909
+ Management address OID            : 0
+ Port VLAN ID(PVID)  : 1
+ Link aggregation supported : Yes
+ Link aggregation enabled   : Yes
+ Aggregation port ID        : 25
+ Auto-negotiation supported : Yes
+ Auto-negotiation enabled   : Yes
+ OperMau                    : Speed(10000)/Duplex(Full)
+ Power port class           : PSE
+ PSE power supported        : No
+ PSE power enabled          : No
+ PSE pairs control ability  : No
+ Power pairs                : Signal
+ Port power classification  : Class 0
+ Power type                 : Type 2 PSE
+ Power source               : Primary
+ Power priority             : Unknown
+ PD requested power value   : 0.0(w)
+ PSE allocated power value  : 0.0(w)
+ Maximum frame size         : 9216
+
+LLDP neighbor-information of port 28[Ten-GigabitEthernet1/0/28]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 253 days, 19 hours, 24 minutes, 52 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 480f-cfd3-1b31
+ Port ID type        : Interface name
+ Port ID             : Ten-GigabitEthernet2/0/27
+ Time to live        : 121
+ Port description    : Ten-GigabitEthernet2/0/27 Interface
+ System name         : JVE-DC-Q02-TOR-STK-02
+ System description  : HPE Comware Platform Software, Software Version 7.1.045, 
+                       Release 3111P02
+                       HPE 5130-24G-4SFP+ EI Brazil Switch
+                       Copyright (c) 2010-2015 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+
+LLDP neighbor-information of port 90[Ten-GigabitEthernet2/0/25]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 253 days, 20 hours, 10 minutes, 34 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 480f-cfd3-c8a1
+ Port ID type        : Interface name
+ Port ID             : Ten-GigabitEthernet2/0/25
+ Time to live        : 121
+ Port description    : UPLINK_SW-FWAAS02
+ System name         : JVE-DC-Q02-TOR-STK-01
+ System description  : HPE Comware Platform Software, Software Version 7.1.045, 
+                       Release 3111P02
+                       HPE 5130-24G-4SFP+ EI Brazil Switch
+                       Copyright (c) 2010-2015 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+ Management address type           : IPv4
+ Management address                : 172.31.192.14
+ Management address interface type : IfIndex
+ Management address interface ID   : 927
+ Management address OID            : 0
+ Port VLAN ID(PVID)  : 1
+ Link aggregation supported : Yes
+ Link aggregation enabled   : Yes
+ Aggregation port ID        : 90
+ Auto-negotiation supported : Yes
+ Auto-negotiation enabled   : Yes
+ OperMau                    : Speed(10000)/Duplex(Full)
+ Power port class           : PSE
+ PSE power supported        : No
+ PSE power enabled          : No
+ PSE pairs control ability  : No
+ Power pairs                : Signal
+ Port power classification  : Class 0
+ Power type                 : Type 2 PSE
+ Power source               : Primary
+ Power priority             : Unknown
+ PD requested power value   : 0.0(w)
+ PSE allocated power value  : 0.0(w)
+ Maximum frame size         : 9216
+
+LLDP neighbor-information of port 92[Ten-GigabitEthernet2/0/27]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 253 days, 19 hours, 24 minutes, 48 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 480f-cfd3-1b31
+ Port ID type        : Interface name
+ Port ID             : Ten-GigabitEthernet1/0/28
+ Time to live        : 121
+ Port description    : Ten-GigabitEthernet1/0/28 Interface
+ System name         : JVE-DC-Q02-TOR-STK-02
+ System description  : HPE Comware Platform Software, Software Version 7.1.045, 
+                       Release 3111P02
+                       HPE 5130-24G-4SFP+ EI Brazil Switch
+                       Copyright (c) 2010-2015 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+
+<JVE-DC-Q02-TOR-STK-02>
+
+
+<JVE-DC-Q02-TOR-STK-01>display lldp neighbor-information verbose 
+LLDP neighbor-information of port 25[Ten-GigabitEthernet1/0/25]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 411 days, 20 hours, 47 minutes, 9 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 480f-cfd3-1b31
+ Port ID type        : Interface name
+ Port ID             : Ten-GigabitEthernet1/0/25
+ Time to live        : 121
+ Port description    : UPLINK_SW-FWAAS01
+ System name         : JVE-DC-Q02-TOR-STK-02
+ System description  : HPE Comware Platform Software, Software Version 7.1.045, 
+                       Release 3111P02
+                       HPE 5130-24G-4SFP+ EI Brazil Switch
+                       Copyright (c) 2010-2015 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+ Management address type           : IPv4
+ Management address                : 10.180.57.18
+ Management address interface type : IfIndex
+ Management address interface ID   : 910
+ Management address OID            : 0
+ Port VLAN ID(PVID)  : 1
+ Link aggregation supported : Yes
+ Link aggregation enabled   : Yes
+ Aggregation port ID        : 25
+ Auto-negotiation supported : Yes
+ Auto-negotiation enabled   : Yes
+ OperMau                    : Speed(10000)/Duplex(Full)
+ Power port class           : PSE
+ PSE power supported        : No
+ PSE power enabled          : No
+ PSE pairs control ability  : No
+ Power pairs                : Signal
+ Port power classification  : Class 0
+ Power type                 : Type 2 PSE
+ Power source               : Primary
+ Power priority             : Unknown
+ PD requested power value   : 0.0(w)
+ PSE allocated power value  : 0.0(w)
+ Maximum frame size         : 9216
+
+LLDP neighbor-information of port 27[Ten-GigabitEthernet1/0/27]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 414 days, 14 hours, 24 minutes, 37 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 70cd-912c-7317
+ Port ID type        : Interface name
+ Port ID             : ten-gigabit-ethernet-1/1/1
+ Time to live        : 121
+ Port description    : ten-gigabit-ethernet-1/1/1
+ System name         : JVE-DC-T28-DM4270-A1
+ System description  : DATACOM, DM4270, 48XS+6CX, 8.6.0-001-1-gece5e46c49
+ System capabilities supported : Bridge, Router
+ System capabilities enabled   : Bridge, Router
+
+LLDP neighbor-information of port 28[Ten-GigabitEthernet1/0/28]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 411 days, 20 hours, 29 minutes, 42 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 480f-cfd3-c8a1
+ Port ID type        : Interface name
+ Port ID             : Ten-GigabitEthernet2/0/28
+ Time to live        : 121
+ Port description    : STACKING-SWITCH-A
+ System name         : JVE-DC-Q02-TOR-STK-01
+ System description  : HPE Comware Platform Software, Software Version 7.1.045, 
+                       Release 3111P02
+                       HPE 5130-24G-4SFP+ EI Brazil Switch
+                       Copyright (c) 2010-2015 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+
+LLDP neighbor-information of port 90[Ten-GigabitEthernet2/0/25]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 411 days, 20 hours, 51 minutes, 23 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 480f-cfd3-1b31
+ Port ID type        : Interface name
+ Port ID             : Ten-GigabitEthernet2/0/25
+ Time to live        : 121
+ Port description    : UPLINK_SW-FWAAS01
+ System name         : JVE-DC-Q02-TOR-STK-02
+ System description  : HPE Comware Platform Software, Software Version 7.1.045, 
+                       Release 3111P02
+                       HPE 5130-24G-4SFP+ EI Brazil Switch
+                       Copyright (c) 2010-2015 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+ Management address type           : IPv4
+ Management address                : 172.31.192.15
+ Management address interface type : IfIndex
+ Management address interface ID   : 911
+ Management address OID            : 0
+ Port VLAN ID(PVID)  : 1
+ Link aggregation supported : Yes
+ Link aggregation enabled   : Yes
+ Aggregation port ID        : 90
+ Auto-negotiation supported : Yes
+ Auto-negotiation enabled   : Yes
+ OperMau                    : Speed(10000)/Duplex(Full)
+ Power port class           : PSE
+ PSE power supported        : No
+ PSE power enabled          : No
+ PSE pairs control ability  : No
+ Power pairs                : Signal
+ Port power classification  : Class 0
+ Power type                 : Type 2 PSE
+ Power source               : Primary
+ Power priority             : Unknown
+ PD requested power value   : 0.0(w)
+ PSE allocated power value  : 0.0(w)
+ Maximum frame size         : 9216
+
+LLDP neighbor-information of port 92[Ten-GigabitEthernet2/0/27]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 411 days, 13 hours, 15 minutes, 4 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 70cd-912c-8e61
+ Port ID type        : Interface name
+ Port ID             : ten-gigabit-ethernet-1/1/1
+ Time to live        : 121
+ Port description    : ten-gigabit-ethernet-1/1/1
+ System name         : JVE-DC-T25-DM4270-B1
+ System description  : DATACOM, DM4270, 48XS+6CX, 8.6.0-001-1-gece5e46c49
+ System capabilities supported : Bridge, Router
+ System capabilities enabled   : Bridge, Router
+
+LLDP neighbor-information of port 93[Ten-GigabitEthernet2/0/28]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 411 days, 20 hours, 29 minutes, 40 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 480f-cfd3-c8a1
+ Port ID type        : Interface name
+ Port ID             : Ten-GigabitEthernet1/0/28
+ Time to live        : 121
+ Port description    : STACKING-SWITCH-B
+ System name         : JVE-DC-Q02-TOR-STK-01
+ System description  : HPE Comware Platform Software, Software Version 7.1.045, 
+                       Release 3111P02
+                       HPE 5130-24G-4SFP+ EI Brazil Switch
+                       Copyright (c) 2010-2015 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+
+JVE-DC-J02-TOR-01#show lldp neighbor detail 
+
+Ethernet 1/17 list of 1 neighbor(s):
+  Neighbor:
+    Chassis ID (subtype 4):   04:01:A1:EB:7E:6A
+    Port ID (subtype 1):      Link-Avato
+    Time to live:             120
+    Port description:         Not present
+    System name:              FORTIGATE_A
+    System description:       FortiGate-60F v7.4.13,build2933,260929 (GA.M)
+    System capabilities:      Bridge, Router*,  (*Enabled capabilities)
+    Management Address:       Subtype IPV4 (1), Address 177.67.90.122
+                              Interface subtype ifIndex (2), number 1
+    Port VLAN ID:             Not present
+    Port Protocol VLAN ID:    Not present
+    VLAN Name:                Not present
+    Protocol ID:              Not present
+    MAC/PHY Config/Status:    Not present
+    Power Via MDI:            Not present
+    Link Aggregation:         Aggregation Capability: No, Aggregation Status: Di
+                              sabled, Aggreg Port ID: 1
+    Maximum Frame Size:       Not present
+    Media Endpoint Discovery:
+      Device Type:            Not present
+      Capabilities:           Not present
+      Network policy:         Not present
+      Location ID:            Not present
+      Extended Power MDI:     Not present
+      Inventory Management:   Not present
+
+
+Ethernet 1/19 list of 1 neighbor(s):
+  Neighbor:
+    Chassis ID (subtype 4):   04:01:A1:EB:7E:6A
+    Port ID (subtype 1):      LAN
+    Time to live:             120
+    Port description:         Not present
+    System name:              FORTIGATE_A
+    System description:       FortiGate-60F v7.4.13,build2933,260929 (GA.M)
+    System capabilities:      Bridge, Router*,  (*Enabled capabilities)
+    Management Address:       Subtype IPV4 (1), Address 192.168.254.1
+                              Interface subtype ifIndex (2), number 5
+    Port VLAN ID:             Not present
+    Port Protocol VLAN ID:    Not present
+    VLAN Name:                Not present
+    Protocol ID:              Not present
+    MAC/PHY Config/Status:    Not present
+    Power Via MDI:            Not present
+    Link Aggregation:         Aggregation Capability: No, Aggregation Status: Di
+                              sabled, Aggreg Port ID: 5
+    Maximum Frame Size:       Not present
+    Media Endpoint Discovery:
+      Device Type:            Not present
+      Capabilities:           Not present
+      Network policy:         Not present
+      Location ID:            Not present
+      Extended Power MDI:     Not present
+      Inventory Management:   Not present
+
+
+Ethernet 1/23 list of 1 neighbor(s):
+  Neighbor:
+    Chassis ID (subtype 4):   04:01:A1:EB:35:22
+    Port ID (subtype 1):      Link-Avato
+    Time to live:             120
+    Port description:         Not present
+    System name:              FORTIGATE_B
+    System description:       FortiGate-60F v7.4.13,build2933,260929 (GA.M)
+    System capabilities:      Bridge, Router*,  (*Enabled capabilities)
+    Management Address:       Not present
+    Port VLAN ID:             Not present
+    Port Protocol VLAN ID:    Not present
+    VLAN Name:                Not present
+    Protocol ID:              Not present
+    MAC/PHY Config/Status:    Not present
+    Power Via MDI:            Not present
+    Link Aggregation:         Aggregation Capability: No, Aggregation Status: Di
+                              sabled, Aggreg Port ID: 1
+    Maximum Frame Size:       Not present
+    Media Endpoint Discovery:
+      Device Type:            Not present
+      Capabilities:           Not present
+      Network policy:         Not present
+      Location ID:            Not present
+      Extended Power MDI:     Not present
+      Inventory Management:   Not present
+
+
+Ethernet 1/24 list of 1 neighbor(s):
+  Neighbor:
+    Chassis ID (subtype 4):   04:01:A1:EB:35:22
+    Port ID (subtype 1):      LAN
+    Time to live:             120
+    Port description:         Not present
+    System name:              FORTIGATE_B
+    System description:       FortiGate-60F v7.4.13,build2933,260929 (GA.M)
+    System capabilities:      Bridge, Router*,  (*Enabled capabilities)
+    Management Address:       Not present
+    Port VLAN ID:             Not present
+    Port Protocol VLAN ID:    Not present
+    VLAN Name:                Not present
+    Protocol ID:              Not present
+    MAC/PHY Config/Status:    Not present
+    Power Via MDI:            Not present
+    Link Aggregation:         Aggregation Capability: No, Aggregation Status: Di
+                              sabled, Aggreg Port ID: 5
+    Maximum Frame Size:       Not present
+    Media Endpoint Discovery:
+      Device Type:            Not present
+      Capabilities:           Not present
+      Network policy:         Not present
+      Location ID:            Not present
+      Extended Power MDI:     Not present
+      Inventory Management:   Not present
+
+
+Ethernet 1/27 list of 1 neighbor(s):
+  Neighbor:
+    Chassis ID (subtype 4):   70:CD:91:2C:73:17
+    Port ID (subtype 5):      ten-gigabit-ethernet-1/1/13
+    Time to live:             121
+    Port description:         ten-gigabit-ethernet-1/1/13
+    System name:              JVE-DC-T28-DM4270-A1
+    System description:       DATACOM, DM4270, 48XS+6CX, 8.6.0-001-1-gece5e46c49
+    System capabilities:      Bridge*, Router*,  (*Enabled capabilities)
+    Management Address:       Not present
+    Port VLAN ID:             Not present
+    Port Protocol VLAN ID:    Not present
+    VLAN Name:                Not present
+    Protocol ID:              Not present
+    MAC/PHY Config/Status:    Not present
+    Power Via MDI:            Not present
+    Link Aggregation:         Not present
+    Maximum Frame Size:       Not present
+    Media Endpoint Discovery:
+      Device Type:            Not present
+      Capabilities:           Not present
+      Network policy:         Not present
+      Location ID:            Not present
+      Extended Power MDI:     Not present
+      Inventory Management:   Not present
+
+
+JVE-DC-J02-TOR-01#
+
+<JVE-DC-M13-TOR-STK-01>dis lldp neighbor-information verbose 
+LLDP neighbor-information of port 29[Ten-GigabitEthernet1/0/29]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 267 days, 17 hours, 17 minutes, 57 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 303f-bb36-8420
+ Port ID type        : Interface name
+ Port ID             : GigabitEthernet2/0/24
+ Time to live        : 121
+ Port description    : UPLINK-LAN
+ System name         : SW-HPE5520HI-IRF
+ System description  : HPE Comware Platform Software, Software Version 7.1.070, 
+                       Release 6628P47
+                       HPE 5520 24G 4SFP+ HI Swch R8M25A
+                       Copyright (c) 2010-2023 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+ Management address type           : IPv4
+ Management address                : 10.17.0.120
+ Management address interface type : IfIndex
+ Management address interface ID   : 636
+ Management address OID            : 0
+ Port VLAN ID(PVID)  : 1
+ Link aggregation supported : Yes
+ Link aggregation enabled   : Yes
+ Aggregation port ID        : 637
+ Auto-negotiation supported : Yes
+ Auto-negotiation enabled   : Yes
+ OperMau                    : Speed(1000)/Duplex(Full)
+ Power port class           : PSE
+ PSE power supported        : No
+ PSE power enabled          : No
+ PSE pairs control ability  : No
+ Power pairs                : Signal
+ Port power classification  : Class 0
+ Power type                 : Type 2 PSE
+ Power source               : Primary
+ Power priority             : Unknown
+ PD requested power value   : 0.0(w)
+ PSE allocated power value  : 0.0(w)
+ Maximum frame size         : 10000
+
+LLDP neighbor-information of port 33[Ten-GigabitEthernet1/0/33]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 482 days, 12 hours, 33 minutes, 43 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 4cae-a3b3-3cfb
+ Port ID type        : Interface name
+ Port ID             : Ten-GigabitEthernet2/0/33
+ Time to live        : 121
+ Port description    : UPLINK_SW_TOR_M13-01
+ System name         : JVE-DC-Q13-TOR-STK-01
+ System description  : HPE Comware Platform Software, Software Version 7.1.045, 
+                       Release 2432P06
+                       HPE FF 5700-32XGT-8XG-2QSFP+ Switch
+                       Copyright (c) 2010-2018 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+ Management address type           : IPv4
+ Management address                : 172.17.0.204
+ Management address interface type : IfIndex
+ Management address interface ID   : 26806
+ Management address OID            : 0
+ Port VLAN ID(PVID)  : 1
+ Link aggregation supported : Yes
+ Link aggregation enabled   : Yes
+ Aggregation port ID        : 26767
+ Auto-negotiation supported : Yes
+ Auto-negotiation enabled   : Yes
+ OperMau                    : Speed(10000)/Duplex(Full)
+ Power port class           : PSE
+ PSE power supported        : No
+ PSE power enabled          : No
+ PSE pairs control ability  : No
+ Power pairs                : Signal
+ Port power classification  : Class 0
+ Maximum frame size         : 10000
+
+LLDP neighbor-information of port 34[Ten-GigabitEthernet1/0/34]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 36 days, 13 hours, 22 minutes, 51 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 5cc0-a0da-db50
+ Port ID type        : Interface name
+ Port ID             : XGigabitEthernet1/0/12
+ Time to live        : 120
+ Port description    : UPLINK-TO-SWT_TOR_M13-01-XGE1/0/34
+ System name         : JVE-TOR-Q9
+ System description  : Huawei Switch S6730-H48X6C
+                       Huawei Versatile Routing Platform Software
+                       VRP (R) software, Version 5.170 (S6730 V200R021C00SPC100)
+                       Copyright (C) 2000-2021 HUAWEI TECH Co., Ltd.
+ System capabilities supported : Bridge, Router
+ System capabilities enabled   : Bridge, Router
+ Management address type           : IPv4
+ Management address                : 192.168.1.253
+ Management address interface type : IfIndex
+ Management address interface ID   : 4
+ Management address OID            : 0
+ Port VLAN ID(PVID)  : 1
+ Port and protocol VLAN ID(PPVID)  : 0
+ Port and protocol VLAN supported  : No
+ Port and protocol VLAN enabled    : No
+ VLAN name of VLAN 1        : VLAN 0001
+ Link aggregation supported : Yes
+ Link aggregation enabled   : No
+ Aggregation port ID        : 0
+ Auto-negotiation supported : No
+ Auto-negotiation enabled   : No
+ OperMau                    : Speed(10000)/Duplex(Full)
+ Power port class           : PD
+ PSE power supported        : No
+ PSE power enabled          : No
+ PSE pairs control ability  : No
+ Power pairs                : Signal
+ Port power classification  : Unknown
+ Maximum frame size         : 9216
+ Unknown organizationally-defined TLV:
+  TLV OUI            : 00-18-82
+  TLV subtype        : 40
+  Index              : 1
+  TLV information    : 0x00000001 
+ Unknown organizationally-defined TLV:
+  TLV OUI            : 00-18-82
+  TLV subtype        : 41
+  Index              : 1
+  TLV information    : 0x03010001 0c313032 32363630 36343538 34020c53 36373330 2
+                       d483438 58364303 0101010c 31303232 36363036 34363832 020c
+                       5336 3733302d 48343858 3643
+
+LLDP neighbor-information of port 35[Ten-GigabitEthernet1/0/35]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 145 days, 0 hours, 0 minutes, 8 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 70cd-912c-7317
+ Port ID type        : Interface name
+ Port ID             : ten-gigabit-ethernet-1/1/2
+ Time to live        : 121
+ Port description    : ten-gigabit-ethernet-1/1/2
+ System name         : JVE-DC-T28-DM4270-A1
+ System description  : DATACOM, DM4270, 48XS+6CX, 8.6.0-001-1-gece5e46c49
+ System capabilities supported : Bridge, Router
+ System capabilities enabled   : Bridge, Router
+
+LLDP neighbor-information of port 36[Ten-GigabitEthernet1/0/36]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 141 days, 22 hours, 50 minutes, 49 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 70cd-912c-8e61
+ Port ID type        : Interface name
+ Port ID             : ten-gigabit-ethernet-1/1/2
+ Time to live        : 121
+ Port description    : ten-gigabit-ethernet-1/1/2
+ System name         : JVE-DC-T25-DM4270-B1
+ System description  : DATACOM, DM4270, 48XS+6CX, 8.6.0-001-1-gece5e46c49
+ System capabilities supported : Bridge, Router
+ System capabilities enabled   : Bridge, Router
+
+LLDP neighbor-information of port 37[Ten-GigabitEthernet1/0/37]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 142 days, 5 hours, 43 minutes, 20 seconds
+ Chassis type        : MAC address
+ Chassis ID          : ec9b-8bf7-27c3
+ Port ID type        : Interface name
+ Port ID             : Ten-GigabitEthernet1/0/37
+ Time to live        : 121
+ Port description    : UPLINK_TOR_M13-01
+ System name         : JVE-DC-F13-TOR-STK-01
+ System description  : HPE Comware Platform Software, Software Version 7.1.045, 
+                       Release 2432P06-US
+                       HPE FF 5700-32XGT-8XG-2QSFP+ Switch
+                       Copyright (c) 2010-2018 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+ Management address type           : IPv4
+ Management address                : 10.17.0.249
+ Management address interface type : IfIndex
+ Management address interface ID   : 26766
+ Management address OID            : 0
+ Port VLAN ID(PVID)  : 1
+ Link aggregation supported : Yes
+ Link aggregation enabled   : Yes
+ Aggregation port ID        : 26775
+ Auto-negotiation supported : Yes
+ Auto-negotiation enabled   : Yes
+ OperMau                    : Speed(10000)/Duplex(Full)
+ Power port class           : PSE
+ PSE power supported        : No
+ PSE power enabled          : No
+ PSE pairs control ability  : No
+ Power pairs                : Signal
+ Port power classification  : Class 0
+ Maximum frame size         : 10000
+
+LLDP neighbor-information of port 38[Ten-GigabitEthernet1/0/38]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 142 days, 5 hours, 43 minutes, 20 seconds
+ Chassis type        : MAC address
+ Chassis ID          : ec9b-8bf7-27c3
+ Port ID type        : Interface name
+ Port ID             : Ten-GigabitEthernet1/0/38
+ Time to live        : 121
+ Port description    : UPLINK_TOR_M13-01
+ System name         : JVE-DC-F13-TOR-STK-01
+ System description  : HPE Comware Platform Software, Software Version 7.1.045, 
+                       Release 2432P06-US
+                       HPE FF 5700-32XGT-8XG-2QSFP+ Switch
+                       Copyright (c) 2010-2018 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+ Management address type           : IPv4
+ Management address                : 10.17.0.249
+ Management address interface type : IfIndex
+ Management address interface ID   : 26766
+ Management address OID            : 0
+ Port VLAN ID(PVID)  : 1
+ Link aggregation supported : Yes
+ Link aggregation enabled   : Yes
+ Aggregation port ID        : 26775
+ Auto-negotiation supported : Yes
+ Auto-negotiation enabled   : Yes
+ OperMau                    : Speed(10000)/Duplex(Full)
+ Power port class           : PSE
+ PSE power supported        : No
+ PSE power enabled          : No
+ PSE pairs control ability  : No
+ Power pairs                : Signal
+ Port power classification  : Class 0
+ Maximum frame size         : 10000
+
+LLDP neighbor-information of port 41[FortyGigE1/0/41]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 142 days, 5 hours, 11 minutes, 10 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 943f-c207-12ed
+ Port ID type        : Interface name
+ Port ID             : FortyGigE2/0/41
+ Time to live        : 121
+ Port description    : FortyGigE2/0/41 Interface
+ System name         : JVE-DC-M13-TOR-STK-01
+ System description  : HPE Comware Platform Software, Software Version 7.1.045, 
+                       Release 2432P05
+                       HPE FF 5700-32XGT-8XG-2QSFP+ Switch
+                       Copyright (c) 2010-2017 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+
+LLDP neighbor-information of port 42[FortyGigE1/0/42]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 142 days, 5 hours, 11 minutes, 10 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 943f-c207-12ed
+ Port ID type        : Interface name
+ Port ID             : FortyGigE2/0/42
+ Time to live        : 121
+ Port description    : IRP_PORT
+ System name         : JVE-DC-M13-TOR-STK-01
+ System description  : HPE Comware Platform Software, Software Version 7.1.045, 
+                       Release 2432P05
+                       HPE FF 5700-32XGT-8XG-2QSFP+ Switch
+                       Copyright (c) 2010-2017 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+
+LLDP neighbor-information of port 236[Ten-GigabitEthernet2/0/31]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 380 days, 9 hours, 32 minutes, 37 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 303f-bb36-8420
+ Port ID type        : Interface name
+ Port ID             : GigabitEthernet1/0/24
+ Time to live        : 121
+ Port description    : UPLINK-LAN
+ System name         : SW-HPE5520HI-IRF
+ System description  : HPE Comware Platform Software, Software Version 7.1.070, 
+                       Release 6628P47
+                       HPE 5520 24G 4SFP+ HI Swch R8M25A
+                       Copyright (c) 2010-2023 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+ Management address type           : IPv4
+ Management address                : 10.17.0.120
+ Management address interface type : IfIndex
+ Management address interface ID   : 636
+ Management address OID            : 0
+ Port VLAN ID(PVID)  : 1
+ Link aggregation supported : Yes
+ Link aggregation enabled   : Yes
+ Aggregation port ID        : 637
+ Auto-negotiation supported : Yes
+ Auto-negotiation enabled   : Yes
+ OperMau                    : Speed(1000)/Duplex(Full)
+ Power port class           : PSE
+ PSE power supported        : No
+ PSE power enabled          : No
+ PSE pairs control ability  : No
+ Power pairs                : Signal
+ Port power classification  : Class 0
+ Power type                 : Type 2 PSE
+ Power source               : Primary
+ Power priority             : Unknown
+ PD requested power value   : 0.0(w)
+ PSE allocated power value  : 0.0(w)
+ Maximum frame size         : 10000
+
+LLDP neighbor-information of port 238[Ten-GigabitEthernet2/0/33]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 142 days, 5 hours, 10 minutes, 43 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 4cae-a3b3-3cfb
+ Port ID type        : Interface name
+ Port ID             : Ten-GigabitEthernet1/0/33
+ Time to live        : 121
+ Port description    : UPLINK_SW_TOR_M13-01
+ System name         : JVE-DC-Q13-TOR-STK-01
+ System description  : HPE Comware Platform Software, Software Version 7.1.045, 
+                       Release 2432P06
+                       HPE FF 5700-32XGT-8XG-2QSFP+ Switch
+                       Copyright (c) 2010-2018 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+ Management address type           : IPv4
+ Management address                : 10.17.0.251
+ Management address interface type : IfIndex
+ Management address interface ID   : 26766
+ Management address OID            : 0
+ Port VLAN ID(PVID)  : 1
+ Link aggregation supported : Yes
+ Link aggregation enabled   : Yes
+ Aggregation port ID        : 26767
+ Auto-negotiation supported : Yes
+ Auto-negotiation enabled   : Yes
+ OperMau                    : Speed(10000)/Duplex(Full)
+ Power port class           : PSE
+ PSE power supported        : No
+ PSE power enabled          : No
+ PSE pairs control ability  : No
+ Power pairs                : Signal
+ Port power classification  : Class 0
+ Maximum frame size         : 10000
+
+LLDP neighbor-information of port 239[Ten-GigabitEthernet2/0/34]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 482 days, 12 hours, 33 minutes, 58 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 4cae-a3b3-3cfb
+ Port ID type        : Interface name
+ Port ID             : Ten-GigabitEthernet2/0/34
+ Time to live        : 121
+ Port description    : UPLINK_SW_TOR_M13-01
+ System name         : JVE-DC-Q13-TOR-STK-01
+ System description  : HPE Comware Platform Software, Software Version 7.1.045, 
+                       Release 2432P06
+                       HPE FF 5700-32XGT-8XG-2QSFP+ Switch
+                       Copyright (c) 2010-2018 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+ Management address type           : IPv4
+ Management address                : 172.17.0.204
+ Management address interface type : IfIndex
+ Management address interface ID   : 26806
+ Management address OID            : 0
+ Port VLAN ID(PVID)  : 1
+ Link aggregation supported : Yes
+ Link aggregation enabled   : Yes
+ Aggregation port ID        : 26767
+ Auto-negotiation supported : Yes
+ Auto-negotiation enabled   : Yes
+ OperMau                    : Speed(10000)/Duplex(Full)
+ Power port class           : PSE
+ PSE power supported        : No
+ PSE power enabled          : No
+ PSE pairs control ability  : No
+ Power pairs                : Signal
+ Port power classification  : Class 0
+ Maximum frame size         : 10000
+
+LLDP neighbor-information of port 240[Ten-GigabitEthernet2/0/35]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 145 days, 0 hours, 0 minutes, 2 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 70cd-912c-7317
+ Port ID type        : Interface name
+ Port ID             : ten-gigabit-ethernet-1/1/4
+ Time to live        : 121
+ Port description    : ten-gigabit-ethernet-1/1/4
+ System name         : JVE-DC-T28-DM4270-A1
+ System description  : DATACOM, DM4270, 48XS+6CX, 8.6.0-001-1-gece5e46c49
+ System capabilities supported : Bridge, Router
+ System capabilities enabled   : Bridge, Router
+
+LLDP neighbor-information of port 241[Ten-GigabitEthernet2/0/36]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 141 days, 22 hours, 50 minutes, 56 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 70cd-912c-8e61
+ Port ID type        : Interface name
+ Port ID             : ten-gigabit-ethernet-1/1/4
+ Time to live        : 121
+ Port description    : ten-gigabit-ethernet-1/1/4
+ System name         : JVE-DC-T25-DM4270-B1
+ System description  : DATACOM, DM4270, 48XS+6CX, 8.6.0-001-1-gece5e46c49
+ System capabilities supported : Bridge, Router
+ System capabilities enabled   : Bridge, Router
+
+LLDP neighbor-information of port 242[Ten-GigabitEthernet2/0/37]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 142 days, 5 hours, 43 minutes, 20 seconds
+ Chassis type        : MAC address
+ Chassis ID          : ec9b-8bf7-27c3
+ Port ID type        : Interface name
+ Port ID             : Ten-GigabitEthernet2/0/37
+ Time to live        : 121
+ Port description    : UPLINK_TOR_M13-01
+ System name         : JVE-DC-F13-TOR-STK-01
+ System description  : HPE Comware Platform Software, Software Version 7.1.045, 
+                       Release 2432P06-US
+                       HPE FF 5700-32XGT-8XG-2QSFP+ Switch
+                       Copyright (c) 2010-2018 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+ Management address type           : IPv4
+ Management address                : 10.17.0.249
+ Management address interface type : IfIndex
+ Management address interface ID   : 26766
+ Management address OID            : 0
+ Port VLAN ID(PVID)  : 1
+ Link aggregation supported : Yes
+ Link aggregation enabled   : Yes
+ Aggregation port ID        : 26775
+ Auto-negotiation supported : Yes
+ Auto-negotiation enabled   : Yes
+ OperMau                    : Speed(10000)/Duplex(Full)
+ Power port class           : PSE
+ PSE power supported        : No
+ PSE power enabled          : No
+ PSE pairs control ability  : No
+ Power pairs                : Signal
+ Port power classification  : Class 0
+ Maximum frame size         : 10000
+
+LLDP neighbor-information of port 243[Ten-GigabitEthernet2/0/38]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 142 days, 5 hours, 43 minutes, 20 seconds
+ Chassis type        : MAC address
+ Chassis ID          : ec9b-8bf7-27c3
+ Port ID type        : Interface name
+ Port ID             : Ten-GigabitEthernet2/0/38
+ Time to live        : 121
+ Port description    : UPLINK_TOR_M13-01
+ System name         : JVE-DC-F13-TOR-STK-01
+ System description  : HPE Comware Platform Software, Software Version 7.1.045, 
+                       Release 2432P06-US
+                       HPE FF 5700-32XGT-8XG-2QSFP+ Switch
+                       Copyright (c) 2010-2018 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+ Management address type           : IPv4
+ Management address                : 10.17.0.249
+ Management address interface type : IfIndex
+ Management address interface ID   : 26766
+ Management address OID            : 0
+ Port VLAN ID(PVID)  : 1
+ Link aggregation supported : Yes
+ Link aggregation enabled   : Yes
+ Aggregation port ID        : 26775
+ Auto-negotiation supported : Yes
+ Auto-negotiation enabled   : Yes
+ OperMau                    : Speed(10000)/Duplex(Full)
+ Power port class           : PSE
+ PSE power supported        : No
+ PSE power enabled          : No
+ PSE pairs control ability  : No
+ Power pairs                : Signal
+ Port power classification  : Class 0
+ Maximum frame size         : 10000
+
+LLDP neighbor-information of port 246[FortyGigE2/0/41]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 142 days, 5 hours, 11 minutes, 10 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 943f-c207-12ed
+ Port ID type        : Interface name
+ Port ID             : FortyGigE1/0/41
+ Time to live        : 121
+ Port description    : FortyGigE1/0/41 Interface
+ System name         : JVE-DC-M13-TOR-STK-01
+ System description  : HPE Comware Platform Software, Software Version 7.1.045, 
+                       Release 2432P05
+                       HPE FF 5700-32XGT-8XG-2QSFP+ Switch
+                       Copyright (c) 2010-2017 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+
+LLDP neighbor-information of port 247[FortyGigE2/0/42]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 142 days, 5 hours, 11 minutes, 10 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 943f-c207-12ed
+ Port ID type        : Interface name
+ Port ID             : FortyGigE1/0/42
+ Time to live        : 121
+ Port description    : IRP_PORT
+ System name         : JVE-DC-M13-TOR-STK-01
+ System description  : HPE Comware Platform Software, Software Version 7.1.045, 
+                       Release 2432P05
+                       HPE FF 5700-32XGT-8XG-2QSFP+ Switch
+                       Copyright (c) 2010-2017 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+
+<JVE-DC-M13-TOR-STK-01>
+
+<JVE-DC-Q13-TOR-STK-01>display lldp neighbor-information verbose 
+LLDP neighbor-information of port 33[Ten-GigabitEthernet1/0/33]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 251 days, 2 hours, 46 minutes, 30 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 943f-c207-12ed
+ Port ID type        : Interface name
+ Port ID             : Ten-GigabitEthernet2/0/33
+ Time to live        : 121
+ Port description    : UPLINK_TOR_Q13-01
+ System name         : JVE-DC-M13-TOR-STK-01
+ System description  : HPE Comware Platform Software, Software Version 7.1.045, 
+                       Release 2432P05
+                       HPE FF 5700-32XGT-8XG-2QSFP+ Switch
+                       Copyright (c) 2010-2017 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+ Management address type           : IPv4
+ Management address                : 172.17.0.205
+ Management address interface type : IfIndex
+ Management address interface ID   : 26811
+ Management address OID            : 0
+ Port VLAN ID(PVID)  : 1
+ Link aggregation supported : Yes
+ Link aggregation enabled   : Yes
+ Aggregation port ID        : 26770
+ Auto-negotiation supported : Yes
+ Auto-negotiation enabled   : Yes
+ OperMau                    : Speed(10000)/Duplex(Full)
+ Power port class           : PSE
+ PSE power supported        : No
+ PSE power enabled          : No
+ PSE pairs control ability  : No
+ Power pairs                : Signal
+ Port power classification  : Class 0
+ Maximum frame size         : 10000
+
+LLDP neighbor-information of port 41[FortyGigE1/0/41]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 407 days, 21 hours, 51 minutes, 40 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 4cae-a3b3-3cfb
+ Port ID type        : Interface name
+ Port ID             : FortyGigE2/0/42
+ Time to live        : 121
+ Port description    : IRF-PORT
+ System name         : JVE-DC-Q13-TOR-STK-01
+ System description  : HPE Comware Platform Software, Software Version 7.1.045, 
+                       Release 2432P06
+                       HPE FF 5700-32XGT-8XG-2QSFP+ Switch
+                       Copyright (c) 2010-2018 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+
+LLDP neighbor-information of port 42[FortyGigE1/0/42]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 407 days, 21 hours, 51 minutes, 40 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 4cae-a3b3-3cfb
+ Port ID type        : Interface name
+ Port ID             : FortyGigE2/0/41
+ Time to live        : 121
+ Port description    : IRF-PORT
+ System name         : JVE-DC-Q13-TOR-STK-01
+ System description  : HPE Comware Platform Software, Software Version 7.1.045, 
+                       Release 2432P06
+                       HPE FF 5700-32XGT-8XG-2QSFP+ Switch
+                       Copyright (c) 2010-2018 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+
+LLDP neighbor-information of port 238[Ten-GigabitEthernet2/0/33]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 407 days, 21 hours, 52 minutes, 6 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 943f-c207-12ed
+ Port ID type        : Interface name
+ Port ID             : Ten-GigabitEthernet1/0/33
+ Time to live        : 121
+ Port description    : UPLINK_TOR_Q13-01
+ System name         : JVE-DC-M13-TOR-STK-01
+ System description  : HPE Comware Platform Software, Software Version 7.1.045, 
+                       Release 2432P05
+                       HPE FF 5700-32XGT-8XG-2QSFP+ Switch
+                       Copyright (c) 2010-2017 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+ Management address type           : IPv4
+ Management address                : 10.17.0.250
+ Management address interface type : IfIndex
+ Management address interface ID   : 26767
+ Management address OID            : 0
+ Port VLAN ID(PVID)  : 1
+ Link aggregation supported : Yes
+ Link aggregation enabled   : Yes
+ Aggregation port ID        : 26770
+ Auto-negotiation supported : Yes
+ Auto-negotiation enabled   : Yes
+ OperMau                    : Speed(10000)/Duplex(Full)
+ Power port class           : PSE
+ PSE power supported        : No
+ PSE power enabled          : No
+ PSE pairs control ability  : No
+ Power pairs                : Signal
+ Port power classification  : Class 0
+ Maximum frame size         : 10000
+
+LLDP neighbor-information of port 239[Ten-GigabitEthernet2/0/34]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 251 days, 2 hours, 46 minutes, 30 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 943f-c207-12ed
+ Port ID type        : Interface name
+ Port ID             : Ten-GigabitEthernet2/0/34
+ Time to live        : 121
+ Port description    : UPLINK_TOR_Q13-01
+ System name         : JVE-DC-M13-TOR-STK-01
+ System description  : HPE Comware Platform Software, Software Version 7.1.045, 
+                       Release 2432P05
+                       HPE FF 5700-32XGT-8XG-2QSFP+ Switch
+                       Copyright (c) 2010-2017 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+ Management address type           : IPv4
+ Management address                : 172.17.0.205
+ Management address interface type : IfIndex
+ Management address interface ID   : 26811
+ Management address OID            : 0
+ Port VLAN ID(PVID)  : 1
+ Link aggregation supported : Yes
+ Link aggregation enabled   : Yes
+ Aggregation port ID        : 26770
+ Auto-negotiation supported : Yes
+ Auto-negotiation enabled   : Yes
+ OperMau                    : Speed(10000)/Duplex(Full)
+ Power port class           : PSE
+ PSE power supported        : No
+ PSE power enabled          : No
+ PSE pairs control ability  : No
+ Power pairs                : Signal
+ Port power classification  : Class 0
+ Maximum frame size         : 10000
+
+LLDP neighbor-information of port 243[Ten-GigabitEthernet2/0/38]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 370 days, 0 hours, 57 minutes, 10 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 70cd-9156-43aa
+ Port ID type        : Interface name
+ Port ID             : ten-gigabit-ethernet-1/1/2
+ Time to live        : 121
+ Port description    : ten-gigabit-ethernet-1/1/2
+ System name         : JVE-DC-Q12-TOR-01
+ System description  : DATACOM, DM4270, 8XS+16VS+6CX, 9.4.2-042-1-g6453973b4e
+ System capabilities supported : Bridge, Router
+ System capabilities enabled   : Bridge, Router
+
+LLDP neighbor-information of port 244[Ten-GigabitEthernet2/0/39]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 370 days, 0 hours, 57 minutes, 10 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 70cd-9156-43aa
+ Port ID type        : Interface name
+ Port ID             : ten-gigabit-ethernet-1/1/1
+ Time to live        : 121
+ Port description    : ten-gigabit-ethernet-1/1/1
+ System name         : JVE-DC-Q12-TOR-01
+ System description  : DATACOM, DM4270, 8XS+16VS+6CX, 9.4.2-042-1-g6453973b4e
+ System capabilities supported : Bridge, Router
+ System capabilities enabled   : Bridge, Router
+
+LLDP neighbor-information of port 246[FortyGigE2/0/41]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 407 days, 21 hours, 51 minutes, 39 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 4cae-a3b3-3cfb
+ Port ID type        : Interface name
+ Port ID             : FortyGigE1/0/42
+ Time to live        : 121
+ Port description    : IRF-PORT
+ System name         : JVE-DC-Q13-TOR-STK-01
+ System description  : HPE Comware Platform Software, Software Version 7.1.045, 
+                       Release 2432P06
+                       HPE FF 5700-32XGT-8XG-2QSFP+ Switch
+                       Copyright (c) 2010-2018 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+
+LLDP neighbor-information of port 247[FortyGigE2/0/42]:
+LLDP agent nearest-bridge:
+ LLDP neighbor index : 1
+ Update time         : 407 days, 21 hours, 51 minutes, 39 seconds
+ Chassis type        : MAC address
+ Chassis ID          : 4cae-a3b3-3cfb
+ Port ID type        : Interface name
+ Port ID             : FortyGigE1/0/41
+ Time to live        : 121
+ Port description    : IRF-PORT
+ System name         : JVE-DC-Q13-TOR-STK-01
+ System description  : HPE Comware Platform Software, Software Version 7.1.045, 
+                       Release 2432P06
+                       HPE FF 5700-32XGT-8XG-2QSFP+ Switch
+                       Copyright (c) 2010-2018 Hewlett Packard Enterprise Develo
+                       pment LP
+ System capabilities supported : Bridge, Router, Customer Bridge, Service Bridge
+ System capabilities enabled   : Bridge, Router, Customer Bridge
+
+<JVE-DC-Q13-TOR-STK-01>
+
+JVE-DC-T28-DM4270-A1# show lldp neighbors detail 
+lldp neighbors hundred-gigabit-ethernet-1/1/1
+ neighbor 1
+  chassis-id-subtype mac-address
+  chassis-id 70:cd:91:e2:c9:60
+  system-name JVE-DC-T28-DM4270-A2
+  system-description "DATACOM, DM4270, 48XS+6CX, 8.6.0-001-1-gece5e46c49"
+  system-capabilities-supported bridge,router
+  system-capabilities-enabled bridge,router
+  port-id-subtype interface-name
+  port-id hundred-gigabit-ethernet-1/1/1
+  port-description hundred-gigabit-ethernet-1/1/1
+lldp neighbors hundred-gigabit-ethernet-1/1/2
+ neighbor 1
+  chassis-id-subtype mac-address
+  chassis-id 70:cd:91:2c:8e:61
+  system-name JVE-DC-T25-DM4270-B1
+  system-description "DATACOM, DM4270, 48XS+6CX, 8.6.0-001-1-gece5e46c49"
+  system-capabilities-supported bridge,router
+  system-capabilities-enabled bridge,router
+  port-id-subtype interface-name
+  port-id hundred-gigabit-ethernet-1/1/2
+  port-description hundred-gigabit-ethernet-1/1/2
+lldp neighbors hundred-gigabit-ethernet-1/1/3
+lldp neighbors hundred-gigabit-ethernet-1/1/4
+ neighbor 1
+  chassis-id-subtype mac-address
+  chassis-id e0:cc:7a:33:4d:20
+  system-name JVE-DC-HUAWEI-PE01
+  system-description "Huawei Switch S6720-54C-EI-48S-DC\r\nHuawei Versatile Routing Platform Software\r\nVRP (R) software, Version 5.170 (S6720 V200R021C00SPC100)\r\nCopyright (C) 2000-2021 HUAWEI TECH Co., Ltd."
+  system-capabilities-supported bridge,router
+  system-capabilities-enabled bridge,router
+  port-id-subtype interface-name
+  port-id 40GE0/0/2
+  port-description DM4270_A1-HUN1/1/4
+lldp neighbors hundred-gigabit-ethernet-1/1/5
+lldp neighbors hundred-gigabit-ethernet-1/1/6
+lldp neighbors ten-gigabit-ethernet-1/1/1
+ neighbor 1
+  chassis-id-subtype mac-address
+  chassis-id 48:0f:cf:d3:c8:a1
+  system-name JVE-DC-Q02-TOR-STK-01
+  system-description "HPE Comware Platform Software, Software Version 7.1.045, Release 3111P02\r\nHPE 5130-24G-4SFP+ EI Brazil Switch\r\nCopyright (c) 2010-2015 Hewlett Packard Enterprise Development LP"
+  system-capabilities-supported bridge,router,cvlan-component,svlan-component
+  system-capabilities-enabled bridge,router,cvlan-component
+  port-id-subtype interface-name
+  port-id Ten-GigabitEthernet1/0/27
+  port-description UPLINK-A
+lldp neighbors ten-gigabit-ethernet-1/1/10
+lldp neighbors ten-gigabit-ethernet-1/1/11
+lldp neighbors ten-gigabit-ethernet-1/1/12
+lldp neighbors ten-gigabit-ethernet-1/1/13
+ neighbor 1
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:69:84:1a
+  system-name JVE-DC-J02-TOR-01
+  system-description "DATACOM, DM4100, ETH20GT+4GC+4XX+L3, Version 15.2.12"
+  system-capabilities-supported bridge,router
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id eth-1/27
+  port-description "Ethernet 1/27"
+lldp neighbors ten-gigabit-ethernet-1/1/14
+ neighbor 1
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:66:97:70
+  system-name JVE-DC-T28-DM4100-A
+  system-description "DATACOM, DM4100, ETH20GT+4GC+2XX+S+L3, Version 15.2.4"
+  system-capabilities-supported bridge,router
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port25
+  port-description "Ethernet 1/26"
+lldp neighbors ten-gigabit-ethernet-1/1/15
+lldp neighbors ten-gigabit-ethernet-1/1/16
+lldp neighbors ten-gigabit-ethernet-1/1/17
+lldp neighbors ten-gigabit-ethernet-1/1/18
+lldp neighbors ten-gigabit-ethernet-1/1/19
+lldp neighbors ten-gigabit-ethernet-1/1/2
+ neighbor 4
+  chassis-id-subtype mac-address
+  chassis-id 94:3f:c2:07:12:ed
+  system-name JVE-DC-M13-TOR-STK-01
+  system-description "HPE Comware Platform Software, Software Version 7.1.045, Release 2432P05\r\nHPE FF 5700-32XGT-8XG-2QSFP+ Switch\r\nCopyright (c) 2010-2017 Hewlett Packard Enterprise Development LP"
+  system-capabilities-supported bridge,router,cvlan-component,svlan-component
+  system-capabilities-enabled bridge,router,cvlan-component
+  port-id-subtype interface-name
+  port-id Ten-GigabitEthernet1/0/35
+  port-description DM4008A
+lldp neighbors ten-gigabit-ethernet-1/1/20
+lldp neighbors ten-gigabit-ethernet-1/1/21
+lldp neighbors ten-gigabit-ethernet-1/1/22
+lldp neighbors ten-gigabit-ethernet-1/1/23
+lldp neighbors ten-gigabit-ethernet-1/1/24
+lldp neighbors ten-gigabit-ethernet-1/1/25
+lldp neighbors ten-gigabit-ethernet-1/1/26
+lldp neighbors ten-gigabit-ethernet-1/1/27
+lldp neighbors ten-gigabit-ethernet-1/1/28
+lldp neighbors ten-gigabit-ethernet-1/1/29
+lldp neighbors ten-gigabit-ethernet-1/1/3
+lldp neighbors ten-gigabit-ethernet-1/1/30
+lldp neighbors ten-gigabit-ethernet-1/1/31
+lldp neighbors ten-gigabit-ethernet-1/1/32
+lldp neighbors ten-gigabit-ethernet-1/1/33
+lldp neighbors ten-gigabit-ethernet-1/1/34
+lldp neighbors ten-gigabit-ethernet-1/1/35
+lldp neighbors ten-gigabit-ethernet-1/1/36
+lldp neighbors ten-gigabit-ethernet-1/1/37
+lldp neighbors ten-gigabit-ethernet-1/1/38
+lldp neighbors ten-gigabit-ethernet-1/1/39
+lldp neighbors ten-gigabit-ethernet-1/1/4
+ neighbor 4
+  chassis-id-subtype mac-address
+  chassis-id 94:3f:c2:07:12:ed
+  system-name JVE-DC-M13-TOR-STK-01
+  system-description "HPE Comware Platform Software, Software Version 7.1.045, Release 2432P05\r\nHPE FF 5700-32XGT-8XG-2QSFP+ Switch\r\nCopyright (c) 2010-2017 Hewlett Packard Enterprise Development LP"
+  system-capabilities-supported bridge,router,cvlan-component,svlan-component
+  system-capabilities-enabled bridge,router,cvlan-component
+  port-id-subtype interface-name
+  port-id Ten-GigabitEthernet2/0/35
+  port-description DM4008A
+lldp neighbors ten-gigabit-ethernet-1/1/40
+lldp neighbors ten-gigabit-ethernet-1/1/41
+lldp neighbors ten-gigabit-ethernet-1/1/42
+lldp neighbors ten-gigabit-ethernet-1/1/43
+lldp neighbors ten-gigabit-ethernet-1/1/44
+lldp neighbors ten-gigabit-ethernet-1/1/45
+lldp neighbors ten-gigabit-ethernet-1/1/46
+lldp neighbors ten-gigabit-ethernet-1/1/47
+lldp neighbors ten-gigabit-ethernet-1/1/48
+lldp neighbors ten-gigabit-ethernet-1/1/5
+ neighbor 72
+  chassis-id-subtype mac-address
+  chassis-id 7c:d9:a0:37:ed:60
+  system-name AVT-DC-BECOMEX-JVE
+  system-description "Huawei Switch S6730-H48X6C\r\nHuawei Versatile Routing Platform Software\r\nVRP (R) software, Version 5.170 (S6730 V200R019C10SPC500)\r\nCopyright (C) 2000-2020 HUAWEI TECH Co., Ltd."
+  system-capabilities-supported bridge,router
+  system-capabilities-enabled bridge,router
+  port-id-subtype interface-name
+  port-id XGigabitEthernet1/0/10
+  port-description PE01-DC-JVE-VLANS-QINQ
+lldp neighbors ten-gigabit-ethernet-1/1/6
+ neighbor 1
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:66:97:70
+  system-name JVE-DC-T28-DM4100-A
+  system-description "DATACOM, DM4100, ETH20GT+4GC+2XX+S+L3, Version 15.2.4"
+  system-capabilities-supported bridge,router
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port89
+  port-description "Ethernet 2/26"
+lldp neighbors ten-gigabit-ethernet-1/1/7
+lldp neighbors ten-gigabit-ethernet-1/1/8
+lldp neighbors ten-gigabit-ethernet-1/1/9
+JVE-DC-T28-DM4270-A1#                 
+
+JVE-DC-T25-DM4270-B1# show lldp neighbors detail 
+lldp neighbors hundred-gigabit-ethernet-1/1/1
+ neighbor 1
+  chassis-id-subtype mac-address
+  chassis-id 70:cd:91:e2:e6:0d
+  system-name JVE-DC-T25-DM4270-B2
+  system-description "DATACOM, DM4270, 48XS+6CX, 8.6.0-001-1-gece5e46c49"
+  system-capabilities-supported bridge,router
+  system-capabilities-enabled bridge,router
+  port-id-subtype interface-name
+  port-id hundred-gigabit-ethernet-1/1/1
+  port-description hundred-gigabit-ethernet-1/1/1
+lldp neighbors hundred-gigabit-ethernet-1/1/2
+ neighbor 3
+  chassis-id-subtype mac-address
+  chassis-id 70:cd:91:2c:73:17
+  system-name JVE-DC-T28-DM4270-A1
+  system-description "DATACOM, DM4270, 48XS+6CX, 8.6.0-001-1-gece5e46c49"
+  system-capabilities-supported bridge,router
+  system-capabilities-enabled bridge,router
+  port-id-subtype interface-name
+  port-id hundred-gigabit-ethernet-1/1/2
+  port-description hundred-gigabit-ethernet-1/1/2
+lldp neighbors hundred-gigabit-ethernet-1/1/3
+lldp neighbors hundred-gigabit-ethernet-1/1/4
+ neighbor 4
+  chassis-id-subtype mac-address
+  chassis-id e0:cc:7a:33:4d:20
+  system-name JVE-DC-HUAWEI-PE01
+  system-description "Huawei Switch S6720-54C-EI-48S-DC\r\nHuawei Versatile Routing Platform Software\r\nVRP (R) software, Version 5.170 (S6720 V200R021C00SPC100)\r\nCopyright (C) 2000-2021 HUAWEI TECH Co., Ltd."
+  system-capabilities-supported bridge,router
+  system-capabilities-enabled bridge,router
+  port-id-subtype interface-name
+  port-id 40GE1/0/2
+  port-description DM4270_B1-HUN1/1/4
+lldp neighbors hundred-gigabit-ethernet-1/1/5
+ neighbor 2
+  chassis-id-subtype mac-address
+  chassis-id e0:9d:73:35:88:5b
+  system-name ""
+  system-description ""
+  system-capabilities-supported ""
+  system-capabilities-enabled ""
+  port-id-subtype mac-address
+  port-id e0:9d:73:35:88:59
+  port-description "ConnectX-6 Dx, 100G/50G/40G/25G/10G/1G QSFP"
+lldp neighbors hundred-gigabit-ethernet-1/1/6
+ neighbor 3
+  chassis-id-subtype mac-address
+  chassis-id 50:00:e6:41:1f:84
+  system-name ""
+  system-description ""
+  system-capabilities-supported ""
+  system-capabilities-enabled ""
+  port-id-subtype mac-address
+  port-id 50:00:e6:41:1f:82
+  port-description "ConnectX-6 Dx, 100G/50G/40G/25G/10G/1G QSFP"
+lldp neighbors ten-gigabit-ethernet-1/1/1
+ neighbor 5
+  chassis-id-subtype mac-address
+  chassis-id 48:0f:cf:d3:c8:a1
+  system-name JVE-DC-Q02-TOR-STK-01
+  system-description "HPE Comware Platform Software, Software Version 7.1.045, Release 3111P02\r\nHPE 5130-24G-4SFP+ EI Brazil Switch\r\nCopyright (c) 2010-2015 Hewlett Packard Enterprise Development LP"
+  system-capabilities-supported bridge,router,cvlan-component,svlan-component
+  system-capabilities-enabled bridge,router,cvlan-component
+  port-id-subtype interface-name
+  port-id Ten-GigabitEthernet2/0/27
+  port-description UPLINK-B
+lldp neighbors ten-gigabit-ethernet-1/1/10
+lldp neighbors ten-gigabit-ethernet-1/1/11
+lldp neighbors ten-gigabit-ethernet-1/1/12
+lldp neighbors ten-gigabit-ethernet-1/1/13
+lldp neighbors ten-gigabit-ethernet-1/1/14
+lldp neighbors ten-gigabit-ethernet-1/1/15
+lldp neighbors ten-gigabit-ethernet-1/1/16
+lldp neighbors ten-gigabit-ethernet-1/1/17
+lldp neighbors ten-gigabit-ethernet-1/1/18
+lldp neighbors ten-gigabit-ethernet-1/1/19
+lldp neighbors ten-gigabit-ethernet-1/1/2
+ neighbor 3
+  chassis-id-subtype mac-address
+  chassis-id 94:3f:c2:07:12:ed
+  system-name JVE-DC-M13-TOR-STK-01
+  system-description "HPE Comware Platform Software, Software Version 7.1.045, Release 2432P05\r\nHPE FF 5700-32XGT-8XG-2QSFP+ Switch\r\nCopyright (c) 2010-2017 Hewlett Packard Enterprise Development LP"
+  system-capabilities-supported bridge,router,cvlan-component,svlan-component
+  system-capabilities-enabled bridge,router,cvlan-component
+  port-id-subtype interface-name
+  port-id Ten-GigabitEthernet1/0/36
+  port-description DM4008B
+lldp neighbors ten-gigabit-ethernet-1/1/20
+lldp neighbors ten-gigabit-ethernet-1/1/21
+lldp neighbors ten-gigabit-ethernet-1/1/22
+lldp neighbors ten-gigabit-ethernet-1/1/23
+lldp neighbors ten-gigabit-ethernet-1/1/24
+lldp neighbors ten-gigabit-ethernet-1/1/25
+lldp neighbors ten-gigabit-ethernet-1/1/26
+lldp neighbors ten-gigabit-ethernet-1/1/27
+lldp neighbors ten-gigabit-ethernet-1/1/28
+lldp neighbors ten-gigabit-ethernet-1/1/29
+lldp neighbors ten-gigabit-ethernet-1/1/3
+lldp neighbors ten-gigabit-ethernet-1/1/30
+lldp neighbors ten-gigabit-ethernet-1/1/31
+lldp neighbors ten-gigabit-ethernet-1/1/32
+lldp neighbors ten-gigabit-ethernet-1/1/33
+lldp neighbors ten-gigabit-ethernet-1/1/34
+lldp neighbors ten-gigabit-ethernet-1/1/35
+lldp neighbors ten-gigabit-ethernet-1/1/36
+lldp neighbors ten-gigabit-ethernet-1/1/37
+lldp neighbors ten-gigabit-ethernet-1/1/38
+lldp neighbors ten-gigabit-ethernet-1/1/39
+lldp neighbors ten-gigabit-ethernet-1/1/4
+ neighbor 4
+  chassis-id-subtype mac-address
+  chassis-id 94:3f:c2:07:12:ed
+  system-name JVE-DC-M13-TOR-STK-01
+  system-description "HPE Comware Platform Software, Software Version 7.1.045, Release 2432P05\r\nHPE FF 5700-32XGT-8XG-2QSFP+ Switch\r\nCopyright (c) 2010-2017 Hewlett Packard Enterprise Development LP"
+  system-capabilities-supported bridge,router,cvlan-component,svlan-component
+  system-capabilities-enabled bridge,router,cvlan-component
+  port-id-subtype interface-name
+  port-id Ten-GigabitEthernet2/0/36
+  port-description DM4008B
+lldp neighbors ten-gigabit-ethernet-1/1/40
+lldp neighbors ten-gigabit-ethernet-1/1/41
+lldp neighbors ten-gigabit-ethernet-1/1/42
+lldp neighbors ten-gigabit-ethernet-1/1/43
+lldp neighbors ten-gigabit-ethernet-1/1/44
+lldp neighbors ten-gigabit-ethernet-1/1/45
+lldp neighbors ten-gigabit-ethernet-1/1/46
+lldp neighbors ten-gigabit-ethernet-1/1/47
+lldp neighbors ten-gigabit-ethernet-1/1/48
+lldp neighbors ten-gigabit-ethernet-1/1/5
+ neighbor 2
+  chassis-id-subtype mac-address
+  chassis-id 7c:d9:a0:37:ed:60
+  system-name AVT-DC-BECOMEX-JVE
+  system-description "Huawei Switch S6730-H48X6C\r\nHuawei Versatile Routing Platform Software\r\nVRP (R) software, Version 5.170 (S6730 V200R019C10SPC500)\r\nCopyright (C) 2000-2020 HUAWEI TECH Co., Ltd."
+  system-capabilities-supported bridge,router
+  system-capabilities-enabled bridge,router
+  port-id-subtype interface-name
+  port-id XGigabitEthernet0/0/10
+  port-description PE01-DC-JVE-VLANS-QINQ
+lldp neighbors ten-gigabit-ethernet-1/1/6
+ neighbor 4
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:64:cb:d4
+  system-name JVE-DC-T25-DM4100-B
+  system-description "DATACOM, DM4100, ETH20GT+4GC+2XX+S+MPLS, Version 15.2.4"
+  system-capabilities-supported bridge,router
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port25
+  port-description "Ethernet 1/26"
+lldp neighbors ten-gigabit-ethernet-1/1/7
+lldp neighbors ten-gigabit-ethernet-1/1/8
+lldp neighbors ten-gigabit-ethernet-1/1/9
+JVE-DC-T25-DM4270-B1#            
+
+JVE-DC-T28-DM4270-A2# show lldp neighbors detail 
+lldp neighbors hundred-gigabit-ethernet-1/1/1
+ neighbor 4
+  chassis-id-subtype mac-address
+  chassis-id 70:cd:91:2c:73:17
+  system-name JVE-DC-T28-DM4270-A1
+  system-description "DATACOM, DM4270, 48XS+6CX, 8.6.0-001-1-gece5e46c49"
+  system-capabilities-supported bridge,router
+  system-capabilities-enabled bridge,router
+  port-id-subtype interface-name
+  port-id hundred-gigabit-ethernet-1/1/1
+  port-description hundred-gigabit-ethernet-1/1/1
+lldp neighbors hundred-gigabit-ethernet-1/1/2
+lldp neighbors hundred-gigabit-ethernet-1/1/3
+lldp neighbors hundred-gigabit-ethernet-1/1/4
+lldp neighbors hundred-gigabit-ethernet-1/1/5
+lldp neighbors hundred-gigabit-ethernet-1/1/6
+ neighbor 2
+  chassis-id-subtype mac-address
+  chassis-id 94:90:10:a6:e5:41
+  system-name JVE-DC-J11-TOR-STK-01
+  system-description "Huawei Switch\r\nHuawei YunShan OS\r\nVersion 1.23.1.1 (S6700 V600R023C10SPC500)\r\nCopyright (C) 2021-2024 Huawei Technologies Co., Ltd.\r\nHUAWEI CloudEngine S6750-H\r\n"
+  system-capabilities-supported bridge,router
+  system-capabilities-enabled bridge,router
+  port-id-subtype interface-name
+  port-id 100GE1/0/1
+  port-description DM4270_A2
+lldp neighbors ten-gigabit-ethernet-1/1/1
+ neighbor 24
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:c5:a3:82
+  system-name EDD-MILIUM-000.613
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16.24"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port4
+  port-description "ethernet 1/4"
+lldp neighbors ten-gigabit-ethernet-1/1/10
+ neighbor 35
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:c8:ad:4d
+  system-name EDD-ASCENSUS-MATRIZ-000.323
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16.12"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port4
+  port-description "ethernet 1/4"
+lldp neighbors ten-gigabit-ethernet-1/1/11
+ neighbor 36
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:b7:65:a2
+  system-name EDD-AYMORE_PALHARES-000.505
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16.12"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port4
+  port-description "ethernet 1/4"
+lldp neighbors ten-gigabit-ethernet-1/1/12
+ neighbor 51
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:1f:a2:89
+  system-name EDD-TELEBRAS-000.000
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16.12"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port2
+  port-description "ethernet 1/2"
+lldp neighbors ten-gigabit-ethernet-1/1/13
+ neighbor 38
+  chassis-id-subtype mac-address
+  chassis-id 70:cd:91:68:9f:af
+  system-name EDD-CMDI-000.289
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16.20"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port4
+  port-description "ethernet 1/4"
+lldp neighbors ten-gigabit-ethernet-1/1/14
+ neighbor 39
+  chassis-id-subtype mac-address
+  chassis-id 70:cd:91:29:ce:b6
+  system-name EDD-SARDAGNA-000.651
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16.12"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port4
+  port-description "ethernet 1/4"
+lldp neighbors ten-gigabit-ethernet-1/1/15
+ neighbor 49
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:2f:21:63
+  system-name DM4370-NG-INFO
+  system-description "DATACOM, DM4370, 4GT+4GX+4XS, 4.8.0-209-1-gde70719"
+  system-capabilities-supported bridge,router
+  system-capabilities-enabled bridge,router
+  port-id-subtype interface-name
+  port-id ten-gigabit-ethernet-1/1/4
+  port-description ten-gigabit-ethernet-1/1/4
+lldp neighbors ten-gigabit-ethernet-1/1/16
+ neighbor 114
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:2f:30:dd
+  system-name EDD-ABP_CONTABIL-TAG4GK2IYX56
+  system-description "DATACOM, DM4370, 4GT+4GX+4XS, 9.8.2-011-1-ga5b4755e82"
+  system-capabilities-supported bridge,router
+  system-capabilities-enabled bridge,router
+  port-id-subtype interface-name
+  port-id ten-gigabit-ethernet-1/1/2
+  port-description ten-gigabit-ethernet-1/1/2
+lldp neighbors ten-gigabit-ethernet-1/1/17
+lldp neighbors ten-gigabit-ethernet-1/1/18
+lldp neighbors ten-gigabit-ethernet-1/1/19
+ neighbor 19
+  chassis-id-subtype mac-address
+  chassis-id 70:cd:91:a1:1e:9b
+  system-name EDD-NEODC-DEPOSITO-000.055
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.18.6"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port4
+  port-description "ethernet 1/4"
+lldp neighbors ten-gigabit-ethernet-1/1/2
+ neighbor 49
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:1f:a2:62
+  system-name EDD-UNIMED-ANITTA-000.058
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16.12"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port4
+  port-description "ethernet 1/4"
+lldp neighbors ten-gigabit-ethernet-1/1/20
+lldp neighbors ten-gigabit-ethernet-1/1/21
+ neighbor 40
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:6e:e9:04
+  system-name EDD-DIMEDPANVEL_GARTEN-000.211
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16.12"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port4
+  port-description "ethernet 1/4"
+lldp neighbors ten-gigabit-ethernet-1/1/22
+ neighbor 29
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:6e:e9:45
+  system-name EDD-EMBRACO-000.634
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16.12"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port4
+  port-description "ethernet 1/4"
+lldp neighbors ten-gigabit-ethernet-1/1/23
+ neighbor 23
+  chassis-id-subtype mac-address
+  chassis-id 70:cd:91:07:cb:54
+  system-name EDD-CLAMED1GB-000.611
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16.12"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port4
+  port-description "ethernet 1/4"
+lldp neighbors ten-gigabit-ethernet-1/1/24
+ neighbor 59
+  chassis-id-subtype mac-address
+  chassis-id 70:cd:91:a1:1b:74
+  system-name EDD-URBANO-000.000
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16.24"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port4
+  port-description "ethernet 1/4"
+lldp neighbors ten-gigabit-ethernet-1/1/25
+ neighbor 74
+  chassis-id-subtype mac-address
+  chassis-id 70:cd:91:ce:7f:3f
+  system-name DM4100-TMT2-000.002
+  system-description "DATACOM, DM4100, ETH24GX+4XX+L3, Version 15.2.18"
+  system-capabilities-supported bridge,router
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id eth-1/28
+  port-description "Ethernet 1/28"
+lldp neighbors ten-gigabit-ethernet-1/1/26
+lldp neighbors ten-gigabit-ethernet-1/1/27
+ neighbor 56
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:2f:28:67
+  system-name DM4370-KRONA-000-116
+  system-description "DATACOM, DM4370, 4GT+4GX+4XS, 10.4.4-001-1-ga8dd435ee7"
+  system-capabilities-supported bridge,router
+  system-capabilities-enabled bridge,router
+  port-id-subtype interface-name
+  port-id ten-gigabit-ethernet-1/1/2
+  port-description ten-gigabit-ethernet-1/1/2
+lldp neighbors ten-gigabit-ethernet-1/1/28
+ neighbor 21
+  chassis-id-subtype mac-address
+  chassis-id 70:cd:91:e7:2d:03
+  system-name DM4100-OPENTECH-011
+  system-description "DATACOM, DM4100, ETH24GX+4XX+L3, Version 15.2.18"
+  system-capabilities-supported bridge,router
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id eth-1/28
+  port-description "Ethernet 1/28"
+lldp neighbors ten-gigabit-ethernet-1/1/29
+lldp neighbors ten-gigabit-ethernet-1/1/3
+ neighbor 72
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:2f:22:ad
+  system-name DM4370-ALT-TAGUPFWE018D
+  system-description "DATACOM, DM4370, 4GT+4GX+4XS, 9.8.2-011-1-ga5b4755e82"
+  system-capabilities-supported bridge,router
+  system-capabilities-enabled bridge,router
+  port-id-subtype interface-name
+  port-id ten-gigabit-ethernet-1/1/2
+  port-description ten-gigabit-ethernet-1/1/2
+lldp neighbors ten-gigabit-ethernet-1/1/30
+lldp neighbors ten-gigabit-ethernet-1/1/31
+ neighbor 26
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:1f:a2:2e
+  system-name EDD-DIMEDPANVEL_OTTO-TAG4DULS73FT-000.054
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16.12"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port4
+  port-description "ethernet 1/4"
+lldp neighbors ten-gigabit-ethernet-1/1/32
+ neighbor 47
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:1f:b8:52
+  system-name EDD-IBRASCAN_NEOGRID-000.000
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16.12"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port4
+  port-description "ethernet 1/4"
+lldp neighbors ten-gigabit-ethernet-1/1/33
+ neighbor 77
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:c5:9e:d6
+  system-name SW2104-KRESS-StANTONIO-003
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16.12"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port4
+  port-description "ethernet 1/4"
+lldp neighbors ten-gigabit-ethernet-1/1/34
+ neighbor 116
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:c7:7a:17
+  system-name EDD-ALT_CELESC-000.000
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16.12"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port4
+  port-description "ethernet 1/4"
+lldp neighbors ten-gigabit-ethernet-1/1/35
+lldp neighbors ten-gigabit-ethernet-1/1/36
+ neighbor 50
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:2f:27:01
+  system-name DM4370-ALT-CINDACTA-TAG9I05HLQ1V
+  system-description "DATACOM, DM4370, 4GT+4GX+4XS, 4.8.0-209-1-gde70719"
+  system-capabilities-supported bridge,router
+  system-capabilities-enabled bridge,router
+  port-id-subtype interface-name
+  port-id ten-gigabit-ethernet-1/1/2
+  port-description ten-gigabit-ethernet-1/1/2
+lldp neighbors ten-gigabit-ethernet-1/1/37
+ neighbor 67
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:ca:c8:15
+  system-name EDD-GLOBAL-FILIAL-000.356
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16.12"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port4
+  port-description "ethernet 1/4"
+lldp neighbors ten-gigabit-ethernet-1/1/38
+lldp neighbors ten-gigabit-ethernet-1/1/39
+ neighbor 24
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:ca:8f:e8
+  system-name SW2301-SERCOMPE-000388
+  system-description "DM2301 4GT+2GX 2017-04-26T14:23:05-03:00"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype local
+  port-id 6
+  port-description "GigabitEthernet 1/6"
+lldp neighbors ten-gigabit-ethernet-1/1/4
+ neighbor 98
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:28:df:72
+  system-name EDD-PANVEL_ALBANO_SCHMIDT-000.000
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16.12"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port4
+  port-description "ethernet 1/4"
+lldp neighbors ten-gigabit-ethernet-1/1/40
+ neighbor 20
+  chassis-id-subtype mac-address
+  chassis-id 70:cd:91:a1:03:c4
+  system-name EDD-NEUROVIE_ATVMED-000.717
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16.24"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port4
+  port-description "ethernet 1/4"
+lldp neighbors ten-gigabit-ethernet-1/1/41
+lldp neighbors ten-gigabit-ethernet-1/1/42
+lldp neighbors ten-gigabit-ethernet-1/1/43
+ neighbor 1
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:c7:5c:49
+  system-name EDD-TESTE-14426047
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16.12"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port4
+  port-description "ethernet 1/4"
+lldp neighbors ten-gigabit-ethernet-1/1/44
+ neighbor 42
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:c7:36:00
+  system-name EDD-BOMBEIROS-DONAFRANCISCA-000.301
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16.12"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port4
+  port-description "ethernet 1/4"
+lldp neighbors ten-gigabit-ethernet-1/1/45
+lldp neighbors ten-gigabit-ethernet-1/1/46
+lldp neighbors ten-gigabit-ethernet-1/1/47
+lldp neighbors ten-gigabit-ethernet-1/1/48
+lldp neighbors ten-gigabit-ethernet-1/1/5
+ neighbor 60
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:c2:4a:e1
+  system-name EDD-QUIMIDROL-JOAOCOLIN-000.254
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16.12"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port4
+  port-description "ethernet 1/4"
+lldp neighbors ten-gigabit-ethernet-1/1/6
+ neighbor 24
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:1f:a1:b9
+  system-name EDD-QUIMIDROL-DF-000.041
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16.12"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port4
+  port-description "ethernet 1/4"
+lldp neighbors ten-gigabit-ethernet-1/1/7
+ neighbor 18
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:28:dd:93
+  system-name EDD-LEVEL3-WHIRLPOOL-000.561
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16.12"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port4
+  port-description "ethernet 1/4"
+lldp neighbors ten-gigabit-ethernet-1/1/8
+ neighbor 92
+  chassis-id-subtype mac-address
+  chassis-id 70:cd:91:07:cf:f9
+  system-name EDD-SADALLA-FILIAL-619
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16.12"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port4
+  port-description "ethernet 1/4"
+lldp neighbors ten-gigabit-ethernet-1/1/9
+ neighbor 36
+  chassis-id-subtype mac-address
+  chassis-id 70:cd:91:e7:2c:c7
+  system-name EDD-KRONA-VIQUA-000.000
+  system-description "DATACOM, DM4100, ETH24GX+4XX+L3, Version 15.2.18"
+  system-capabilities-supported bridge,router
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id eth-1/27
+  port-description "Ethernet 1/27"
+JVE-DC-T28-DM4270-A2#    
+JVE-DC-T25-DM4270-B2# show lldp neighbors detail 
+lldp neighbors hundred-gigabit-ethernet-1/1/1
+ neighbor 2
+  chassis-id-subtype mac-address
+  chassis-id 70:cd:91:2c:8e:61
+  system-name JVE-DC-T25-DM4270-B1
+  system-description "DATACOM, DM4270, 48XS+6CX, 8.6.0-001-1-gece5e46c49"
+  system-capabilities-supported bridge,router
+  system-capabilities-enabled bridge,router
+  port-id-subtype interface-name
+  port-id hundred-gigabit-ethernet-1/1/1
+  port-description hundred-gigabit-ethernet-1/1/1
+lldp neighbors hundred-gigabit-ethernet-1/1/2
+lldp neighbors hundred-gigabit-ethernet-1/1/3
+lldp neighbors hundred-gigabit-ethernet-1/1/4
+lldp neighbors hundred-gigabit-ethernet-1/1/5
+lldp neighbors hundred-gigabit-ethernet-1/1/6
+lldp neighbors ten-gigabit-ethernet-1/1/1
+ neighbor 37
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:c5:a3:82
+  system-name EDD-MILIUM-000.613
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16.24"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port2
+  port-description "ethernet 1/2"
+lldp neighbors ten-gigabit-ethernet-1/1/10
+ neighbor 44
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:c2:5e:b1
+  system-name EDD-ASCENSUS-MISSISSIPPI-000.257
+  system-description "DATACOM, DM2106 4GX, Version 5.16.12"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port2
+  port-description "ethernet 1/2"
+lldp neighbors ten-gigabit-ethernet-1/1/11
+ neighbor 24
+  chassis-id-subtype mac-address
+  chassis-id 70:cd:91:07:ca:c5
+  system-name EDD-LEPPER-MATRIZ-000.612
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16.12"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port2
+  port-description "ethernet 1/2"
+lldp neighbors ten-gigabit-ethernet-1/1/12
+ neighbor 70
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:1f:b5:e2
+  system-name EDD-EXPOVILLE-000.094
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port2
+  port-description "ethernet 1/2"
+lldp neighbors ten-gigabit-ethernet-1/1/13
+ neighbor 55
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:1f:a3:a7
+  system-name EDD-ARMAZEN-000.073
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16.12"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port2
+  port-description "ethernet 1/2"
+lldp neighbors ten-gigabit-ethernet-1/1/14
+ neighbor 42
+  chassis-id-subtype mac-address
+  chassis-id 70:cd:91:a1:1b:cf
+  system-name EDD-ANAGE-BLUMENAU-000.071
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16.24"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port2
+  port-description "ethernet 1/2"
+lldp neighbors ten-gigabit-ethernet-1/1/15
+ neighbor 265
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:2f:2c:c5
+  system-name HOTEL-ALVEN-TAGPG8QSEO5X
+  system-description "DATACOM, DM4370, 4GT+4GX+4XS, 9.8.2-011-1-ga5b4755e82"
+  system-capabilities-supported bridge,router
+  system-capabilities-enabled bridge,router
+  port-id-subtype interface-name
+  port-id ten-gigabit-ethernet-1/1/2
+  port-description ten-gigabit-ethernet-1/1/2
+lldp neighbors ten-gigabit-ethernet-1/1/16
+ neighbor 56
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:2f:27:d7
+  system-name DM4370-ITAPOA-TAGI0GKOCYS7
+  system-description "DATACOM, DM4370, 4GT+4GX+4XS, 10.4.4-001-1-ga8dd435ee7"
+  system-capabilities-supported bridge,router
+  system-capabilities-enabled bridge,router
+  port-id-subtype interface-name
+  port-id ten-gigabit-ethernet-1/1/4
+  port-description ten-gigabit-ethernet-1/1/4
+lldp neighbors ten-gigabit-ethernet-1/1/17
+ neighbor 44
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:b7:6b:04
+  system-name EDD-SUPERMERCADOPOVO-JARIVATUBA-000.506
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16.12"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port2
+  port-description "ethernet 1/2"
+lldp neighbors ten-gigabit-ethernet-1/1/18
+lldp neighbors ten-gigabit-ethernet-1/1/19
+ neighbor 46
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:c7:64:4c
+  system-name EDD-HACASA-SANSCLUB-000
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16.4"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port2
+  port-description "ethernet 1/2"
+lldp neighbors ten-gigabit-ethernet-1/1/2
+ neighbor 32
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:6d:13:d5
+  system-name EDD-DIMEDPANVEL_PARANA-000.190
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16.12"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port2
+  port-description "ethernet 1/2"
+lldp neighbors ten-gigabit-ethernet-1/1/20
+lldp neighbors ten-gigabit-ethernet-1/1/21
+ neighbor 23
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:c1:02:17
+  system-name EDD-DOHLER-1-000.229
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16.12"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port2
+  port-description "ethernet 1/2"
+lldp neighbors ten-gigabit-ethernet-1/1/22
+ neighbor 44
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:6e:e9:45
+  system-name EDD-EMBRACO-000.634
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16.12"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port2
+  port-description "ethernet 1/2"
+lldp neighbors ten-gigabit-ethernet-1/1/23
+ neighbor 36
+  chassis-id-subtype mac-address
+  chassis-id 70:cd:91:07:cb:6e
+  system-name EDD-CLAMED-000.610
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16.12"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port2
+  port-description "ethernet 1/2"
+lldp neighbors ten-gigabit-ethernet-1/1/24
+ neighbor 29
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:1f:95:55
+  system-name EDD-UNIMED_GERMANO_STEIN-TAG6N15Z49X0
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16.12"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port2
+  port-description "ethernet 1/2"
+lldp neighbors ten-gigabit-ethernet-1/1/25
+ neighbor 83
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:62:da:ed
+  system-name DM4100-TMT-000.110
+  system-description "DATACOM, DM4100, ETH24GX+4XX+L3, Version 15.2.16"
+  system-capabilities-supported bridge,router
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id eth-1/27
+  port-description "Ethernet 1/27"
+lldp neighbors ten-gigabit-ethernet-1/1/26
+lldp neighbors ten-gigabit-ethernet-1/1/27
+ neighbor 25
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:2f:27:ed
+  system-name DM4370_KRONA_000-115
+  system-description "DATACOM, DM4370, 4GT+4GX+4XS, 10.4.4-001-1-ga8dd435ee7"
+  system-capabilities-supported bridge,router
+  system-capabilities-enabled bridge,router
+  port-id-subtype interface-name
+  port-id ten-gigabit-ethernet-1/1/4
+  port-description ten-gigabit-ethernet-1/1/4
+lldp neighbors ten-gigabit-ethernet-1/1/28
+ neighbor 14
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:63:76:73
+  system-name DM4100-OPENTECH-000-153
+  system-description "DATACOM, DM4100, ETH24GX+4XX+L3, Version 13.8.6"
+  system-capabilities-supported bridge,router
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port26
+  port-description "Ethernet 1/27"
+lldp neighbors ten-gigabit-ethernet-1/1/29
+lldp neighbors ten-gigabit-ethernet-1/1/3
+ neighbor 50
+  chassis-id-subtype mac-address
+  chassis-id 70:cd:91:0a:b6:ee
+  system-name DM4370-CLAMED-LOG-TAGPI46QE8T5
+  system-description "DATACOM, DM4370, 4GT+4GX+4XS, 5.2.0-157-1-g4f9d6d28ea"
+  system-capabilities-supported bridge,router
+  system-capabilities-enabled bridge,router
+  port-id-subtype interface-name
+  port-id ten-gigabit-ethernet-1/1/4
+  port-description ten-gigabit-ethernet-1/1/4
+lldp neighbors ten-gigabit-ethernet-1/1/30
+lldp neighbors ten-gigabit-ethernet-1/1/31
+ neighbor 37
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:c8:52:36
+  system-name EDD-PETROCUYO-000.318
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16.12"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port2
+  port-description "ethernet 1/2"
+lldp neighbors ten-gigabit-ethernet-1/1/32
+ neighbor 6
+  chassis-id-subtype mac-address
+  chassis-id 70:cd:91:29:cf:11
+  system-name EDD-MAP-EDNEOGRID-000.644
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16.12"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port2
+  port-description "ethernet 1/2"
+lldp neighbors ten-gigabit-ethernet-1/1/33
+ neighbor 23
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:c7:d4:a4
+  system-name EDD-JAV1-000.329
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16.4"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port2
+  port-description "ethernet 1/2"
+lldp neighbors ten-gigabit-ethernet-1/1/34
+ neighbor 29
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:c7:5b:86
+  system-name EDD-ASAAS-000.308
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16.4"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port2
+  port-description "ethernet 1/2"
+lldp neighbors ten-gigabit-ethernet-1/1/35
+lldp neighbors ten-gigabit-ethernet-1/1/36
+ neighbor 50
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:2f:21:d1
+  system-name DM4370-CMDI-IOT-TAG2NTIH813Z
+  system-description "DATACOM, DM4370, 4GT+4GX+4XS, 4.8.0-209-1-gde70719"
+  system-capabilities-supported bridge,router
+  system-capabilities-enabled bridge,router
+  port-id-subtype interface-name
+  port-id ten-gigabit-ethernet-1/1/4
+  port-description ten-gigabit-ethernet-1/1/4
+lldp neighbors ten-gigabit-ethernet-1/1/37
+ neighbor 23
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:6e:e8:dd
+  system-name EDD-GLOBAL-QUINTINO-000.302
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16.12"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port2
+  port-description "ethernet 1/2"
+lldp neighbors ten-gigabit-ethernet-1/1/38
+lldp neighbors ten-gigabit-ethernet-1/1/39
+ neighbor 12
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:ca:8f:e8
+  system-name SW2301-SERCOMPE-000388
+  system-description "DM2301 4GT+2GX 2017-04-26T14:23:05-03:00"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype local
+  port-id 5
+  port-description "GigabitEthernet 1/5"
+lldp neighbors ten-gigabit-ethernet-1/1/4
+ neighbor 24
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:6e:ea:22
+  system-name EDD-METRONORTE-TENENTE-000.207
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port2
+  port-description "ethernet 1/2"
+lldp neighbors ten-gigabit-ethernet-1/1/40
+ neighbor 21
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:c8:69:9c
+  system-name EDD-KGMOTOS-000.362
+  system-description "DATACOM, DM2106 4GX+E1, Version 5.16.6"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port2
+  port-description "ethernet 1/2"
+lldp neighbors ten-gigabit-ethernet-1/1/41
+lldp neighbors ten-gigabit-ethernet-1/1/42
+lldp neighbors ten-gigabit-ethernet-1/1/43
+lldp neighbors ten-gigabit-ethernet-1/1/44
+ neighbor 43
+  chassis-id-subtype mac-address
+  chassis-id 70:cd:91:a1:1d:2f
+  system-name EDD-TIMKEN-FILIAL-000.709
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16.24"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port2
+  port-description "ethernet 1/2"
+lldp neighbors ten-gigabit-ethernet-1/1/45
+lldp neighbors ten-gigabit-ethernet-1/1/46
+lldp neighbors ten-gigabit-ethernet-1/1/47
+lldp neighbors ten-gigabit-ethernet-1/1/48
+lldp neighbors ten-gigabit-ethernet-1/1/5
+ neighbor 50
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:1f:a3:32
+  system-name EDD-TOYOVILLENOVO-000.000
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16.12"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port2
+  port-description "ethernet 1/2"
+lldp neighbors ten-gigabit-ethernet-1/1/6
+ neighbor 16
+  chassis-id-subtype mac-address
+  chassis-id 00:04:df:1f:a1:e0
+  system-name EDD-CLAMED-PERINI-000.042
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16.12"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port2
+  port-description "ethernet 1/2"
+lldp neighbors ten-gigabit-ethernet-1/1/7
+ neighbor 42
+  chassis-id-subtype mac-address
+  chassis-id 70:cd:91:08:8c:38
+  system-name EDD-TRJ-000.361
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16.12"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port2
+  port-description "ethernet 1/2"
+lldp neighbors ten-gigabit-ethernet-1/1/8
+ neighbor 30
+  chassis-id-subtype mac-address
+  chassis-id 70:cd:91:29:c9:61
+  system-name EDD-SCHEMES-000.648
+  system-description "DATACOM, DmSwitch 2104G2 - EDD (SERIES II), Version 5.16.12"
+  system-capabilities-supported bridge
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id Port2
+  port-description "ethernet 1/2"
+lldp neighbors ten-gigabit-ethernet-1/1/9
+ neighbor 58
+  chassis-id-subtype mac-address
+  chassis-id 70:cd:91:e7:2c:c7
+  system-name EDD-KRONA-VIQUA-000.000
+  system-description "DATACOM, DM4100, ETH24GX+4XX+L3, Version 15.2.18"
+  system-capabilities-supported bridge,router
+  system-capabilities-enabled bridge
+  port-id-subtype interface-name
+  port-id eth-1/28
+  port-description "Ethernet 1/28"
+JVE-DC-T25-DM4270-B2#           
+<JVE-DC-J11-TOR-STK-01>display lldp neighbor 
+100GE1/0/1 has 1 neighbor(s):
+
+Neighbor index                     :1
+Chassis type                       :MAC Address
+Chassis ID                         :70cd-91e2-c960
+Port ID subtype                    :Interface Name
+Port ID                            :hundred-gigabit-ethernet-1/1/6
+Port description                   :hundred-gigabit-ethernet-1/1/6
+System name                        :JVE-DC-T28-DM4270-A2          
+System description                 :DATACOM, DM4270, 48XS+6CX, 8.6.0-001-1-gece5e46c49
+System capabilities supported      :bridge router
+System capabilities enabled        :bridge router
+Management address type            :--
+Management address                 :--
+Expired time                       :98s
+
+Port VLAN ID(PVID)                 :--
+Port and Protocol VLAN ID(PPVID)   :--
+Port and Protocol VLAN supported   :--
+Port and Protocol VLAN enabled     :--
+VLAN name of VLAN                  :--
+Protocol identity                  :--
+Auto-negotiation supported         :--
+Auto-negotiation enabled           :--
+OperMau                            :speed (--) /duplex (--)
+Link aggregation supported         :--
+Link aggregation enabled           :--
+Aggregation port ID                :--
+Maximum frame Size                 :--
+Port Identity                      :--
+Discovered time                    :2024-12-04 01:53:34-03:00
+
+EEE support                        :No
+Transmit Tw                        :65535
+Receive Tw                         :65535
+Fallback Receive Tw                :0
+Echo Transmit Tw                   :0
+Echo Receive Tw                    :0
+
+Network Card ID                    :--
+
+Med capability                     :--
+Med device type                    :--
+
+100GE1/0/2 has 0 neighbor(s)
+
+100GE1/0/3 has 0 neighbor(s)
+
+100GE1/0/4 has 0 neighbor(s)
+
+100GE1/0/5 has 1 neighbor(s):
+
+Neighbor index                     :1
+Chassis type                       :MAC Address
+Chassis ID                         :88e9-a454-33c5
+Port ID subtype                    :MAC Address
+Port ID                            :88e9-a454-33c4
+Port description                   :0                             
+System name                        :--
+System description                 :HPE ProLiant Server           
+System capabilities supported      :--
+System capabilities enabled        :--
+Management address type            :all802
+Management address                 :0000-0000-0000
+Expired time                       :52s
+
+Port VLAN ID(PVID)                 :--
+Port and Protocol VLAN ID(PPVID)   :--
+Port and Protocol VLAN supported   :--
+Port and Protocol VLAN enabled     :--
+VLAN name of VLAN                  :--
+Protocol identity                  :--
+Auto-negotiation supported         :--
+Auto-negotiation enabled           :--
+OperMau                            :speed (--) /duplex (--)
+Link aggregation supported         :--
+Link aggregation enabled           :--
+Aggregation port ID                :--
+Maximum frame Size                 :--
+Port Identity                      :--
+Discovered time                    :2024-09-23 09:57:07-03:00
+
+EEE support                        :No
+Transmit Tw                        :65535
+Receive Tw                         :65535
+Fallback Receive Tw                :0
+Echo Transmit Tw                   :0
+Echo Receive Tw                    :0
+
+Network Card ID                    :--
+
+Med capability                     :--
+Med device type                    :--
+
+100GE1/0/6 has 0 neighbor(s)
+
+100GE1/0/7 has 0 neighbor(s)
+
+100GE1/0/8 has 1 neighbor(s):
+
+Neighbor index                     :1
+Chassis type                       :MAC Address
+Chassis ID                         :88e9-a454-2351
+Port ID subtype                    :MAC Address
+Port ID                            :88e9-a454-2350
+Port description                   :0                             
+System name                        :--
+System description                 :HPE ProLiant Server           
+System capabilities supported      :--
+System capabilities enabled        :--
+Management address type            :all802
+Management address                 :0000-0000-0000
+Expired time                       :90s
+
+Port VLAN ID(PVID)                 :--
+Port and Protocol VLAN ID(PPVID)   :--
+Port and Protocol VLAN supported   :--
+Port and Protocol VLAN enabled     :--
+VLAN name of VLAN                  :--
+Protocol identity                  :--
+Auto-negotiation supported         :--
+Auto-negotiation enabled           :--
+OperMau                            :speed (--) /duplex (--)
+Link aggregation supported         :--
+Link aggregation enabled           :--
+Aggregation port ID                :--
+Maximum frame Size                 :--
+Port Identity                      :--
+Discovered time                    :2024-09-24 09:19:29-03:00
+
+EEE support                        :No
+Transmit Tw                        :65535
+Receive Tw                         :65535
+Fallback Receive Tw                :0
+Echo Transmit Tw                   :0
+Echo Receive Tw                    :0
+
+Network Card ID                    :--
+
+Med capability                     :--
+Med device type                    :--
+
+100GE1/0/9 has 0 neighbor(s)
+
+100GE1/0/10 has 0 neighbor(s)
+
+100GE1/0/11 has 1 neighbor(s):
+
+Neighbor index                     :1
+Chassis type                       :MAC Address
+Chassis ID                         :88e9-a454-235d
+Port ID subtype                    :MAC Address
+Port ID                            :88e9-a454-235c
+Port description                   :0                             
+System name                        :--
+System description                 :HPE ProLiant Server           
+System capabilities supported      :--
+System capabilities enabled        :--
+Management address type            :all802
+Management address                 :0000-0000-0000
+Expired time                       :91s
+
+Port VLAN ID(PVID)                 :--
+Port and Protocol VLAN ID(PPVID)   :--
+Port and Protocol VLAN supported   :--
+Port and Protocol VLAN enabled     :--
+VLAN name of VLAN                  :--
+Protocol identity                  :--
+Auto-negotiation supported         :--
+Auto-negotiation enabled           :--
+OperMau                            :speed (--) /duplex (--)
+Link aggregation supported         :--
+Link aggregation enabled           :--
+Aggregation port ID                :--
+Maximum frame Size                 :--
+Port Identity                      :--
+Discovered time                    :2024-09-24 09:26:19-03:00
+
+EEE support                        :No
+Transmit Tw                        :65535
+Receive Tw                         :65535
+Fallback Receive Tw                :0
+Echo Transmit Tw                   :0
+Echo Receive Tw                    :0
+
+Network Card ID                    :--
+
+Med capability                     :--
+Med device type                    :--
+
+100GE1/0/12 has 0 neighbor(s)
+
+100GE1/0/13 has 0 neighbor(s)
+
+100GE1/0/14 has 1 neighbor(s):
+
+Neighbor index                     :1
+Chassis type                       :MAC Address
+Chassis ID                         :88e9-a454-33b1
+Port ID subtype                    :MAC Address
+Port ID                            :88e9-a454-33b0
+Port description                   :0                             
+System name                        :--
+System description                 :HPE ProLiant Server           
+System capabilities supported      :--
+System capabilities enabled        :--
+Management address type            :all802
+Management address                 :0000-0000-0000
+Expired time                       :89s
+
+Port VLAN ID(PVID)                 :--
+Port and Protocol VLAN ID(PPVID)   :--
+Port and Protocol VLAN supported   :--
+Port and Protocol VLAN enabled     :--
+VLAN name of VLAN                  :--
+Protocol identity                  :--
+Auto-negotiation supported         :--
+Auto-negotiation enabled           :--
+OperMau                            :speed (--) /duplex (--)
+Link aggregation supported         :--
+Link aggregation enabled           :--
+Aggregation port ID                :--
+Maximum frame Size                 :--
+Port Identity                      :--
+Discovered time                    :2024-09-17 10:57:04-03:00
+
+EEE support                        :No
+Transmit Tw                        :65535
+Receive Tw                         :65535
+Fallback Receive Tw                :0
+Echo Transmit Tw                   :0
+Echo Receive Tw                    :0
+
+Network Card ID                    :--
+
+Med capability                     :--
+Med device type                    :--
+
+100GE1/0/15 has 0 neighbor(s)
+
+100GE1/0/16 has 0 neighbor(s)
+
+100GE1/0/17 has 1 neighbor(s):
+
+Neighbor index                     :1
+Chassis type                       :MAC Address
+Chassis ID                         :88e9-a454-33cd
+Port ID subtype                    :MAC Address
+Port ID                            :88e9-a454-33cc
+Port description                   :0                             
+System name                        :--
+System description                 :HPE ProLiant Server           
+System capabilities supported      :--
+System capabilities enabled        :--
+Management address type            :all802
+Management address                 :0000-0000-0000
+Expired time                       :96s
+
+Port VLAN ID(PVID)                 :--
+Port and Protocol VLAN ID(PPVID)   :--
+Port and Protocol VLAN supported   :--
+Port and Protocol VLAN enabled     :--
+VLAN name of VLAN                  :--
+Protocol identity                  :--
+Auto-negotiation supported         :--
+Auto-negotiation enabled           :--
+OperMau                            :speed (--) /duplex (--)
+Link aggregation supported         :--
+Link aggregation enabled           :--
+Aggregation port ID                :--
+Maximum frame Size                 :--
+Port Identity                      :--
+Discovered time                    :2025-08-12 09:49:21-03:00
+
+EEE support                        :No
+Transmit Tw                        :65535
+Receive Tw                         :65535
+Fallback Receive Tw                :0
+Echo Transmit Tw                   :0
+Echo Receive Tw                    :0
+
+Network Card ID                    :--
+
+Med capability                     :--
+Med device type                    :--
+
+100GE1/0/18 has 0 neighbor(s)
+
+100GE1/0/19 has 0 neighbor(s)
+
+100GE1/0/20 has 1 neighbor(s):
+
+Neighbor index                     :1
+Chassis type                       :MAC Address
+Chassis ID                         :88e9-a454-2399
+Port ID subtype                    :MAC Address
+Port ID                            :88e9-a454-2398
+Port description                   :0                             
+System name                        :--
+System description                 :HPE ProLiant Server           
+System capabilities supported      :--
+System capabilities enabled        :--
+Management address type            :all802
+Management address                 :0000-0000-0000
+Expired time                       :99s
+
+Port VLAN ID(PVID)                 :--
+Port and Protocol VLAN ID(PPVID)   :--
+Port and Protocol VLAN supported   :--
+Port and Protocol VLAN enabled     :--
+VLAN name of VLAN                  :--
+Protocol identity                  :--
+Auto-negotiation supported         :--
+Auto-negotiation enabled           :--
+OperMau                            :speed (--) /duplex (--)
+Link aggregation supported         :--
+Link aggregation enabled           :--
+Aggregation port ID                :--
+Maximum frame Size                 :--
+Port Identity                      :--
+Discovered time                    :2025-08-12 09:51:46-03:00
+
+EEE support                        :No
+Transmit Tw                        :65535
+Receive Tw                         :65535
+Fallback Receive Tw                :0
+Echo Transmit Tw                   :0
+Echo Receive Tw                    :0
+
+Network Card ID                    :--
+
+Med capability                     :--
+Med device type                    :--
+
+100GE1/0/21 has 0 neighbor(s)
+
+100GE1/0/22 has 0 neighbor(s)
+
+100GE1/0/23 has 1 neighbor(s):
+
+Neighbor index                     :1
+Chassis type                       :MAC Address
+Chassis ID                         :88e9-a454-23f1
+Port ID subtype                    :MAC Address
+Port ID                            :88e9-a454-23f0
+Port description                   :0                             
+System name                        :--
+System description                 :HPE ProLiant Server           
+System capabilities supported      :--
+System capabilities enabled        :--
+Management address type            :all802
+Management address                 :0000-0000-0000
+Expired time                       :92s
+
+Port VLAN ID(PVID)                 :--
+Port and Protocol VLAN ID(PPVID)   :--
+Port and Protocol VLAN supported   :--
+Port and Protocol VLAN enabled     :--
+VLAN name of VLAN                  :--
+Protocol identity                  :--
+Auto-negotiation supported         :--
+Auto-negotiation enabled           :--
+OperMau                            :speed (--) /duplex (--)
+Link aggregation supported         :--
+Link aggregation enabled           :--
+Aggregation port ID                :--
+Maximum frame Size                 :--
+Port Identity                      :--
+Discovered time                    :2025-08-12 09:52:19-03:00
+
+EEE support                        :No
+Transmit Tw                        :65535
+Receive Tw                         :65535
+Fallback Receive Tw                :0
+Echo Transmit Tw                   :0
+Echo Receive Tw                    :0
+
+Network Card ID                    :--
+
+Med capability                     :--
+Med device type                    :--
+
+100GE1/0/24 has 0 neighbor(s)
+
+100GE1/0/25 has 0 neighbor(s)
+
+100GE1/0/26 has 1 neighbor(s):
+
+Neighbor index                     :1
+Chassis type                       :MAC Address
+Chassis ID                         :88e9-a454-f2d9
+Port ID subtype                    :MAC Address
+Port ID                            :88e9-a454-f2d8
+Port description                   :0                             
+System name                        :--
+System description                 :HPE ProLiant Server           
+System capabilities supported      :--
+System capabilities enabled        :--
+Management address type            :all802
+Management address                 :0000-0000-0000
+Expired time                       :98s
+
+Port VLAN ID(PVID)                 :--
+Port and Protocol VLAN ID(PPVID)   :--
+Port and Protocol VLAN supported   :--
+Port and Protocol VLAN enabled     :--
+VLAN name of VLAN                  :--
+Protocol identity                  :--
+Auto-negotiation supported         :--
+Auto-negotiation enabled           :--
+OperMau                            :speed (--) /duplex (--)
+Link aggregation supported         :--
+Link aggregation enabled           :--
+Aggregation port ID                :--
+Maximum frame Size                 :--
+Port Identity                      :--
+Discovered time                    :2025-08-12 09:52:43-03:00
+
+EEE support                        :No
+Transmit Tw                        :65535
+Receive Tw                         :65535
+Fallback Receive Tw                :0
+Echo Transmit Tw                   :0
+Echo Receive Tw                    :0
+
+Network Card ID                    :--
+
+Med capability                     :--
+Med device type                    :--
+
+100GE1/0/27 has 0 neighbor(s)
+
+100GE1/0/28 has 0 neighbor(s)
+
+100GE1/0/29 has 0 neighbor(s)
+
+100GE1/0/30 has 0 neighbor(s)
+
+100GE1/0/31 has 0 neighbor(s)
+
+100GE1/0/32 has 0 neighbor(s)
+
+100GE1/0/33 has 0 neighbor(s)
+
+100GE1/0/34 has 0 neighbor(s)
+
+100GE1/0/35 has 0 neighbor(s)
+
+100GE1/0/36 has 0 neighbor(s)
+
+100GE2/0/1 has 0 neighbor(s)
+
+100GE2/0/2 has 0 neighbor(s)
+
+100GE2/0/3 has 0 neighbor(s)
+
+100GE2/0/4 has 0 neighbor(s)
+
+100GE2/0/5 has 1 neighbor(s):
+
+Neighbor index                     :1
+Chassis type                       :MAC Address
+Chassis ID                         :88e9-a454-23a5
+Port ID subtype                    :MAC Address
+Port ID                            :88e9-a454-23a4
+Port description                   :0                             
+System name                        :--
+System description                 :HPE ProLiant Server           
+System capabilities supported      :--
+System capabilities enabled        :--
+Management address type            :all802
+Management address                 :0000-0000-0000
+Expired time                       :51s
+
+Port VLAN ID(PVID)                 :--
+Port and Protocol VLAN ID(PPVID)   :--
+Port and Protocol VLAN supported   :--
+Port and Protocol VLAN enabled     :--
+VLAN name of VLAN                  :--
+Protocol identity                  :--
+Auto-negotiation supported         :--
+Auto-negotiation enabled           :--
+OperMau                            :speed (--) /duplex (--)
+Link aggregation supported         :--
+Link aggregation enabled           :--
+Aggregation port ID                :--
+Maximum frame Size                 :--
+Port Identity                      :--
+Discovered time                    :2024-09-23 09:57:07-03:00
+
+EEE support                        :No
+Transmit Tw                        :65535
+Receive Tw                         :65535
+Fallback Receive Tw                :0
+Echo Transmit Tw                   :0
+Echo Receive Tw                    :0
+
+Network Card ID                    :--
+
+Med capability                     :--
+Med device type                    :--
+
+100GE2/0/6 has 0 neighbor(s)
+
+100GE2/0/7 has 0 neighbor(s)
+
+100GE2/0/8 has 4 neighbor(s):
+
+Neighbor index                     :1
+Chassis type                       :MAC Address
+Chassis ID                         :88e9-a454-2305
+Port ID subtype                    :MAC Address
+Port ID                            :88e9-a454-2304
+Port description                   :0                             
+System name                        :--
+System description                 :HPE ProLiant Server           
+System capabilities supported      :--
+System capabilities enabled        :--
+Management address type            :all802
+Management address                 :0000-0000-0000
+Expired time                       :68s
+
+Port VLAN ID(PVID)                 :--
+Port and Protocol VLAN ID(PPVID)   :--
+Port and Protocol VLAN supported   :--
+Port and Protocol VLAN enabled     :--
+VLAN name of VLAN                  :--
+Protocol identity                  :--
+Auto-negotiation supported         :--
+Auto-negotiation enabled           :--
+OperMau                            :speed (--) /duplex (--)
+Link aggregation supported         :--
+Link aggregation enabled           :--
+Aggregation port ID                :--
+Maximum frame Size                 :--
+Port Identity                      :--
+Discovered time                    :2024-09-24 09:19:29-03:00
+
+EEE support                        :No
+Transmit Tw                        :65535
+Receive Tw                         :65535
+Fallback Receive Tw                :0
+Echo Transmit Tw                   :0
+Echo Receive Tw                    :0
+
+Network Card ID                    :--
+
+Med capability                     :--
+Med device type                    :--
+
+Neighbor index                     :2
+Chassis type                       :MAC Address
+Chassis ID                         :0050-5601-001c
+Port ID subtype                    :Interface Name
+Port ID                            :ether1
+Port description                   :--
+System name                        :CTSVS0003M                    
+System description                 :MikroTik RouterOS 6.49.18 (long-term) CHR
+System capabilities supported      :bridge router
+System capabilities enabled        :router
+Management address type            :IPv4
+Management address                 :131.161.43.190
+Management address type            :IPv4
+Management address                 :177.67.90.82
+Expired time                       :93s
+
+Port VLAN ID(PVID)                 :--
+Port and Protocol VLAN ID(PPVID)   :--
+Port and Protocol VLAN supported   :--
+Port and Protocol VLAN enabled     :--
+VLAN name of VLAN                  :--
+Protocol identity                  :--
+Auto-negotiation supported         :--
+Auto-negotiation enabled           :--
+OperMau                            :speed (--) /duplex (--)
+Link aggregation supported         :--
+Link aggregation enabled           :--
+Aggregation port ID                :--
+Maximum frame Size                 :--
+Port Identity                      :--
+Discovered time                    :2026-12-30 08:25:12-03:00
+
+EEE support                        :No
+Transmit Tw                        :65535
+Receive Tw                         :65535
+Fallback Receive Tw                :0
+Echo Transmit Tw                   :0
+Echo Receive Tw                    :0
+
+Network Card ID                    :--
+
+Med capability                     :--
+Med device type                    :--
+
+Neighbor index                     :3
+Chassis type                       :MAC Address
+Chassis ID                         :0050-5601-001c
+Port ID subtype                    :Interface Name
+Port ID                            :ether2
+Port description                   :--
+System name                        :CTSVS0003M                    
+System description                 :MikroTik RouterOS 6.49.18 (long-term) CHR
+System capabilities supported      :bridge router
+System capabilities enabled        :router
+Management address type            :IPv4
+Management address                 :192.168.254.254
+Expired time                       :93s
+
+Port VLAN ID(PVID)                 :--
+Port and Protocol VLAN ID(PPVID)   :--
+Port and Protocol VLAN supported   :--
+Port and Protocol VLAN enabled     :--
+VLAN name of VLAN                  :--
+Protocol identity                  :--
+Auto-negotiation supported         :--
+Auto-negotiation enabled           :--
+OperMau                            :speed (--) /duplex (--)
+Link aggregation supported         :--
+Link aggregation enabled           :--
+Aggregation port ID                :--
+Maximum frame Size                 :--
+Port Identity                      :--
+Discovered time                    :2026-12-30 08:25:12-03:00
+
+EEE support                        :No
+Transmit Tw                        :65535
+Receive Tw                         :65535
+Fallback Receive Tw                :0
+Echo Transmit Tw                   :0
+Echo Receive Tw                    :0
+
+Network Card ID                    :--
+
+Med capability                     :--
+Med device type                    :--
+
+Neighbor index                     :4
+Chassis type                       :MAC Address
+Chassis ID                         :0050-5601-001c
+Port ID subtype                    :Interface Name
+Port ID                            :ether3
+Port description                   :--
+System name                        :CTSVS0003M                    
+System description                 :MikroTik RouterOS 6.49.18 (long-term) CHR
+System capabilities supported      :bridge router
+System capabilities enabled        :router
+Management address type            :IPv4
+Management address                 :10.100.33.254
+Expired time                       :93s
+
+Port VLAN ID(PVID)                 :--
+Port and Protocol VLAN ID(PPVID)   :--
+Port and Protocol VLAN supported   :--
+Port and Protocol VLAN enabled     :--
+VLAN name of VLAN                  :--
+Protocol identity                  :--
+Auto-negotiation supported         :--
+Auto-negotiation enabled           :--
+OperMau                            :speed (--) /duplex (--)
+Link aggregation supported         :--
+Link aggregation enabled           :--
+Aggregation port ID                :--
+Maximum frame Size                 :--
+Port Identity                      :--
+Discovered time                    :2026-12-30 08:25:12-03:00
+
+EEE support                        :No
+Transmit Tw                        :65535
+Receive Tw                         :65535
+Fallback Receive Tw                :0
+Echo Transmit Tw                   :0
+Echo Receive Tw                    :0
+
+Network Card ID                    :--
+
+Med capability                     :--
+Med device type                    :--
+
+100GE2/0/9 has 0 neighbor(s)
+
+100GE2/0/10 has 0 neighbor(s)
+
+100GE2/0/11 has 1 neighbor(s):
+
+Neighbor index                     :1
+Chassis type                       :MAC Address
+Chassis ID                         :88e9-a454-0325
+Port ID subtype                    :MAC Address
+Port ID                            :88e9-a454-0324
+Port description                   :0                             
+System name                        :--
+System description                 :HPE ProLiant Server           
+System capabilities supported      :--
+System capabilities enabled        :--
+Management address type            :all802
+Management address                 :0000-0000-0000
+Expired time                       :65s
+
+Port VLAN ID(PVID)                 :--
+Port and Protocol VLAN ID(PPVID)   :--
+Port and Protocol VLAN supported   :--
+Port and Protocol VLAN enabled     :--
+VLAN name of VLAN                  :--
+Protocol identity                  :--
+Auto-negotiation supported         :--
+Auto-negotiation enabled           :--
+OperMau                            :speed (--) /duplex (--)
+Link aggregation supported         :--
+Link aggregation enabled           :--
+Aggregation port ID                :--
+Maximum frame Size                 :--
+Port Identity                      :--
+Discovered time                    :2024-09-24 09:26:19-03:00
+
+EEE support                        :No
+Transmit Tw                        :65535
+Receive Tw                         :65535
+Fallback Receive Tw                :0
+Echo Transmit Tw                   :0
+Echo Receive Tw                    :0
+
+Network Card ID                    :--
+
+Med capability                     :--
+Med device type                    :--
+
+100GE2/0/12 has 0 neighbor(s)
+
+100GE2/0/13 has 0 neighbor(s)
+
+100GE2/0/14 has 1 neighbor(s):
+
+Neighbor index                     :1
+Chassis type                       :MAC Address
+Chassis ID                         :88e9-a454-23e9
+Port ID subtype                    :MAC Address
+Port ID                            :88e9-a454-23e8
+Port description                   :0                             
+System name                        :--
+System description                 :HPE ProLiant Server           
+System capabilities supported      :--
+System capabilities enabled        :--
+Management address type            :all802
+Management address                 :0000-0000-0000
+Expired time                       :69s
+
+Port VLAN ID(PVID)                 :--
+Port and Protocol VLAN ID(PPVID)   :--
+Port and Protocol VLAN supported   :--
+Port and Protocol VLAN enabled     :--
+VLAN name of VLAN                  :--
+Protocol identity                  :--
+Auto-negotiation supported         :--
+Auto-negotiation enabled           :--
+OperMau                            :speed (--) /duplex (--)
+Link aggregation supported         :--
+Link aggregation enabled           :--
+Aggregation port ID                :--
+Maximum frame Size                 :--
+Port Identity                      :--
+Discovered time                    :2024-09-17 10:57:04-03:00
+
+EEE support                        :No
+Transmit Tw                        :65535
+Receive Tw                         :65535
+Fallback Receive Tw                :0
+Echo Transmit Tw                   :0
+Echo Receive Tw                    :0
+
+Network Card ID                    :--
+
+Med capability                     :--
+Med device type                    :--
+
+100GE2/0/15 has 0 neighbor(s)
+
+100GE2/0/16 has 0 neighbor(s)
+
+100GE2/0/17 has 1 neighbor(s):
+
+Neighbor index                     :1
+Chassis type                       :MAC Address
+Chassis ID                         :88e9-a454-3335
+Port ID subtype                    :MAC Address
+Port ID                            :88e9-a454-3334
+Port description                   :0                             
+System name                        :--
+System description                 :HPE ProLiant Server           
+System capabilities supported      :--
+System capabilities enabled        :--
+Management address type            :all802
+Management address                 :0000-0000-0000
+Expired time                       :84s
+
+Port VLAN ID(PVID)                 :--
+Port and Protocol VLAN ID(PPVID)   :--
+Port and Protocol VLAN supported   :--
+Port and Protocol VLAN enabled     :--
+VLAN name of VLAN                  :--
+Protocol identity                  :--
+Auto-negotiation supported         :--
+Auto-negotiation enabled           :--
+OperMau                            :speed (--) /duplex (--)
+Link aggregation supported         :--
+Link aggregation enabled           :--
+Aggregation port ID                :--
+Maximum frame Size                 :--
+Port Identity                      :--
+Discovered time                    :2025-08-12 09:49:21-03:00
+
+EEE support                        :No
+Transmit Tw                        :65535
+Receive Tw                         :65535
+Fallback Receive Tw                :0
+Echo Transmit Tw                   :0
+Echo Receive Tw                    :0
+
+Network Card ID                    :--
+
+Med capability                     :--
+Med device type                    :--
+
+100GE2/0/18 has 0 neighbor(s)
+
+100GE2/0/19 has 0 neighbor(s)
+
+100GE2/0/20 has 1 neighbor(s):
+
+Neighbor index                     :1
+Chassis type                       :MAC Address
+Chassis ID                         :88e9-a454-330d
+Port ID subtype                    :MAC Address
+Port ID                            :88e9-a454-330c
+Port description                   :0                             
+System name                        :--
+System description                 :HPE ProLiant Server           
+System capabilities supported      :--
+System capabilities enabled        :--
+Management address type            :all802
+Management address                 :0000-0000-0000
+Expired time                       :65s
+
+Port VLAN ID(PVID)                 :--
+Port and Protocol VLAN ID(PPVID)   :--
+Port and Protocol VLAN supported   :--
+Port and Protocol VLAN enabled     :--
+VLAN name of VLAN                  :--
+Protocol identity                  :--
+Auto-negotiation supported         :--
+Auto-negotiation enabled           :--
+OperMau                            :speed (--) /duplex (--)
+Link aggregation supported         :--
+Link aggregation enabled           :--
+Aggregation port ID                :--
+Maximum frame Size                 :--
+Port Identity                      :--
+Discovered time                    :2025-08-12 09:51:46-03:00
+
+EEE support                        :No
+Transmit Tw                        :65535
+Receive Tw                         :65535
+Fallback Receive Tw                :0
+Echo Transmit Tw                   :0
+Echo Receive Tw                    :0
+
+Network Card ID                    :--
+
+Med capability                     :--
+Med device type                    :--
+
+100GE2/0/21 has 0 neighbor(s)
+
+100GE2/0/22 has 0 neighbor(s)
+
+100GE2/0/23 has 1 neighbor(s):
+
+Neighbor index                     :1
+Chassis type                       :MAC Address
+Chassis ID                         :88e9-a454-33c9
+Port ID subtype                    :MAC Address
+Port ID                            :88e9-a454-33c8
+Port description                   :0                             
+System name                        :--
+System description                 :HPE ProLiant Server           
+System capabilities supported      :--
+System capabilities enabled        :--
+Management address type            :all802
+Management address                 :0000-0000-0000
+Expired time                       :93s
+
+Port VLAN ID(PVID)                 :--
+Port and Protocol VLAN ID(PPVID)   :--
+Port and Protocol VLAN supported   :--
+Port and Protocol VLAN enabled     :--
+VLAN name of VLAN                  :--
+Protocol identity                  :--
+Auto-negotiation supported         :--
+Auto-negotiation enabled           :--
+OperMau                            :speed (--) /duplex (--)
+Link aggregation supported         :--
+Link aggregation enabled           :--
+Aggregation port ID                :--
+Maximum frame Size                 :--
+Port Identity                      :--
+Discovered time                    :2025-08-12 09:52:17-03:00
+
+EEE support                        :No
+Transmit Tw                        :65535
+Receive Tw                         :65535
+Fallback Receive Tw                :0
+Echo Transmit Tw                   :0
+Echo Receive Tw                    :0
+
+Network Card ID                    :--
+
+Med capability                     :--
+Med device type                    :--
+
+100GE2/0/24 has 0 neighbor(s)
+
+100GE2/0/25 has 0 neighbor(s)
+
+100GE2/0/26 has 1 neighbor(s):
+
+Neighbor index                     :1
+Chassis type                       :MAC Address
+Chassis ID                         :88e9-a454-233d
+Port ID subtype                    :MAC Address
+Port ID                            :88e9-a454-233c
+Port description                   :0                             
+System name                        :--
+System description                 :HPE ProLiant Server           
+System capabilities supported      :--
+System capabilities enabled        :--
+Management address type            :all802
+Management address                 :0000-0000-0000
+Expired time                       :52s
+
+Port VLAN ID(PVID)                 :--
+Port and Protocol VLAN ID(PPVID)   :--
+Port and Protocol VLAN supported   :--
+Port and Protocol VLAN enabled     :--
+VLAN name of VLAN                  :--
+Protocol identity                  :--
+Auto-negotiation supported         :--
+Auto-negotiation enabled           :--
+OperMau                            :speed (--) /duplex (--)
+Link aggregation supported         :--
+Link aggregation enabled           :--
+Aggregation port ID                :--
+Maximum frame Size                 :--
+Port Identity                      :--
+Discovered time                    :2025-08-12 09:52:43-03:00
+
+EEE support                        :No
+Transmit Tw                        :65535
+Receive Tw                         :65535
+Fallback Receive Tw                :0
+Echo Transmit Tw                   :0
+Echo Receive Tw                    :0
+
+Network Card ID                    :--
+
+Med capability                     :--
+Med device type                    :--
+
+100GE2/0/27 has 0 neighbor(s)
+
+100GE2/0/28 has 0 neighbor(s)
+
+100GE2/0/29 has 0 neighbor(s)
+
+100GE2/0/30 has 0 neighbor(s)
+
+100GE2/0/31 has 0 neighbor(s)
+
+100GE2/0/32 has 0 neighbor(s)
+
+100GE2/0/33 has 0 neighbor(s)
+
+100GE2/0/34 has 0 neighbor(s)
+
+100GE2/0/35 has 0 neighbor(s)
+
+100GE2/0/36 has 0 neighbor(s)
+
+MEth0/0/0 has 0 neighbor(s)
+
+<JVE-DC-J11-TOR-STK-01>
+JVE-DC-T28-DM4100-A#show lldp neighbor detail 
+
+Ethernet 1/4 list of 1 neighbor(s):
+  Neighbor:
+    Chassis ID (subtype 4):   7C:D9:A0:37:ED:60
+    Port ID (subtype 5):      XGigabitEthernet1/0/11
+    Time to live:             120
+    Port description:         PE03-DC-JVE-VLANS-TAGGED
+    System name:              AVT-DC-BECOMEX-JVE
+    System description:       Huawei Switch S6730-H48X6C..Huawei Versatile Routi
+                              ng Platform Software..VRP (R) software, Version 5.
+                              170 (S6730 V200R019C10SPC500)..Copyright (C) 2000-
+                              2020 HUAWEI TECH Co., Ltd.
+    System capabilities:      Bridge*, Router*,  (*Enabled capabilities)
+    Management Address:       Subtype IPV4 (1), Address 10.18.0.14
+                              Interface subtype ifIndex (2), number 149
+                              OID: 1.3.6.1.4.1.2011.5.25.41.1.2.1.1.1
+    Port VLAN ID:             ID: 1
+    Port Protocol VLAN ID:    ID: 0, Not Supported
+    VLAN Name:                ID: 1, Name Length: 9, Name: VLAN 0001
+    Protocol ID:              Not present
+    MAC/PHY Config/Status:    Auto-neg status: Supported/Enabled, MAU Type: 1000
+                              BASE-T full duplex mode, Auto-neg capability: othe
+                              r or unknown, 
+    Power Via MDI:            Not present
+    Link Aggregation:         Aggregation Capability: Yes, Aggregation Status: D
+                              isabled, Aggreg Port ID: 0
+    Maximum Frame Size:       Maximum Frame Size: 9216 bytes
+    Media Endpoint Discovery:
+      Device Type:            Not present
+      Capabilities:           Not present
+      Network policy:         Not present
+      Location ID:            Not present
+      Extended Power MDI:     Not present
+      Inventory Management:   Not present
+
+
+Ethernet 1/13 list of 1 neighbor(s):
+  Neighbor:
+    Chassis ID (subtype 4):   68:81:E0:F4:D0:4C
+    Port ID (subtype 5):      GigabitEthernet0/0/0
+    Time to live:             120
+    Port description:         GERENCIA
+    System name:              JVE-DC-HUAWEI-EDGE01-A
+    System description:       Huawei Versatile Routing Platform Software..VRP (R
+                              ) software, Version 8.240 (NetEngine 8000 V800R024
+                              C00SPC500)..Copyright (C) 2012-2024 Huawei Technol
+                              ogies Co., Ltd...HUAWEI NetEngine 8000 F1A-8H20Q..
+    System capabilities:      Bridge*, Router*,  (*Enabled capabilities)
+    Management Address:       Subtype IPV4 (1), Address 10.180.59.1
+                              Interface subtype ifIndex (2), number 4
+                              OID: 1.3.6.1.4.1.2011.5.25.41.1.2.1.1.1
+                              Subtype IPV6 (2), Address 2804:1d40::c
+                              Interface subtype ifIndex (2), number 96
+                              OID: 1.3.6.1.4.1.2011.5.25.153.1.4.1.1
+    Port VLAN ID:             Not present
+    Port Protocol VLAN ID:    Not present
+    VLAN Name:                Not present
+    Protocol ID:              Not present
+    MAC/PHY Config/Status:    Not present
+    Power Via MDI:            Not present
+    Link Aggregation:         Not present
+    Maximum Frame Size:       Not present
+    Media Endpoint Discovery:
+      Device Type:            Not present
+      Capabilities:           Not present
+      Network policy:         Not present
+      Location ID:            Not present
+      Extended Power MDI:     Not present
+      Inventory Management:   Not present
+
+
+Ethernet 1/23 list of 1 neighbor(s):
+  Neighbor:
+    Chassis ID (subtype 4):   F8:B1:56:6D:F1:42
+    Port ID (subtype 5):      gi1/0/21
+    Time to live:             120
+    Port description:         Not present
+    System name:              Not present
+    System description:       Not present
+    System capabilities:      Not present
+    Management Address:       Not present
+    Port VLAN ID:             Not present
+    Port Protocol VLAN ID:    Not present
+    VLAN Name:                Not present
+    Protocol ID:              Not present
+    MAC/PHY Config/Status:    Not present
+    Power Via MDI:            Not present
+    Link Aggregation:         Not present
+    Maximum Frame Size:       Not present
+    Media Endpoint Discovery:
+      Device Type:            Not present
+      Capabilities:           Not present
+      Network policy:         Not present
+      Location ID:            Not present
+      Extended Power MDI:     Not present
+      Inventory Management:   Not present
+
+
+Ethernet 1/26 list of 1 neighbor(s):
+  Neighbor:
+    Chassis ID (subtype 4):   70:CD:91:2C:73:17
+    Port ID (subtype 5):      ten-gigabit-ethernet-1/1/14
+    Time to live:             121
+    Port description:         ten-gigabit-ethernet-1/1/14
+    System name:              JVE-DC-T28-DM4270-A1
+    System description:       DATACOM, DM4270, 48XS+6CX, 8.6.0-001-1-gece5e46c49
+    System capabilities:      Bridge*, Router*,  (*Enabled capabilities)
+    Management Address:       Not present
+    Port VLAN ID:             Not present
+    Port Protocol VLAN ID:    Not present
+    VLAN Name:                Not present
+    Protocol ID:              Not present
+    MAC/PHY Config/Status:    Not present
+    Power Via MDI:            Not present
+    Link Aggregation:         Not present
+    Maximum Frame Size:       Not present
+    Media Endpoint Discovery:
+      Device Type:            Not present
+      Capabilities:           Not present
+      Network policy:         Not present
+      Location ID:            Not present
+      Extended Power MDI:     Not present
+      Inventory Management:   Not present
+
+
+Ethernet 2/12 list of 1 neighbor(s):
+  Neighbor:
+    Chassis ID (subtype 4):   B8:D4:E7:51:79:E5
+    Port ID (subtype 7):      111
+    Time to live:             120
+    Port description:         2/15
+    System name:              ARUBA-STK-DC
+    System description:       Aruba JL075A 3810M-16SFP+-2-slot Switch, revision 
+                              KB.16.10.0010, ROM KB.16.01.0009 (/ws/swbuildm/rel
+                              _ajanta_qaoff/code/build/bom(swbuildm_rel_ajanta_q
+                              aoff_rel_ajanta))
+    System capabilities:      Bridge*, Router*,  (*Enabled capabilities)
+    Management Address:       Subtype IPV4 (1), Address 10.254.254.2
+                              Interface subtype ifIndex (2), number 0
+    Port VLAN ID:             ID: 107
+    Port Protocol VLAN ID:    Not present
+    VLAN Name:                Not present
+    Protocol ID:              Not present
+    MAC/PHY Config/Status:    Auto-neg status: Supported/Enabled, MAU Type: 1000
+                              BASE-T full duplex mode, Auto-neg capability: 1000
+                              BASE-T full duplex mode, 
+    Power Via MDI:            Port Class: PSE, PSE MDI Power: Not Supported, PSE
+                               MDI Power Enabled: Disabled, PSE Pairs Control Ab
+                              ility: No, PSE Power Pair: 1, Power Class: 1
+    Link Aggregation:         Not present
+    Maximum Frame Size:       Not present
+    Media Endpoint Discovery:
+      Device Type:            Not present
+      Capabilities:           Not present
+      Network policy:         Not present
+      Location ID:            Not present
+      Extended Power MDI:     Not present
+      Inventory Management:   Not present
+
+
+Ethernet 2/26 list of 1 neighbor(s):
+  Neighbor:
+    Chassis ID (subtype 4):   70:CD:91:2C:73:17
+    Port ID (subtype 5):      ten-gigabit-ethernet-1/1/6
+    Time to live:             121
+    Port description:         ten-gigabit-ethernet-1/1/6
+    System name:              JVE-DC-T28-DM4270-A1
+    System description:       DATACOM, DM4270, 48XS+6CX, 8.6.0-001-1-gece5e46c49
+    System capabilities:      Bridge*, Router*,  (*Enabled capabilities)
+    Management Address:       Not present
+    Port VLAN ID:             Not present
+    Port Protocol VLAN ID:    Not present
+    VLAN Name:                Not present
+    Protocol ID:              Not present
+    MAC/PHY Config/Status:    Not present
+    Power Via MDI:            Not present
+    Link Aggregation:         Not present
+    Maximum Frame Size:       Not present
+    Media Endpoint Discovery:
+      Device Type:            Not present
+      Capabilities:           Not present
+      Network policy:         Not present
+      Location ID:            Not present
+      Extended Power MDI:     Not present
+      Inventory Management:   Not present
+
+
+JVE-DC-T28-DM4100-A#
+JVE-DC-T25-DM4100-B#show lldp neighbor detail 
+
+Ethernet 1/9 list of 1 neighbor(s):
+  Neighbor:
+    Chassis ID (subtype 4):   7C:D9:A0:37:ED:60
+    Port ID (subtype 5):      XGigabitEthernet0/0/11
+    Time to live:             120
+    Port description:         PE03-DC-JVE-VLANS-TAGGED
+    System name:              AVT-DC-BECOMEX-JVE
+    System description:       Huawei Switch S6730-H48X6C..Huawei Versatile Routi
+                              ng Platform Software..VRP (R) software, Version 5.
+                              170 (S6730 V200R019C10SPC500)..Copyright (C) 2000-
+                              2020 HUAWEI TECH Co., Ltd.
+    System capabilities:      Bridge*, Router*,  (*Enabled capabilities)
+    Management Address:       Subtype IPV4 (1), Address 10.18.0.14
+                              Interface subtype ifIndex (2), number 149
+                              OID: 1.3.6.1.4.1.2011.5.25.41.1.2.1.1.1
+    Port VLAN ID:             ID: 1
+    Port Protocol VLAN ID:    ID: 0, Not Supported
+    VLAN Name:                ID: 1, Name Length: 9, Name: VLAN 0001
+    Protocol ID:              Not present
+    MAC/PHY Config/Status:    Auto-neg status: Supported/Enabled, MAU Type: 1000
+                              BASE-T full duplex mode, Auto-neg capability: othe
+                              r or unknown, 
+    Power Via MDI:            Not present
+    Link Aggregation:         Aggregation Capability: Yes, Aggregation Status: D
+                              isabled, Aggreg Port ID: 0
+    Maximum Frame Size:       Maximum Frame Size: 9216 bytes
+    Media Endpoint Discovery:
+      Device Type:            Not present
+      Capabilities:           Not present
+      Network policy:         Not present
+      Location ID:            Not present
+      Extended Power MDI:     Not present
+      Inventory Management:   Not present
+
+
+Ethernet 1/26 list of 1 neighbor(s):
+  Neighbor:
+    Chassis ID (subtype 4):   70:CD:91:2C:8E:61
+    Port ID (subtype 5):      ten-gigabit-ethernet-1/1/6
+    Time to live:             121
+    Port description:         ten-gigabit-ethernet-1/1/6
+    System name:              JVE-DC-T25-DM4270-B1
+    System description:       DATACOM, DM4270, 48XS+6CX, 8.6.0-001-1-gece5e46c49
+    System capabilities:      Bridge*, Router*,  (*Enabled capabilities)
+    Management Address:       Not present
+    Port VLAN ID:             Not present
+    Port Protocol VLAN ID:    Not present
+    VLAN Name:                Not present
+    Protocol ID:              Not present
+    MAC/PHY Config/Status:    Not present
+    Power Via MDI:            Not present
+    Link Aggregation:         Not present
+    Maximum Frame Size:       Not present
+    Media Endpoint Discovery:
+      Device Type:            Not present
+      Capabilities:           Not present
+      Network policy:         Not present
+      Location ID:            Not present
+      Extended Power MDI:     Not present
+      Inventory Management:   Not present
+
+
+JVE-DC-T25-DM4100-B#
+
+

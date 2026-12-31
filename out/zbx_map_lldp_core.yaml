@@ -1,0 +1,1345 @@
+zabbix_export:
+  version: '7.0'
+  images:
+  - name: Switch_48
+    imagetype: '1'
+    encodedImage: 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
+  maps:
+  - name: Mapa L2 LLDP JVE
+    width: '4000'
+    height: '2400'
+    label_type: '0'
+    label_location: '0'
+    highlight: '0'
+    expandproblem: '1'
+    markelements: '0'
+    show_unack: '0'
+    severity_min: '0'
+    show_suppressed: '0'
+    grid_size: '20'
+    grid_show: '1'
+    grid_align: '1'
+    label_format: '0'
+    label_type_host: '2'
+    label_type_hostgroup: '2'
+    label_type_trigger: '2'
+    label_type_map: '2'
+    label_type_image: '2'
+    label_string_host: ''
+    label_string_hostgroup: ''
+    label_string_trigger: ''
+    label_string_map: ''
+    label_string_image: ''
+    expand_macros: '1'
+    background: {}
+    iconmap: {}
+    urls: {}
+    selements:
+    - elementtype: '4'
+      label: 'ARUBA-STK-DC
+
+        JL075A 3810M-16SFP'
+      label_location: '1'
+      x: '320'
+      y: '1080'
+      elementsubtype: '0'
+      areatype: '0'
+      width: '200'
+      height: '200'
+      viewtype: '0'
+      use_iconmap: '0'
+      selementid: '1000001'
+      icon_off:
+        name: Switch_48
+      icon_on: {}
+      icon_disabled: {}
+      icon_maintenance: {}
+      urls: {}
+      evaltype: '0'
+    - elementtype: '4'
+      label: 'AVT-DC-BECOMEX-JVE
+
+        S6730-H48X6C'
+      label_location: '1'
+      x: '860'
+      y: '1080'
+      elementsubtype: '0'
+      areatype: '0'
+      width: '200'
+      height: '200'
+      viewtype: '0'
+      use_iconmap: '0'
+      selementid: '1000002'
+      icon_off:
+        name: Switch_48
+      icon_on: {}
+      icon_disabled: {}
+      icon_maintenance: {}
+      urls: {}
+      evaltype: '0'
+    - elementtype: '4'
+      label: 'CISSWDELL02
+
+        S5224F-ON
+
+        (?)'
+      label_location: '1'
+      x: '3060'
+      y: '160'
+      elementsubtype: '0'
+      areatype: '0'
+      width: '200'
+      height: '200'
+      viewtype: '0'
+      use_iconmap: '0'
+      selementid: '1000003'
+      icon_off:
+        name: Switch_48
+      icon_on: {}
+      icon_disabled: {}
+      icon_maintenance: {}
+      urls: {}
+      evaltype: '0'
+    - elementtype: '4'
+      label: 'EDD
+
+        65 equipamentos'
+      label_location: '1'
+      x: '1660'
+      y: '1540'
+      elementsubtype: '0'
+      areatype: '0'
+      width: '200'
+      height: '200'
+      viewtype: '0'
+      use_iconmap: '0'
+      selementid: '1000004'
+      icon_off:
+        name: Switch_48
+      icon_on: {}
+      icon_disabled: {}
+      icon_maintenance: {}
+      urls: {}
+      evaltype: '0'
+    - elementtype: '4'
+      label: 'EP (F13)
+
+        6 grupos · 8 portas'
+      label_location: '1'
+      x: '160'
+      y: '1540'
+      elementsubtype: '0'
+      areatype: '0'
+      width: '200'
+      height: '200'
+      viewtype: '0'
+      use_iconmap: '0'
+      selementid: '1000005'
+      icon_off:
+        name: Switch_48
+      icon_on: {}
+      icon_disabled: {}
+      icon_maintenance: {}
+      urls: {}
+      evaltype: '0'
+    - elementtype: '4'
+      label: 'EP (J11)
+
+        16 grupos · 16 portas'
+      label_location: '1'
+      x: '460'
+      y: '1540'
+      elementsubtype: '0'
+      areatype: '0'
+      width: '200'
+      height: '200'
+      viewtype: '0'
+      use_iconmap: '0'
+      selementid: '1000006'
+      icon_off:
+        name: Switch_48
+      icon_on: {}
+      icon_disabled: {}
+      icon_maintenance: {}
+      urls: {}
+      evaltype: '0'
+    - elementtype: '4'
+      label: 'SRV (Q12)
+
+        5 grupos · 5 portas'
+      label_location: '1'
+      x: '760'
+      y: '1540'
+      elementsubtype: '0'
+      areatype: '0'
+      width: '200'
+      height: '200'
+      viewtype: '0'
+      use_iconmap: '0'
+      selementid: '1000007'
+      icon_off:
+        name: Switch_48
+      icon_on: {}
+      icon_disabled: {}
+      icon_maintenance: {}
+      urls: {}
+      evaltype: '0'
+    - elementtype: '4'
+      label: 'SRV (Q9)
+
+        21 grupos · 40 portas'
+      label_location: '1'
+      x: '1060'
+      y: '1540'
+      elementsubtype: '0'
+      areatype: '0'
+      width: '200'
+      height: '200'
+      viewtype: '0'
+      use_iconmap: '0'
+      selementid: '1000008'
+      icon_off:
+        name: Switch_48
+      icon_on: {}
+      icon_disabled: {}
+      icon_maintenance: {}
+      urls: {}
+      evaltype: '0'
+    - elementtype: '4'
+      label: 'SRV (T25)
+
+        2 grupos · 2 portas'
+      label_location: '1'
+      x: '1360'
+      y: '1540'
+      elementsubtype: '0'
+      areatype: '0'
+      width: '200'
+      height: '200'
+      viewtype: '0'
+      use_iconmap: '0'
+      selementid: '1000009'
+      icon_off:
+        name: Switch_48
+      icon_on: {}
+      icon_disabled: {}
+      icon_maintenance: {}
+      urls: {}
+      evaltype: '0'
+    - elementtype: '4'
+      label: 'CORE_NEOGRID
+
+        5130 24G 4SFP+ EI BR
+
+        (?)'
+      label_location: '1'
+      x: '3300'
+      y: '160'
+      elementsubtype: '0'
+      areatype: '0'
+      width: '200'
+      height: '200'
+      viewtype: '0'
+      use_iconmap: '0'
+      selementid: '1000010'
+      icon_off:
+        name: Switch_48
+      icon_on: {}
+      icon_disabled: {}
+      icon_maintenance: {}
+      urls: {}
+      evaltype: '0'
+    - elementtype: '4'
+      label: 'CTSVS0003M
+
+        RouterOS (RouterOS 6.49.18)'
+      label_location: '1'
+      x: '1640'
+      y: '1280'
+      elementsubtype: '0'
+      areatype: '0'
+      width: '200'
+      height: '200'
+      viewtype: '0'
+      use_iconmap: '0'
+      selementid: '1000011'
+      icon_off:
+        name: Switch_48
+      icon_on: {}
+      icon_disabled: {}
+      icon_maintenance: {}
+      urls: {}
+      evaltype: '0'
+    - elementtype: '4'
+      label: 'FGT200F-MASTER
+
+        FortiGate-200F
+
+        (?)'
+      label_location: '1'
+      x: '1840'
+      y: '120'
+      elementsubtype: '0'
+      areatype: '0'
+      width: '200'
+      height: '200'
+      viewtype: '0'
+      use_iconmap: '0'
+      selementid: '1000012'
+      icon_off:
+        name: Switch_48
+      icon_on: {}
+      icon_disabled: {}
+      icon_maintenance: {}
+      urls: {}
+      evaltype: '0'
+    - elementtype: '4'
+      label: 'FGT200F-SLAVE
+
+        FortiGate-200F
+
+        (?)'
+      label_location: '1'
+      x: '2180'
+      y: '120'
+      elementsubtype: '0'
+      areatype: '0'
+      width: '200'
+      height: '200'
+      viewtype: '0'
+      use_iconmap: '0'
+      selementid: '1000013'
+      icon_off:
+        name: Switch_48
+      icon_on: {}
+      icon_disabled: {}
+      icon_maintenance: {}
+      urls: {}
+      evaltype: '0'
+    - elementtype: '4'
+      label: 'FORTIGATE_A
+
+        FortiGate-60F'
+      label_location: '1'
+      x: '2480'
+      y: '1080'
+      elementsubtype: '0'
+      areatype: '0'
+      width: '200'
+      height: '200'
+      viewtype: '0'
+      use_iconmap: '0'
+      selementid: '1000014'
+      icon_off:
+        name: Switch_48
+      icon_on: {}
+      icon_disabled: {}
+      icon_maintenance: {}
+      urls: {}
+      evaltype: '0'
+    - elementtype: '4'
+      label: 'FORTIGATE_B
+
+        FortiGate-60F'
+      label_location: '1'
+      x: '2760'
+      y: '1080'
+      elementsubtype: '0'
+      areatype: '0'
+      width: '200'
+      height: '200'
+      viewtype: '0'
+      use_iconmap: '0'
+      selementid: '1000015'
+      icon_off:
+        name: Switch_48
+      icon_on: {}
+      icon_disabled: {}
+      icon_maintenance: {}
+      urls: {}
+      evaltype: '0'
+    - elementtype: '4'
+      label: 'FW-FORTIGATE-VPN
+
+        FortiGate-400E
+
+        (?)'
+      label_location: '1'
+      x: '1600'
+      y: '860'
+      elementsubtype: '0'
+      areatype: '0'
+      width: '200'
+      height: '200'
+      viewtype: '0'
+      use_iconmap: '0'
+      selementid: '1000016'
+      icon_off:
+        name: Switch_48
+      icon_on: {}
+      icon_disabled: {}
+      icon_maintenance: {}
+      urls: {}
+      evaltype: '0'
+    - elementtype: '4'
+      label: 'FortiGate-100F
+
+        FortiGate-100F'
+      label_location: '1'
+      x: '760'
+      y: '860'
+      elementsubtype: '0'
+      areatype: '0'
+      width: '200'
+      height: '200'
+      viewtype: '0'
+      use_iconmap: '0'
+      selementid: '1000017'
+      icon_off:
+        name: Switch_48
+      icon_on: {}
+      icon_disabled: {}
+      icon_maintenance: {}
+      urls: {}
+      evaltype: '0'
+    - elementtype: '4'
+      label: 'JSPSA250210
+
+        DM4270
+
+        (?)'
+      label_location: '1'
+      x: '3060'
+      y: '400'
+      elementsubtype: '0'
+      areatype: '0'
+      width: '200'
+      height: '200'
+      viewtype: '0'
+      use_iconmap: '0'
+      selementid: '1000018'
+      icon_off:
+        name: Switch_48
+      icon_on: {}
+      icon_disabled: {}
+      icon_maintenance: {}
+      urls: {}
+      evaltype: '0'
+    - elementtype: '4'
+      label: 'JSPSA250211
+
+        DM4270
+
+        (?)'
+      label_location: '1'
+      x: '3300'
+      y: '400'
+      elementsubtype: '0'
+      areatype: '0'
+      width: '200'
+      height: '200'
+      viewtype: '0'
+      use_iconmap: '0'
+      selementid: '1000019'
+      icon_off:
+        name: Switch_48
+      icon_on: {}
+      icon_disabled: {}
+      icon_maintenance: {}
+      urls: {}
+      evaltype: '0'
+    - elementtype: '4'
+      label: 'F13
+
+        FF 5700-32XGT-8XG-2QSFP+'
+      label_location: '1'
+      x: '480'
+      y: '660'
+      elementsubtype: '0'
+      areatype: '0'
+      width: '200'
+      height: '200'
+      viewtype: '0'
+      use_iconmap: '0'
+      selementid: '1000020'
+      icon_off:
+        name: Switch_48
+      icon_on: {}
+      icon_disabled: {}
+      icon_maintenance: {}
+      urls: {}
+      evaltype: '0'
+    - elementtype: '4'
+      label: 'EDGE01-A
+
+        NetEngine 8000 F1A-8H20Q'
+      label_location: '1'
+      x: '1160'
+      y: '120'
+      elementsubtype: '0'
+      areatype: '0'
+      width: '200'
+      height: '200'
+      viewtype: '0'
+      use_iconmap: '0'
+      selementid: '1000021'
+      icon_off:
+        name: Switch_48
+      icon_on: {}
+      icon_disabled: {}
+      icon_maintenance: {}
+      urls: {}
+      evaltype: '0'
+    - elementtype: '4'
+      label: 'EDGE02-B
+
+        NetEngine 8000 F1A-8H20Q
+
+        (?)'
+      label_location: '1'
+      x: '1480'
+      y: '120'
+      elementsubtype: '0'
+      areatype: '0'
+      width: '200'
+      height: '200'
+      viewtype: '0'
+      use_iconmap: '0'
+      selementid: '1000022'
+      icon_off:
+        name: Switch_48
+      icon_on: {}
+      icon_disabled: {}
+      icon_maintenance: {}
+      urls: {}
+      evaltype: '0'
+    - elementtype: '4'
+      label: 'P01
+
+        S6730-H48X6C
+
+        (?)'
+      label_location: '1'
+      x: '1920'
+      y: '660'
+      elementsubtype: '0'
+      areatype: '0'
+      width: '200'
+      height: '200'
+      viewtype: '0'
+      use_iconmap: '0'
+      selementid: '1000023'
+      icon_off:
+        name: Switch_48
+      icon_on: {}
+      icon_disabled: {}
+      icon_maintenance: {}
+      urls: {}
+      evaltype: '0'
+    - elementtype: '4'
+      label: 'PE01
+
+        S6720-54C-EI-48S-DC'
+      label_location: '1'
+      x: '1440'
+      y: '380'
+      elementsubtype: '0'
+      areatype: '0'
+      width: '200'
+      height: '200'
+      viewtype: '0'
+      use_iconmap: '0'
+      selementid: '1000024'
+      icon_off:
+        name: Switch_48
+      icon_on: {}
+      icon_disabled: {}
+      icon_maintenance: {}
+      urls: {}
+      evaltype: '0'
+    - elementtype: '4'
+      label: 'J02
+
+        DM4100'
+      label_location: '1'
+      x: '2200'
+      y: '1080'
+      elementsubtype: '0'
+      areatype: '0'
+      width: '200'
+      height: '200'
+      viewtype: '0'
+      use_iconmap: '0'
+      selementid: '1000025'
+      icon_off:
+        name: Switch_48
+      icon_on: {}
+      icon_disabled: {}
+      icon_maintenance: {}
+      urls: {}
+      evaltype: '0'
+    - elementtype: '4'
+      label: 'J11
+
+        CloudEngine S6750-H'
+      label_location: '1'
+      x: '1360'
+      y: '1280'
+      elementsubtype: '0'
+      areatype: '0'
+      width: '200'
+      height: '200'
+      viewtype: '0'
+      use_iconmap: '0'
+      selementid: '1000026'
+      icon_off:
+        name: Switch_48
+      icon_on: {}
+      icon_disabled: {}
+      icon_maintenance: {}
+      urls: {}
+      evaltype: '0'
+    - elementtype: '4'
+      label: 'M13
+
+        FF 5700-32XGT-8XG-2QSFP+'
+      label_location: '1'
+      x: '700'
+      y: '380'
+      elementsubtype: '0'
+      areatype: '0'
+      width: '200'
+      height: '200'
+      viewtype: '0'
+      use_iconmap: '0'
+      selementid: '1000027'
+      icon_off:
+        name: Switch_48
+      icon_on: {}
+      icon_disabled: {}
+      icon_maintenance: {}
+      urls: {}
+      evaltype: '0'
+    - elementtype: '4'
+      label: 'Q02-01
+
+        5130-24G-4SFP+ EI Brazil'
+      label_location: '1'
+      x: '2160'
+      y: '860'
+      elementsubtype: '0'
+      areatype: '0'
+      width: '200'
+      height: '200'
+      viewtype: '0'
+      use_iconmap: '0'
+      selementid: '1000028'
+      icon_off:
+        name: Switch_48
+      icon_on: {}
+      icon_disabled: {}
+      icon_maintenance: {}
+      urls: {}
+      evaltype: '0'
+    - elementtype: '4'
+      label: 'Q02-02
+
+        5130-24G-4SFP+ EI Brazil'
+      label_location: '1'
+      x: '2440'
+      y: '860'
+      elementsubtype: '0'
+      areatype: '0'
+      width: '200'
+      height: '200'
+      viewtype: '0'
+      use_iconmap: '0'
+      selementid: '1000029'
+      icon_off:
+        name: Switch_48
+      icon_on: {}
+      icon_disabled: {}
+      icon_maintenance: {}
+      urls: {}
+      evaltype: '0'
+    - elementtype: '4'
+      label: 'Q12
+
+        DM4270'
+      label_location: '1'
+      x: '200'
+      y: '860'
+      elementsubtype: '0'
+      areatype: '0'
+      width: '200'
+      height: '200'
+      viewtype: '0'
+      use_iconmap: '0'
+      selementid: '1000030'
+      icon_off:
+        name: Switch_48
+      icon_on: {}
+      icon_disabled: {}
+      icon_maintenance: {}
+      urls: {}
+      evaltype: '0'
+    - elementtype: '4'
+      label: 'Q13
+
+        FF 5700-32XGT-8XG-2QSFP+'
+      label_location: '1'
+      x: '200'
+      y: '660'
+      elementsubtype: '0'
+      areatype: '0'
+      width: '200'
+      height: '200'
+      viewtype: '0'
+      use_iconmap: '0'
+      selementid: '1000031'
+      icon_off:
+        name: Switch_48
+      icon_on: {}
+      icon_disabled: {}
+      icon_maintenance: {}
+      urls: {}
+      evaltype: '0'
+    - elementtype: '4'
+      label: 'T25-DM4100
+
+        DM4100'
+      label_location: '1'
+      x: '1920'
+      y: '1080'
+      elementsubtype: '0'
+      areatype: '0'
+      width: '200'
+      height: '200'
+      viewtype: '0'
+      use_iconmap: '0'
+      selementid: '1000032'
+      icon_off:
+        name: Switch_48
+      icon_on: {}
+      icon_disabled: {}
+      icon_maintenance: {}
+      urls: {}
+      evaltype: '0'
+    - elementtype: '4'
+      label: 'T25
+
+        DM4270'
+      label_location: '1'
+      x: '1640'
+      y: '660'
+      elementsubtype: '0'
+      areatype: '0'
+      width: '200'
+      height: '200'
+      viewtype: '0'
+      use_iconmap: '0'
+      selementid: '1000033'
+      icon_off:
+        name: Switch_48
+      icon_on: {}
+      icon_disabled: {}
+      icon_maintenance: {}
+      urls: {}
+      evaltype: '0'
+    - elementtype: '4'
+      label: 'T25-B2
+
+        DM4270'
+      label_location: '1'
+      x: '1640'
+      y: '1080'
+      elementsubtype: '0'
+      areatype: '0'
+      width: '200'
+      height: '200'
+      viewtype: '0'
+      use_iconmap: '0'
+      selementid: '1000034'
+      icon_off:
+        name: Switch_48
+      icon_on: {}
+      icon_disabled: {}
+      icon_maintenance: {}
+      urls: {}
+      evaltype: '0'
+    - elementtype: '4'
+      label: 'T28-DM4100
+
+        DM4100'
+      label_location: '1'
+      x: '820'
+      y: '120'
+      elementsubtype: '0'
+      areatype: '0'
+      width: '200'
+      height: '200'
+      viewtype: '0'
+      use_iconmap: '0'
+      selementid: '1000035'
+      icon_off:
+        name: Switch_48
+      icon_on: {}
+      icon_disabled: {}
+      icon_maintenance: {}
+      urls: {}
+      evaltype: '0'
+    - elementtype: '4'
+      label: 'T28
+
+        DM4270'
+      label_location: '1'
+      x: '1360'
+      y: '660'
+      elementsubtype: '0'
+      areatype: '0'
+      width: '200'
+      height: '200'
+      viewtype: '0'
+      use_iconmap: '0'
+      selementid: '1000036'
+      icon_off:
+        name: Switch_48
+      icon_on: {}
+      icon_disabled: {}
+      icon_maintenance: {}
+      urls: {}
+      evaltype: '0'
+    - elementtype: '4'
+      label: 'T28-A2
+
+        DM4270'
+      label_location: '1'
+      x: '1360'
+      y: '1080'
+      elementsubtype: '0'
+      areatype: '0'
+      width: '200'
+      height: '200'
+      viewtype: '0'
+      use_iconmap: '0'
+      selementid: '1000037'
+      icon_off:
+        name: Switch_48
+      icon_on: {}
+      icon_disabled: {}
+      icon_maintenance: {}
+      urls: {}
+      evaltype: '0'
+    - elementtype: '4'
+      label: 'Q9
+
+        S6730-H48X6C'
+      label_location: '1'
+      x: '1040'
+      y: '660'
+      elementsubtype: '0'
+      areatype: '0'
+      width: '200'
+      height: '200'
+      viewtype: '0'
+      use_iconmap: '0'
+      selementid: '1000038'
+      icon_off:
+        name: Switch_48
+      icon_on: {}
+      icon_disabled: {}
+      icon_maintenance: {}
+      urls: {}
+      evaltype: '0'
+    - elementtype: '4'
+      label: 'SW-FARM
+
+        A5500-24G EI
+
+        (?)'
+      label_location: '1'
+      x: '480'
+      y: '860'
+      elementsubtype: '0'
+      areatype: '0'
+      width: '200'
+      height: '200'
+      viewtype: '0'
+      use_iconmap: '0'
+      selementid: '1000039'
+      icon_off:
+        name: Switch_48
+      icon_on: {}
+      icon_disabled: {}
+      icon_maintenance: {}
+      urls: {}
+      evaltype: '0'
+    - elementtype: '4'
+      label: 'SW5520
+
+        5520 24G 4SFP+ HI Swch R8M2…'
+      label_location: '1'
+      x: '760'
+      y: '660'
+      elementsubtype: '0'
+      areatype: '0'
+      width: '200'
+      height: '200'
+      viewtype: '0'
+      use_iconmap: '0'
+      selementid: '1000040'
+      icon_off:
+        name: Switch_48
+      icon_on: {}
+      icon_disabled: {}
+      icon_maintenance: {}
+      urls: {}
+      evaltype: '0'
+    - elementtype: '4'
+      label: 'SWAG-JVE45
+
+        DM4100
+
+        (?)'
+      label_location: '1'
+      x: '1320'
+      y: '860'
+      elementsubtype: '0'
+      areatype: '0'
+      width: '200'
+      height: '200'
+      viewtype: '0'
+      use_iconmap: '0'
+      selementid: '1000041'
+      icon_off:
+        name: Switch_48
+      icon_on: {}
+      icon_disabled: {}
+      icon_maintenance: {}
+      urls: {}
+      evaltype: '0'
+    - elementtype: '4'
+      label: 'ij-router-avato
+
+        RB5009UG+S+ (RouterOS 7.18.…
+
+        (?)'
+      label_location: '1'
+      x: '3060'
+      y: '640'
+      elementsubtype: '0'
+      areatype: '0'
+      width: '200'
+      height: '200'
+      viewtype: '0'
+      use_iconmap: '0'
+      selementid: '1000042'
+      icon_off:
+        name: Switch_48
+      icon_on: {}
+      icon_disabled: {}
+      icon_maintenance: {}
+      urls: {}
+      evaltype: '0'
+    - elementtype: '4'
+      label: 'sw-core-jve_dc-avato
+
+        S6730-H48X6C
+
+        (?)'
+      label_location: '1'
+      x: '1880'
+      y: '860'
+      elementsubtype: '0'
+      areatype: '0'
+      width: '200'
+      height: '200'
+      viewtype: '0'
+      use_iconmap: '0'
+      selementid: '1000043'
+      icon_off:
+        name: Switch_48
+      icon_on: {}
+      icon_disabled: {}
+      icon_maintenance: {}
+      urls: {}
+      evaltype: '0'
+    - elementtype: '4'
+      label: 'sw-dm-ciser_avato
+
+        PAR L2 EXTERNO · PE01
+
+        (?)'
+      label_location: '1'
+      x: '3300'
+      y: '640'
+      elementsubtype: '0'
+      areatype: '0'
+      width: '200'
+      height: '200'
+      viewtype: '0'
+      use_iconmap: '0'
+      selementid: '1000044'
+      icon_off:
+        name: Switch_48
+      icon_on: {}
+      icon_disabled: {}
+      icon_maintenance: {}
+      urls: {}
+      evaltype: '0'
+    - elementtype: '4'
+      label: 'sw01.jve.w8telecom
+
+        S6730-H48X6C
+
+        (?)'
+      label_location: '1'
+      x: '1040'
+      y: '860'
+      elementsubtype: '0'
+      areatype: '0'
+      width: '200'
+      height: '200'
+      viewtype: '0'
+      use_iconmap: '0'
+      selementid: '1000045'
+      icon_off:
+        name: Switch_48
+      icon_on: {}
+      icon_disabled: {}
+      icon_maintenance: {}
+      urls: {}
+      evaltype: '0'
+    shapes: {}
+    lines: {}
+    links:
+    - drawtype: '2'
+      color: 00FFFF
+      label: ''
+      selementid1: '1000001'
+      selementid2: '1000035'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 00FFFF
+      label: ''
+      selementid1: '1000002'
+      selementid2: '1000032'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 00FFFF
+      label: ''
+      selementid1: '1000002'
+      selementid2: '1000033'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 00FFFF
+      label: ''
+      selementid1: '1000002'
+      selementid2: '1000035'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 00FFFF
+      label: ''
+      selementid1: '1000002'
+      selementid2: '1000036'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 00FFFF
+      label: ''
+      selementid1: '1000003'
+      selementid2: '1000024'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 00FFFF
+      label: ''
+      selementid1: '1000004'
+      selementid2: '1000034'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 00FFFF
+      label: ''
+      selementid1: '1000004'
+      selementid2: '1000035'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 00FFFF
+      label: ''
+      selementid1: '1000004'
+      selementid2: '1000037'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 00FFFF
+      label: ''
+      selementid1: '1000005'
+      selementid2: '1000020'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 00FFFF
+      label: ''
+      selementid1: '1000006'
+      selementid2: '1000026'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 00FFFF
+      label: ''
+      selementid1: '1000007'
+      selementid2: '1000030'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 00FFFF
+      label: ''
+      selementid1: '1000008'
+      selementid2: '1000038'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 00FFFF
+      label: ''
+      selementid1: '1000009'
+      selementid2: '1000033'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 00FFFF
+      label: ''
+      selementid1: '1000010'
+      selementid2: '1000024'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 00FFFF
+      label: ''
+      selementid1: '1000011'
+      selementid2: '1000026'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 00FFFF
+      label: ''
+      selementid1: '1000012'
+      selementid2: '1000024'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 00FFFF
+      label: ''
+      selementid1: '1000013'
+      selementid2: '1000024'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 00FFFF
+      label: ''
+      selementid1: '1000014'
+      selementid2: '1000025'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 00FFFF
+      label: ''
+      selementid1: '1000015'
+      selementid2: '1000025'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 00FFFF
+      label: ''
+      selementid1: '1000016'
+      selementid2: '1000023'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 00FFFF
+      label: ''
+      selementid1: '1000017'
+      selementid2: '1000038'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 00FFFF
+      label: ''
+      selementid1: '1000018'
+      selementid2: '1000024'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 00FFFF
+      label: ''
+      selementid1: '1000019'
+      selementid2: '1000024'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 2E7D32
+      label: ''
+      selementid1: '1000020'
+      selementid2: '1000027'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 00FFFF
+      label: ''
+      selementid1: '1000020'
+      selementid2: '1000039'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 00FFFF
+      label: ''
+      selementid1: '1000021'
+      selementid2: '1000022'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 2E7D32
+      label: ''
+      selementid1: '1000021'
+      selementid2: '1000024'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 00FFFF
+      label: ''
+      selementid1: '1000021'
+      selementid2: '1000035'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 00FFFF
+      label: ''
+      selementid1: '1000022'
+      selementid2: '1000024'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 2E7D32
+      label: ''
+      selementid1: '1000023'
+      selementid2: '1000024'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 00FFFF
+      label: ''
+      selementid1: '1000023'
+      selementid2: '1000041'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 00FFFF
+      label: ''
+      selementid1: '1000023'
+      selementid2: '1000043'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 00FFFF
+      label: ''
+      selementid1: '1000023'
+      selementid2: '1000045'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 2E7D32
+      label: ''
+      selementid1: '1000024'
+      selementid2: '1000033'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 2E7D32
+      label: ''
+      selementid1: '1000024'
+      selementid2: '1000036'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 2E7D32
+      label: ''
+      selementid1: '1000024'
+      selementid2: '1000038'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 00FFFF
+      label: ''
+      selementid1: '1000024'
+      selementid2: '1000042'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 00FFFF
+      label: ''
+      selementid1: '1000024'
+      selementid2: '1000044'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 2E7D32
+      label: ''
+      selementid1: '1000025'
+      selementid2: '1000036'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 2E7D32
+      label: ''
+      selementid1: '1000026'
+      selementid2: '1000037'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 2E7D32
+      label: ''
+      selementid1: '1000027'
+      selementid2: '1000031'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 2E7D32
+      label: ''
+      selementid1: '1000027'
+      selementid2: '1000033'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 2E7D32
+      label: ''
+      selementid1: '1000027'
+      selementid2: '1000036'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 2E7D32
+      label: ''
+      selementid1: '1000027'
+      selementid2: '1000038'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 00FFFF
+      label: ''
+      selementid1: '1000027'
+      selementid2: '1000040'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 2E7D32
+      label: ''
+      selementid1: '1000028'
+      selementid2: '1000029'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 2E7D32
+      label: ''
+      selementid1: '1000028'
+      selementid2: '1000033'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 2E7D32
+      label: ''
+      selementid1: '1000028'
+      selementid2: '1000036'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 2E7D32
+      label: ''
+      selementid1: '1000030'
+      selementid2: '1000031'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 2E7D32
+      label: ''
+      selementid1: '1000032'
+      selementid2: '1000033'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 2E7D32
+      label: ''
+      selementid1: '1000033'
+      selementid2: '1000034'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 2E7D32
+      label: ''
+      selementid1: '1000033'
+      selementid2: '1000036'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 2E7D32
+      label: ''
+      selementid1: '1000035'
+      selementid2: '1000036'
+      linktriggers: {}
+    - drawtype: '2'
+      color: 2E7D32
+      label: ''
+      selementid1: '1000036'
+      selementid2: '1000037'
+      linktriggers: {}
