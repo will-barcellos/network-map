@@ -1037,7 +1037,7 @@ def build_servers(topo):
 # Helpers de apresentacao
 # --------------------------------------------------------------------------- #
 VENDOR_STYLE = {
-    'Huawei':   ('#E3F2FD', '#1565C0'),
+    'Huawei':   ('#DCFCE7', '#16A34A'),
     'HPE':      ('#E8F5E9', '#2E7D32'),
     'Datacom':  ('#F3E5F5', '#6A1B9A'),
     'Fortinet': ('#FFEBEE', '#C62828'),
@@ -1550,7 +1550,7 @@ def legend_html(topo=None):
         'LAG: id anunciado pelo equipamento no LLDP',
         'Subif VLAN / 2º vizinho: mesma porta física, anotado no enlace',
         'L2: enlaces Ethernet comutada; não representa VLANs nem rotas',
-        chip('#1565C0', 'Huawei') + '  ' + chip('#2E7D32', 'HPE') + '  ' + chip('#6A1B9A', 'Datacom') +
+        chip('#16A34A', 'Huawei') + '  ' + chip('#2E7D32', 'HPE') + '  ' + chip('#6A1B9A', 'Datacom') +
         '  ' + chip('#C62828', 'Fortinet') + '  ' + chip('#E65100', 'MikroTik') + '  ' + chip('#283593', 'Dell'),
     ]
     c3 = [

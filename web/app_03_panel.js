@@ -74,7 +74,7 @@ function clearPath(silent) {
 }
 
 /* ---------- helpers de apresentacao ---------- */
-const VENDOR_TAG = { Huawei: 'blue', HPE: 'green', Datacom: 'purple', Fortinet: 'red', MikroTik: 'amber', Dell: 'gray' };
+const VENDOR_TAG = { Huawei: 'green', HPE: 'green', Datacom: 'purple', Fortinet: 'red', MikroTik: 'amber', Dell: 'gray' };
 const vendorTag = v => VENDOR_TAG[v] || 'gray';
 function pairLabel(e) {
   const a = nodesById.get(e.a), b = nodesById.get(e.b);

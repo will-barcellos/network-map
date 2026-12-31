@@ -115,7 +115,7 @@ function setHostAlias(id, value) {
 const PAL = {
   light: {
     vendor: {
-      Huawei: { bg: '#E3F2FD', bd: '#1565C0' }, HPE: { bg: '#E8F5E9', bd: '#2E7D32' },
+      Huawei: { bg: '#DCFCE7', bd: '#16A34A' }, HPE: { bg: '#E8F5E9', bd: '#2E7D32' },
       Datacom: { bg: '#F3E5F5', bd: '#6A1B9A' }, Fortinet: { bg: '#FFEBEE', bd: '#C62828' },
       MikroTik: { bg: '#FFF3E0', bd: '#E65100' }, Dell: { bg: '#E8EAF6', bd: '#283593' },
     },
@@ -156,7 +156,7 @@ const PAL = {
   },
   dark: {
     vendor: {
-      Huawei: { bg: '#0F2946', bd: '#4B8DF8' }, HPE: { bg: '#0D2A1D', bd: '#2FBF71' },
+      Huawei: { bg: '#0B2B1A', bd: '#4ADE80' }, HPE: { bg: '#0D2A1D', bd: '#2FBF71' },
       Datacom: { bg: '#261743', bd: '#A970FF' }, Fortinet: { bg: '#34151B', bd: '#F0595F' },
       MikroTik: { bg: '#33200C', bd: '#F97B2E' }, Dell: { bg: '#171F45', bd: '#7C86F5' },
     },
